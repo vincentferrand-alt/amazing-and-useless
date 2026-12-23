@@ -124,4 +124,4 @@ Comme elle tourne à l’envers tout en avançant, le Soleil revient au même en
 h = (R/"index.html").read_text("utf-8"); m = '<script id="exemples" type="application/json">[]</script>'
 assert h.count(m) == 1
 (R/"apercu").mkdir(exist_ok=True)
-(R/"apercu/incroyable-et-inutile.html").write_text(h.replace(m, m.replace("[]", json.dumps(E, ensure_ascii=False).replace("<", "\\u003c"))), "utf-8")
+(R/"apercu/futilissime.html").write_text(h.replace(m, m.replace("[]", json.dumps(E, ensure_ascii=False).replace("<", "\\u003c"))), "utf-8")
