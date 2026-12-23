@@ -234,7 +234,7 @@ const carte=(o,lien=true)=>el(lien?'a':'div',{className:'carte',c:couleur(o.them
  el('span',{},el('span',{className:'vue'},el('img',{src:couverture(o),alt:'',loading:'lazy'})),
  lien?el('span',{className:'t'},el('b',{},o.titre),el('small',{},[o.theme,o.enigme&&'énigme',o.prive&&'privée'].filter(Boolean).join(', '))):null));
 const visibles=()=>{const q=plat($('cherche').value).split(/\s+/).filter(Boolean);
- return items.filter(o=>(!theme||o.theme===theme)&&(!special||o[special])&&q.every(m=>plat([o.titre,o.resume,o.texte,o.theme,o.enigme].join(' ')).includes(m)))};
+ return items.filter(o=>(!theme||o.theme===theme)&&(!special||o[special])&&q.every(m=>plat([o.titre,o.resume,o.enigme||o.texte,o.theme].join(' ')).includes(m)))};
 const recents=(a,b)=>(b.cree||0)-(a.cree||0);
 const ordreTheme=l=>[...new Set(l.map(o=>o.theme))].sort((a,b)=>{const k=Object.keys(THEMES),i=x=>x==='Autre'?999:k.includes(x)?k.indexOf(x):500;return i(a)-i(b)||a.localeCompare(b,'fr')});
 function dessineAlbum(){

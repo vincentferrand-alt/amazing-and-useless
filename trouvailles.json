@@ -1,7 +1,201 @@
 [
  {
+  "id": "ampoule-1901",
+  "aTrier": true,
+  "cree": 1798068050000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Centennial_Light"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Elle éclaire une caserne de pompiers en Californie.",
+  "texte": "À Livermore, une ampoule offerte aux pompiers en 1901 brille encore, très faiblement. Elle n’a presque jamais été éteinte.\n\n- Une semaine en 1937, pendant des travaux.\n- 22 minutes en 1976, pour un déménagement.\n- Près de dix heures en 2013. Tout le monde l’a crue morte, mais c’était l’alimentation électrique qui avait lâché, pas l’ampoule.\n\n## Elle a son public\n\nUne webcam la filme en continu, et on peut lui rendre visite à la caserne. Si elle grille un jour, ce sera sans doute en direct.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"125\" cy=\"104\" r=\"70\" fill=\"#ffb84d\" fill-opacity=\".18\"/><path d=\"M125 0v34\" fill=\"none\" stroke=\"#8a97a8\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"109\" y=\"32\" width=\"32\" height=\"28\" fill=\"#d9a566\" /><path d=\"M110 60c-4 18-28 26-28 54a43 43 0 0 0 86 0c0-28-24-36-28-54z\" fill=\"#ffe9bd\"/><path d=\"M116 62l-8 44 9-12 8 14 8-14 9 12-8-44\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une ampoule est allumée depuis 1901",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "anniversaires-23",
+  "aTrier": true,
+  "cree": 1798068002000,
+  "enigme": "Dans une soirée, combien faut-il d’invités pour qu’il y ait plus d’une chance sur deux que deux d’entre eux fêtent leur anniversaire le même jour ?",
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Paradoxe_des_anniversaires"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Seulement 23. Et avec 57 invités, on dépasse 99 % de chances.",
+  "resume": "Combien d’invités faut-il pour que deux d’entre eux soient sans doute nés le même jour ?",
+  "texte": "On pense souvent à 183, la moitié de 365. C’est parce qu’on cherche quelqu’un né le même jour que soi. Or ici, n’importe quelle paire convient.\n\nAvec 23 personnes, on peut former 253 paires différentes. Cela fait 253 occasions de tomber juste, et la probabilité atteint 50,7 %.\n\n## Et ensuite\n\n- À 57 personnes, on dépasse déjà 99 %.\n- Pour être sûr à 100 %, il en faut 367, car une année peut compter 366 jours.\n\nFacile à essayer dans une classe ou à un mariage.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><rect x=\"55\" y=\"104\" width=\"140\" height=\"62\" fill=\"#fffdfb\" /><path d=\"M55 118c14 16 24 16 35 0 11 16 24 16 35 0 11 16 24 16 35 0 11 16 21 16 35 0v-14H55z\" fill=\"#c02f83\"/><rect x=\"78\" y=\"70\" width=\"9\" height=\"34\" fill=\"#ffd166\" /><path d=\"M82.5 46c9 11 7 18 0 18s-9-7 0-18z\" fill=\"#ffffff\"/><rect x=\"120\" y=\"70\" width=\"9\" height=\"34\" fill=\"#ffd166\" /><path d=\"M124.5 46c9 11 7 18 0 18s-9-7 0-18z\" fill=\"#ffffff\"/><rect x=\"162\" y=\"70\" width=\"9\" height=\"34\" fill=\"#ffd166\" /><path d=\"M166.5 46c9 11 7 18 0 18s-9-7 0-18z\" fill=\"#ffffff\"/><rect x=\"40\" y=\"166\" width=\"170\" height=\"9\" fill=\"#14213d\" /></svg>",
+  "titre": "L’énigme des anniversaires dans une soirée",
+  "visuels": [
+   {
+    "legende": "La courbe grimpe bien plus vite qu’on ne l’imagine.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"300\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Chances d’avoir deux anniversaires identiques</text><path d=\"M60 60V250H610\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68.6 250.0 L77.2 249.5 L85.8 248.5 L94.4 247.1 L103.0 245.1 L111.6 242.7 L120.2 239.9 L128.8 236.6 L137.4 233.0 L146.0 228.9 L154.6 224.6 L163.2 219.9 L171.8 215.0 L180.4 209.8 L189.0 204.5 L197.6 199.0 L206.2 193.3 L214.8 187.6 L223.4 181.8 L232.0 175.9 L240.6 170.1 L249.2 164.4 L257.8 158.7 L266.4 153.1 L275.0 147.6 L283.6 142.3 L292.2 137.2 L300.8 132.2 L309.4 127.4 L318.0 122.9 L326.6 118.5 L335.2 114.4 L343.8 110.5 L352.4 106.8 L361.0 103.4 L369.6 100.2 L378.2 97.2 L386.8 94.5 L395.4 91.9 L404.0 89.6 L412.6 87.4 L421.2 85.5 L429.8 83.7 L438.4 82.1 L447.0 80.6 L455.6 79.3 L464.2 78.1 L472.8 77.1 L481.4 76.2 L490.0 75.3 L498.6 74.6 L507.2 74.0 L515.8 73.4 L524.4 72.9 L533.0 72.5 L541.6 72.1 L550.2 71.8 L558.8 71.5 L567.4 71.3 L576.0 71.1 L584.6 70.9 L593.2 70.7\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M258 250V159\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"258\" cy=\"159\" r=\"9\" fill=\"#c4342d\" /><text x=\"274\" y=\"186\" text-anchor=\"start\" font-weight=\"700\">23 personnes : 50,7 %</text><circle cx=\"550\" cy=\"72\" r=\"9\" fill=\"#c4342d\" /><text x=\"560\" y=\"108\" text-anchor=\"end\" font-weight=\"700\">57 : 99 %</text><text x=\"60\" y=\"280\" text-anchor=\"start\">1</text><text x=\"610\" y=\"280\" text-anchor=\"end\">nombre de personnes</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "baarle-frontieres",
+  "aTrier": true,
+  "cree": 1798068030000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Baarle-Hertog"
+   },
+   {
+    "titre": "Le côté néerlandais, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Baarle-Nassau"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Baarle est coupé entre la Belgique et les Pays-Bas en une trentaine de morceaux.",
+  "texte": "À Baarle, 22 bouts de Belgique sont éparpillés à l’intérieur des Pays-Bas. Et dans certains de ces bouts de Belgique, on trouve encore des bouts de Pays-Bas.\n\nLa frontière traverse des rues, des magasins et des maisons. L’une d’elles est coupée en plein milieu de sa porte d’entrée. Elle porte donc deux numéros, un par pays : le 2 côté belge et le 19 côté néerlandais.\n\n## La combine des restaurants\n\nÀ une époque, les restaurants néerlandais devaient fermer plus tôt. Dans ceux posés sur la frontière, il suffisait que les clients changent de table pour continuer la soirée en Belgique.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><rect x=\"50\" y=\"56\" width=\"75\" height=\"120\" fill=\"#fffdfb\" /><rect x=\"125\" y=\"56\" width=\"75\" height=\"120\" fill=\"#cfe0ff\" /><path d=\"M36 60l89-44 89 44z\" fill=\"#14213d\"/><rect x=\"104\" y=\"108\" width=\"42\" height=\"68\" fill=\"#c4342d\" /><circle cx=\"138\" cy=\"144\" r=\"4\" fill=\"#ffd166\" /><rect x=\"66\" y=\"76\" width=\"26\" height=\"24\" fill=\"#14213d\" /><rect x=\"158\" y=\"76\" width=\"26\" height=\"24\" fill=\"#14213d\" /><path d=\"M125 60V200\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"10 11\"/></svg>",
+  "titre": "Dans ce village, la frontière passe au milieu d’une porte d’entrée",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "banane-radioactive",
+  "aTrier": true,
+  "cree": 1798068048000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il existe une « dose équivalente banane ».",
+  "texte": "La banane contient du potassium, et une toute petite partie du potassium est naturellement radioactive. Manger une banane représente environ 0,1 microsievert.\n\nPour faire comprendre une dose de radiation, on peut donc la convertir en bananes. Un scanner du thorax vaut à peu près 70 000 bananes.\n\n## Est-ce dangereux ?\n\nNon. Il faudrait environ 35 millions de bananes pour atteindre une dose mortelle. Le corps garde en plus toujours la même quantité de potassium et élimine le surplus en quelques heures. Tu serais donc terrassé par l’indigestion bien avant.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M62 44c4 62 50 108 126 100 8-2 10-12 2-16-50-8-88-40-100-88-6-10-28-8-28 4z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 44l-2-16 18-2 6 14z\" fill=\"#14213d\"/><circle cx=\"184\" cy=\"58\" r=\"28\" fill=\"#14213d\" /><path d=\"M184 58L172.5 36.9A24 24 0 0 1 195.5 36.9z\" fill=\"#ffd166\"/><path d=\"M184 58L208.0 58.6A24 24 0 0 1 196.5 78.5z\" fill=\"#ffd166\"/><path d=\"M184 58L171.5 78.5A24 24 0 0 1 160.0 58.6z\" fill=\"#ffd166\"/><circle cx=\"184\" cy=\"58\" r=\"8\" fill=\"#14213d\" /><circle cx=\"184\" cy=\"58\" r=\"5\" fill=\"#ffd166\" /></svg>",
+  "titre": "Les bananes sont radioactives, et les scientifiques s’en servent d’unité",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "banane-scotchee",
+  "aTrier": true,
+  "cree": 1798068058000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "L’acheteur l’a mangée devant les journalistes.",
+  "texte": "L’œuvre s’appelle Comedian et elle est de l’artiste italien Maurizio Cattelan. C’est une vraie banane, tenue au mur par un morceau de ruban adhésif. En 2019, elle se vend 120 000 dollars à Miami.\n\nLe 20 novembre 2024, une version part à 6,2 millions de dollars à New York. L’acheteur, Justin Sun, a fait fortune dans les cryptomonnaies. Neuf jours plus tard, il mange la banane en conférence de presse.\n\n## On achète quoi, au juste ?\n\nPas le fruit, qui pourrit et qu’on remplace, mais l’idée. D’autres visiteurs l’ont d’ailleurs mangée : un artiste en 2019, un étudiant à Séoul en 2023, un visiteur au Centre Pompidou-Metz en 2025.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><rect x=\"26\" y=\"20\" width=\"198\" height=\"160\" fill=\"#fffdfb\" /><path d=\"M84 62c0 52 38 86 92 76 8-2 8-12 0-14-38-4-62-28-70-66-4-8-22-6-22 4z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 60l-3-14 14-2 6 12z\" fill=\"#14213d\"/><g transform=\"rotate(-42 124 104)\"><rect x=\"68\" y=\"92\" width=\"112\" height=\"24\" fill=\"#9aa5bd\" fill-opacity=\".92\"/></g></svg>",
+  "titre": "Une banane scotchée au mur s’est vendue 6,2 millions de dollars",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "batte-balle",
+  "aTrier": true,
+  "cree": 1798068006000,
+  "enigme": "Une batte et une balle coûtent 1,10 € ensemble. La batte coûte 1 € de plus que la balle. Combien coûte la balle ?",
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "5 centimes, et non 10. La batte coûte alors 1,05 €, soit bien 1 € de plus.",
+  "resume": "Un calcul de niveau primaire que notre cerveau adore rater.",
+  "texte": "La réponse qui saute aux yeux est 10 centimes. Vérifions : si la balle coûte 0,10 €, la batte coûte un euro de plus, donc 1,10 €. Le total fait 1,20 €. Raté.\n\nAvec une balle à 0,05 €, la batte vaut 1,05 €, et le total tombe bien sur 1,10 €.\n\n## Pourquoi on tombe dans le panneau\n\nLe cerveau découpe 1,10 en « 1 » et « 0,10 » sans attendre la fin de la phrase. Shane Frederick s’en est servi en 2005 dans son test de réflexion cognitive, à côté de l’énigme des nénuphars. La version d’origine est en dollars.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><g transform=\"rotate(40 125 100)\"><path d=\"M112 20c0-14 26-14 26 0l-5 100h-16z\" fill=\"#d9a566\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"117\" y=\"120\" width=\"16\" height=\"40\" fill=\"#8a5a2b\" /><rect x=\"112\" y=\"158\" width=\"26\" height=\"9\" fill=\"#14213d\" /></g><circle cx=\"192\" cy=\"140\" r=\"24\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M178 124c10 10 10 22 0 32M206 124c-10 10-10 22 0 32\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’énigme de la batte et de la balle",
+  "visuels": [],
+  "wow": 7
+ },
+ {
+  "id": "boites-manzoni",
+  "aTrier": true,
+  "cree": 1798068061000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Artist%27s_Shit"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Personne ne sait vraiment ce qu’il y a dedans.",
+  "texte": "En mai 1961, l’Italien Piero Manzoni produit 90 boîtes de conserve de 30 grammes chacune. L’étiquette annonce « Merda d’artista ». Le prix de chaque boîte est celui de son poids en or.\n\nL’or a monté, mais les boîtes bien davantage : en 2016, l’une d’elles est partie à 275 000 euros aux enchères, à Milan.\n\n## Le doute\n\nUn ami de Manzoni a affirmé qu’elles ne contenaient que du plâtre. Impossible de vérifier : l’acier empêche de les radiographier, et en ouvrir une détruirait sa valeur. C’est sans doute la meilleure partie de l’œuvre.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8a5a2b\"/><ellipse cx=\"125\" cy=\"152\" rx=\"64\" ry=\"18\" fill=\"#9aa5bd\"/><rect x=\"61\" y=\"82\" width=\"128\" height=\"70\" fill=\"#fff3d0\" /><ellipse cx=\"125\" cy=\"82\" rx=\"64\" ry=\"18\" fill=\"#dfe6ee\" stroke=\"#9aa5bd\" stroke-width=\"5\"/><rect x=\"61\" y=\"108\" width=\"128\" height=\"22\" fill=\"#ffd166\" /><path d=\"M125 90c-20 0-22-14-10-16-4-10 8-14 10-24 8 6 12 12 8 22 14 2 12 18-8 18z\" fill=\"#5a2d0c\"/></svg>",
+  "titre": "Un artiste a vendu ses excréments en boîte au prix de l’or",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "boule-chevelue",
+  "aTrier": true,
+  "cree": 1798068010000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_la_boule_chevelue"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Un théorème l’affirme, et il parle d’une boule couverte de cheveux.",
+  "texte": "Essaie de coiffer une boule entièrement couverte de cheveux, bien à plat. Impossible : il restera toujours au moins un épi. C’est le théorème de la boule chevelue, démontré par Brouwer en 1912.\n\n## Le rapport avec le vent\n\nRemplace les cheveux par le vent qui souffle à la surface de la Terre. En chaque point, il a une direction et une force. Le théorème dit qu’à tout instant, il existe au moins un endroit où le vent horizontal est nul. C’est souvent l’œil d’un cyclone.\n\nIl ne dit pas où se trouve cet endroit, ce qui le rend parfaitement inutile pour choisir ses vacances. À noter que ça ne marche pas avec un beignet : un anneau chevelu se coiffe très bien.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><circle cx=\"125\" cy=\"108\" r=\"56\" fill=\"#d9a566\" /><path d=\"M181 108q14 17 29 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M178 125q8 21 25 16\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 141q1 22 19 23\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 153q-6 21 11 28\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 161q-12 18 2 30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 164q-17 14 -7 29\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 161q-21 8 -16 25\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 153q-22 1 -23 19\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 141q-21 -6 -28 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 125q-18 -12 -30 2\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M69 108q-14 -17 -29 -7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 91q-8 -21 -25 -16\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 75q-1 -22 -19 -23\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 63q6 -21 -11 -28\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 55q12 -18 -2 -30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 52q17 -14 7 -29\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 55q21 -8 16 -25\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 63q22 -1 23 -19\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 75q21 6 28 -11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M178 91q18 12 30 -2\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"106\" cy=\"102\" r=\"6\" fill=\"#14213d\" /><circle cx=\"144\" cy=\"102\" r=\"6\" fill=\"#14213d\" /><path d=\"M106 126q19 14 38 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Il y a toujours un endroit sur Terre où le vent ne souffle pas",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "buffalo-buffalo",
+  "aTrier": true,
+  "cree": 1798068052000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_buffalo_Buffalo_buffalo_buffalo_buffalo_Buffalo_buffalo"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo.",
+  "texte": "En anglais, « buffalo » peut être trois choses : une ville de l’État de New York, un bison, et un verbe rare qui signifie intimider.\n\nEn français, la phrase donne à peu près : « Les bisons de Buffalo que d’autres bisons de Buffalo intimident intimident à leur tour des bisons de Buffalo. »\n\n## L’origine\n\nDmitri Borgmann, passionné de jeux de lettres, imagine une première version plus courte en 1965. La version à huit mots est devenue célèbre en 1994, grâce à un livre du linguiste Steven Pinker.\n\nChez nous, on se console avec « si six scies scient six cyprès ».",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><g transform=\"translate(112 24) scale(0.9)\"><path d=\"M0 60c-4-34 24-58 58-50 22 4 40 10 48 26l4 34h-12l-4-18H44l-4 26H28l-2-24c-8 10-24 10-26 6z\" fill=\"#8a5a2b\"/><path d=\"M8 34q-8-12 2-20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"42\" r=\"3\" fill=\"#ffffff\" /></g><g transform=\"translate(12 60) scale(1)\"><path d=\"M0 60c-4-34 24-58 58-50 22 4 40 10 48 26l4 34h-12l-4-18H44l-4 26H28l-2-24c-8 10-24 10-26 6z\" fill=\"#5a2d0c\"/><path d=\"M8 34q-8-12 2-20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"42\" r=\"3\" fill=\"#ffffff\" /></g><g transform=\"translate(118 110) scale(1.05)\"><path d=\"M0 60c-4-34 24-58 58-50 22 4 40 10 48 26l4 34h-12l-4-18H44l-4 26H28l-2-24c-8 10-24 10-26 6z\" fill=\"#14213d\"/><path d=\"M8 34q-8-12 2-20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"42\" r=\"3\" fill=\"#ffffff\" /></g></svg>",
+  "titre": "« Buffalo » répété huit fois forme une phrase anglaise correcte",
+  "visuels": [],
+  "wow": 8
+ },
+ {
   "id": "cafe-au-lait",
   "cree": 1798067423225,
+  "enigme": "Tu verses une cuillère de lait dans une tasse de café et tu mélanges. Puis tu reverses une cuillère de ce mélange dans la tasse de lait. Y a‑t‑il plus de lait dans le café, ou plus de café dans le lait ?",
   "liens": [
    {
     "titre": "L’énigme expliquée en 60 secondes par le professeur Fabrizio Bucella",
@@ -10,6 +204,7 @@
   ],
   "nul": 9,
   "origine": "Vu en vidéo",
+  "reponse": "Ni l’un ni l’autre : il y a exactement autant de lait dans le café que de café dans le lait.",
   "resume": "Une cuillère dans un sens, une cuillère dans l’autre, et une question qui piège presque tout le monde.",
   "texte": "Chaque tasse a donné une cuillère et en a reçu une. Pour comprendre, mieux vaut remplacer les liquides par des cartes.\n\n## La preuve avec des cartes\n\nRemplace les liquides par deux tas : 20 cartes rouges et 20 cartes noires.\n\n- Mets 4 rouges dans le tas des noires, puis mélange.\n- Reprends 4 cartes au hasard dans ce tas et remets-les avec les rouges.\n- Imagine que 3 de ces 4 cartes soient noires. Le tas des rouges contient alors 17 rouges et 3 noires.\n- Les 3 rouges qui manquent sont forcément restées dans le tas des noires.\n\n## Pourquoi ça marche toujours\n\nÀ la fin, chaque tas a retrouvé ses 20 cartes. Chaque intruse a donc pris la place d’une carte partie de l’autre côté, et les intruses se compensent. Le résultat ne dépend ni du hasard, ni de la qualité du mélange.\n\nMême chose pour les tasses : chacune retrouve son volume de départ, donc le café qui manque d’un côté a été remplacé par autant de lait.",
   "theme": "Mathématiques",
@@ -21,12 +216,369 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"21\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"270\" fill=\"#fff\"/><text x=\"24\" y=\"36\" font-weight=\"700\">Le tas des rouges, après l’échange</text><rect x=\"24.0\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"53.7\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"83.4\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"113.1\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"142.8\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"172.5\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"202.2\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"231.9\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"261.6\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"291.3\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"321.0\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"350.7\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"380.4\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"410.1\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"439.8\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"469.5\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"499.2\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"528.9\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"558.6\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"588.3\" y=\"50\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><text x=\"24\" y=\"116\">17 rouges et 3 noires, toujours 20 cartes</text><text x=\"24\" y=\"166\" font-weight=\"700\">Le tas des noires, après l’échange</text><rect x=\"24.0\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"53.7\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"83.4\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"113.1\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"142.8\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"172.5\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"202.2\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"231.9\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"261.6\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"291.3\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"321.0\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"350.7\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"380.4\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"410.1\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"439.8\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"469.5\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"499.2\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#141414\"/><rect x=\"528.9\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"558.6\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><rect x=\"588.3\" y=\"180\" width=\"24\" height=\"38\" rx=\"4\" fill=\"#c4342d\"/><text x=\"24\" y=\"246\">17 noires et 3 rouges, toujours 20 cartes</text></svg>"
    }
   ],
-  "wow": 8,
-  "enigme": "Tu verses une cuillère de lait dans une tasse de café et tu mélanges. Puis tu reverses une cuillère de ce mélange dans la tasse de lait. Y a‑t‑il plus de lait dans le café, ou plus de café dans le lait ?",
-  "reponse": "Ni l’un ni l’autre : il y a exactement autant de lait dans le café que de café dans le lait."
+  "wow": 8
+ },
+ {
+  "id": "cercle-humanite",
+  "aTrier": true,
+  "cree": 1798068026000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Valeriepieris_circle"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Il couvre l’Inde, la Chine et leurs voisins, et une bonne part d’océan.",
+  "texte": "Trace sur le globe un cercle de 4 000 kilomètres de rayon, centré sur la mer de Chine méridionale. Il ne couvre qu’environ 10 % de la surface de la planète, océans compris. Pourtant, il contient environ 4,2 milliards d’habitants, soit la moitié de l’humanité.\n\nEn déplaçant le centre vers Yuxi, dans le sud de la Chine, on monte à 4,32 milliards, environ 55 % de la population mondiale.\n\n## Et on peut faire plus petit\n\nEn 2015, l’économiste Danny Quah a proposé un cercle de 3 300 kilomètres seulement, centré sur la Birmanie. Il contient presque toute l’Inde et presque toute la Chine.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><circle cx=\"125\" cy=\"100\" r=\"78\" fill=\"#49a6e0\" /><path d=\"M60 64c30-28 96-34 118-4 10 24-10 34-20 52-10 16-24 8-30-4-8 14-20 4-24-10-18 0-40-8-44-34z\" fill=\"#5fb878\"/><circle cx=\"138\" cy=\"92\" r=\"40\" fill=\"#ff7657\" fill-opacity=\".5\" stroke=\"#ffffff\" stroke-width=\"6\"/><circle cx=\"120\" cy=\"80\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"134\" cy=\"74\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"150\" cy=\"82\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"128\" cy=\"96\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"144\" cy=\"98\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"158\" cy=\"94\" r=\"3.5\" fill=\"#ffffff\" /><circle cx=\"138\" cy=\"112\" r=\"3.5\" fill=\"#ffffff\" /></svg>",
+  "titre": "Plus de la moitié de l’humanité vit à l’intérieur d’un seul cercle",
+  "visuels": [
+   {
+    "legende": "Un dixième de la planète, plus de la moitié des gens.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 216\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"216\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Le cercle centré sur Yuxi</text><text x=\"30\" y=\"78\" text-anchor=\"start\">Part de la surface de la Terre</text><rect x=\"30\" y=\"88\" width=\"40\" height=\"26\" fill=\"#0b8790\" /><text x=\"82\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">environ 10 %</text><text x=\"30\" y=\"152\" text-anchor=\"start\">Part des habitants</text><rect x=\"30\" y=\"162\" width=\"220\" height=\"26\" fill=\"#ff7657\" /><text x=\"262\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">55 %</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "chat-maire",
+  "aTrier": true,
+  "cree": 1798068041000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Stubbs_(cat)"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Stubbs a pris ses fonctions à l’âge de trois mois.",
+  "texte": "En juillet 1997, les habitants de Talkeetna, en Alaska, donnent le titre de maire à un chaton roux nommé Stubbs. Il le garde jusqu’à sa mort, le 21 juillet 2017, à 20 ans. Les touristes venaient le saluer.\n\n## La légende et la vérité\n\nOn raconte qu’il a gagné une élection, les habitants ayant écrit son nom sur les bulletins pour protester contre les candidats. C’est une blague. Talkeetna n’a pas de vrai maire, donc pas d’élection. Son titre était seulement honorifique.\n\nCela fait tout de même vingt ans de mandat sans un seul scandale.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><path d=\"M74 78l-4-46 34 22h42l34-22-4 46c10 50-20 72-51 72s-61-22-51-72z\" fill=\"#f0944a\"/><path d=\"M125 56v20M108 58v14M142 58v14\" fill=\"none\" stroke=\"#b85e1c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"102\" cy=\"96\" r=\"8\" fill=\"#14213d\" /><circle cx=\"148\" cy=\"96\" r=\"8\" fill=\"#14213d\" /><path d=\"M118 112h14l-7 8z\" fill=\"#ff9ec4\"/><path d=\"M125 120q-10 12-20 4M125 120q10 12 20 4M60 106l28 4M60 122l28-4M190 106l-28 4M190 122l-28-4\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 150l146 0-20 50H72z\" fill=\"#14213d\"/><path d=\"M66 150l54 50 12 0 54-50h-22l-38 36-38-36z\" fill=\"#2a4fc9\"/><circle cx=\"125\" cy=\"184\" r=\"13\" fill=\"#ffd166\" /></svg>",
+  "titre": "Un chat a été maire d’un village d’Alaska pendant vingt ans",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "chute-10160-metres",
+  "aTrier": true,
+  "cree": 1798068029000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87"
+   },
+   {
+    "titre": "Sur Wikipédia en français",
+    "url": "https://fr.wikipedia.org/wiki/Vesna_Vulovi%C4%87"
+   }
+  ],
+  "nul": 6,
+  "origine": "Vu sur un site",
+  "resume": "Vesna Vulović n’aurait même pas dû être dans cet avion.",
+  "texte": "Le 26 janvier 1972, un avion de ligne yougoslave explose au-dessus de la Tchécoslovaquie. L’hôtesse Vesna Vulović, 22 ans, tombe avec un morceau de la carlingue. Il atterrit sur une pente boisée et enneigée, ce qui amortit le choc.\n\nElle a le crâne, les jambes, des côtes et des vertèbres cassés, et reste un temps dans le coma. Elle remarchera. D’après elle, la compagnie l’avait confondue avec une autre Vesna en établissant l’équipage.\n\n## Un doute ?\n\nEn 2009, deux journalistes ont affirmé que l’avion volait en réalité beaucoup plus bas. L’aviation civile tchèque a rejeté cette thèse. Le record du Guinness, lui, n’a pas bougé. Elle est morte en 2016, à 66 ans.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><path d=\"M30 60a22 22 0 0 1 30-20 28 28 0 0 1 50 4 20 20 0 0 1 14 26H34z\" fill=\"#fff\"/><path d=\"M160 96a16 16 0 0 1 24-14 20 20 0 0 1 36 6 14 14 0 0 1 6 18h-62z\" fill=\"#fff\"/><circle cx=\"140\" cy=\"68\" r=\"11\" fill=\"#14213d\" /><path d=\"M138 80l-8 34M136 88l-26-12M136 88l24-16M130 114l-18 20M130 114l14 24\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 200l60-40 50 22 60-34 80 40v12z\" fill=\"#fff\"/><path d=\"M30 176l12-32 12 32z\" fill=\"#1c5c33\"/><path d=\"M184 176l12-32 12 32z\" fill=\"#1c5c33\"/><path d=\"M206 176l12-32 12 32z\" fill=\"#1c5c33\"/></svg>",
+  "titre": "Elle est tombée de 10 160 mètres sans parachute, et elle a survécu",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "cleopatre-lune",
+  "aTrier": true,
+  "cree": 1798068014000,
+  "liens": [
+   {
+    "titre": "Cléopâtre sur Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII"
+   },
+   {
+    "titre": "La pyramide de Khéops sur Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Entre la pyramide et elle, 2 500 ans. Entre elle et les pas sur la Lune, 2 000.",
+  "texte": "On range Cléopâtre et les pyramides dans le même tiroir, « l’Égypte ancienne ». Mais la grande pyramide de Khéops date d’environ 2560 avant notre ère. Cléopâtre naît en 69 avant notre ère, soit près de 2 500 ans plus tard.\n\nEntre sa mort, en 30 avant notre ère, et les premiers pas sur la Lune en 1969, il s’écoule à peine 2 000 ans.\n\n## Pour se rendre compte\n\nPour Cléopâtre, les pyramides étaient déjà des monuments antiques, plus vieux à ses yeux que l’Empire romain aux nôtres.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><circle cx=\"200\" cy=\"42\" r=\"22\" fill=\"#fff3d0\" /><path d=\"M0 170L78 60l78 110z\" fill=\"#f3d08a\"/><path d=\"M78 60l78 110H98z\" fill=\"#a8741a\"/><path d=\"M130 170l46-66 46 66z\" fill=\"#f3d08a\"/><path d=\"M176 104l46 66h-34z\" fill=\"#a8741a\"/><rect x=\"0\" y=\"170\" width=\"250\" height=\"30\" fill=\"#7b4a21\" /></svg>",
+  "titre": "Cléopâtre est plus proche de nous que de la grande pyramide",
+  "visuels": [
+   {
+    "legende": "En corail, la durée la plus courte.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"347.006\" y=\"142\" width=\"242.994\" height=\"16\" fill=\"#ff7657\" /><path d=\"M50 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"50\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">vers −2560</text><text x=\"50\" y=\"74\" text-anchor=\"start\">Pyramide</text><text x=\"50\" y=\"98\" text-anchor=\"start\">de Khéops</text><path d=\"M347 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"347.006\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"347.006\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">−69</text><text x=\"347.006\" y=\"240\" text-anchor=\"middle\">Naissance</text><text x=\"347.006\" y=\"264\" text-anchor=\"middle\">de Cléopâtre</text><path d=\"M590 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"590\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"590\" y=\"48\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">1969</text><text x=\"590\" y=\"74\" text-anchor=\"end\">Premiers pas</text><text x=\"590\" y=\"98\" text-anchor=\"end\">sur la Lune</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "concert-639-ans",
+  "aTrier": true,
+  "cree": 1798068057000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/As_Slow_as_Possible"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il a débuté par un silence de dix-sept mois.",
+  "texte": "John Cage a composé une pièce intitulée As Slow as Possible, « aussi lentement que possible ». À Halberstadt, en Allemagne, on l’a pris au mot : un orgue la joue dans une église depuis le 5 septembre 2001. Elle durera 639 ans.\n\nComme la partition commence par une pause, les premiers tuyaux n’ont sonné qu’en février 2003.\n\n## Le prochain rendez-vous\n\nUn changement de note est un événement. Le dernier a eu lieu le 5 août 2026, le prochain est prévu le 5 octobre 2027. Entre les deux, c’est le même son, sans interruption, jour et nuit.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><rect x=\"42\" y=\"84\" width=\"16\" height=\"76\" fill=\"#ffd166\" /><path d=\"M44 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"66\" y=\"62\" width=\"16\" height=\"98\" fill=\"#ffd166\" /><path d=\"M68 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"90\" y=\"42\" width=\"16\" height=\"118\" fill=\"#ffd166\" /><path d=\"M92 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"114\" y=\"28\" width=\"16\" height=\"132\" fill=\"#ffd166\" /><path d=\"M116 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"138\" y=\"42\" width=\"16\" height=\"118\" fill=\"#ffd166\" /><path d=\"M140 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"162\" y=\"62\" width=\"16\" height=\"98\" fill=\"#ffd166\" /><path d=\"M164 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"186\" y=\"84\" width=\"16\" height=\"76\" fill=\"#ffd166\" /><path d=\"M188 138h12l-6-12z\" fill=\"#14213d\"/><rect x=\"30\" y=\"158\" width=\"190\" height=\"22\" fill=\"#8a5a2b\" /><rect x=\"44\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"62\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"80\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"98\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"116\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"134\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"152\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"170\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /><rect x=\"188\" y=\"162\" width=\"14\" height=\"14\" fill=\"#ffffff\" /></svg>",
+  "titre": "Un concert commencé en 2001 doit se terminer en 2640",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "corde-equateur",
+  "aTrier": true,
+  "cree": 1798068001000,
+  "enigme": "Une corde fait exactement le tour de la Terre, bien serrée sur l’équateur. On la rallonge d’un mètre et on la soulève partout de la même hauteur. Peut-on glisser dessous une feuille de papier, une souris ou un chat ?",
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/String_girdling_Earth"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "reponse": "Un chat ! La corde se soulève d’environ 16 centimètres partout.",
+  "resume": "On rallonge d’un seul mètre une corde de 40 000 kilomètres. De combien se soulève-t-elle ?",
+  "texte": "Le tour d’un cercle vaut 2 × π × rayon. Si on ajoute 1 mètre au tour, le rayon augmente donc de 1 ÷ (2 × π), soit environ 16 centimètres. La taille de départ n’apparaît nulle part dans ce calcul.\n\n## Le plus étrange\n\nLe résultat est exactement le même autour d’un ballon, d’une pièce de monnaie ou du Soleil : un mètre de corde en plus donne toujours 16 centimètres d’écart.\n\nDans l’autre sens, pour soulever la corde d’un mètre tout autour de la Terre, il suffit de la rallonger d’environ 6,3 mètres.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><circle cx=\"125\" cy=\"104\" r=\"66\" fill=\"#49a6e0\" /><path d=\"M88 74c18-14 34 4 26 18s-20 6-24 20-22-8-20-20 10-12 18-18zM138 108c14-8 34 0 32 14s-20 32-30 24-14-30-2-38z\" fill=\"#5fb878\"/><ellipse cx=\"125\" cy=\"104\" rx=\"84\" ry=\"22\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\"/><path d=\"M62 90a66 66 0 0 1 126 0z\" fill=\"#49a6e0\"/></svg>",
+  "titre": "L’énigme de la corde autour de la Terre",
+  "visuels": [
+   {
+    "legende": "L’écart est très exagéré sur le dessin.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"270\" fill=\"#fff\"/><path d=\"M130 240a190 190 0 0 1 380 0z\" fill=\"#cfe8f7\"/><path d=\"M130 240a190 190 0 0 1 380 0\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 240a220 220 0 0 1 440 0\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"150\" text-anchor=\"middle\">La Terre, ou un ballon,</text><text x=\"320\" y=\"178\" text-anchor=\"middle\">ou une pièce de monnaie</text><text x=\"320\" y=\"212\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Écart : toujours 16 cm</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "crevette-pistolet",
+  "aTrier": true,
+  "cree": 1798068038000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Alpheidae"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Elle claque de la pince, et la proie est assommée.",
+  "texte": "La crevette-pistolet ferme sa grosse pince si vite qu’elle projette un jet d’eau. Une bulle se forme, file à environ 90 km/h, puis implose.\n\nAu moment de l’implosion, la température dépasserait 4 700 °C pendant un instant infime. La surface du Soleil est à environ 5 500 °C. La bulle émet même un éclair de lumière, trop faible pour nos yeux.\n\n## Et le bruit\n\nLe claquement peut atteindre 218 décibels, mesurés sous l’eau. Attention à ne pas comparer directement avec les décibels dans l’air : l’échelle n’est pas la même.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1d5fa8\"/><path d=\"M30 140c0-44 46-60 84-48 18 6 24 22 20 36-8 22-52 30-104 12z\" fill=\"#ff7657\"/><path d=\"M58 96c6 14 6 32 0 48M82 90c6 16 6 38 0 58\" fill=\"none\" stroke=\"#b8401f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M124 100c10-26 40-34 62-22l-26 16 30 6c-14 20-46 22-66 0z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"118\" cy=\"104\" r=\"4\" fill=\"#14213d\" /><circle cx=\"212\" cy=\"72\" r=\"20\" fill=\"#ffd166\" /><circle cx=\"212\" cy=\"72\" r=\"11\" fill=\"#ffffff\" /><path d=\"M212 40v-14M240 60l8-8M186 52l-10-10M236 92l8 10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 146l-8 22M70 150l-4 22M92 150l2 22\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une crevette tire des bulles presque aussi chaudes que le Soleil",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "danse-strasbourg",
+  "aTrier": true,
+  "cree": 1798068016000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "La ville a cru bien faire en engageant des musiciens.",
+  "texte": "En juillet 1518, une femme se met à danser dans une rue de Strasbourg. Elle continue pendant plusieurs jours. En une semaine, une trentaine de personnes la rejoignent. Au bout d’un mois, elles sont environ 400.\n\nLes médecins parlent de « sang trop chaud » et conseillent de laisser les danseurs s’épuiser. La ville installe donc une scène et paie des musiciens pour les accompagner.\n\n## Ce qu’on ne sait pas\n\nLa cause reste un mystère. On lit souvent que des danseurs en sont morts, mais aucun auteur de l’époque ne le mentionne. À prendre avec prudence, donc.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><circle cx=\"56\" cy=\"58\" r=\"13\" fill=\"#ffffff\" /><path d=\"M56 72v44M56 84l-24 -18M56 84l24 12M56 116l-18 38M56 116l26 22l4 18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"58\" r=\"13\" fill=\"#ffffff\" /><path d=\"M125 72v44M125 84l24 -18M125 84l-24 12M125 116l18 38M125 116l-26 22l4 18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"194\" cy=\"58\" r=\"13\" fill=\"#ffffff\" /><path d=\"M194 72v44M194 84l-24 -18M194 84l24 12M194 116l-18 38M194 116l26 22l4 18\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"162\" width=\"210\" height=\"8\" fill=\"#14213d\" /></svg>",
+  "titre": "En 1518, des centaines de Strasbourgeois n’arrivaient plus à s’arrêter de danser",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "deux-bombes",
+  "aTrier": true,
+  "cree": 1798068027000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+   },
+   {
+    "titre": "Sur Wikipédia en français",
+    "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+   }
+  ],
+  "nul": 3,
+  "origine": "Vu sur un site",
+  "resume": "Tsutomu Yamaguchi racontait la première quand la seconde est tombée.",
+  "texte": "Le 6 août 1945, Tsutomu Yamaguchi termine une mission à Hiroshima pour Mitsubishi. La bombe explose à environ 3 kilomètres de lui. Gravement brûlé, il passe la nuit dans un abri, puis rentre chez lui en train. Il habite Nagasaki.\n\nLe 9 août, couvert de bandages, il retourne travailler. Il est en train d’expliquer à son supérieur ce qu’il a vu quand la seconde bombe explose, encore une fois à environ 3 kilomètres.\n\n## La suite\n\nLe Japon a reconnu officiellement sa présence aux deux endroits en 2009. Il est mort en janvier 2010, à 93 ans. D’autres personnes ont vécu les deux explosions, mais c’est la seule à avoir été reconnue ainsi par l’État.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"62\" cy=\"64\" r=\"30\" fill=\"#ffd9a0\" /><circle cx=\"62\" cy=\"64\" r=\"17\" fill=\"#ffffff\" /><circle cx=\"62\" cy=\"64\" r=\"46\" fill=\"#ff7657\" fill-opacity=\".35\"/><circle cx=\"188\" cy=\"64\" r=\"30\" fill=\"#ffd9a0\" /><circle cx=\"188\" cy=\"64\" r=\"17\" fill=\"#ffffff\" /><circle cx=\"188\" cy=\"64\" r=\"46\" fill=\"#ff7657\" fill-opacity=\".35\"/><rect x=\"0\" y=\"160\" width=\"250\" height=\"40\" fill=\"#2c3d63\" /><circle cx=\"125\" cy=\"112\" r=\"12\" fill=\"#ffffff\" /><path d=\"M125 126v30M125 134l-14 12M125 134l14 12M125 156l-9 24M125 156l9 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un homme a survécu aux deux bombes atomiques",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "echiquier-grains",
+  "aTrier": true,
+  "cree": 1798068008000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_l%27%C3%A9chiquier_de_Sissa"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Un grain sur la première case, deux sur la deuxième, quatre sur la troisième…",
+  "texte": "Selon la légende, le sage Sissa invente les échecs pour un roi qui s’ennuie. Comme récompense, il demande un grain de riz sur la première case, deux sur la deuxième, et ainsi de suite en doublant. Le roi trouve la demande bien modeste.\n\nLe total donne 18 446 744 073 709 551 615 grains, soit environ 738 milliards de tonnes. La production mondiale de riz était de 776 millions de tonnes en 2022. Il faudrait donc environ 950 ans de récoltes.\n\n## Le détail amusant\n\nLa dernière case contient à elle seule un grain de plus que toutes les autres réunies.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7b4a21\"/><rect x=\"53\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><circle cx=\"62\" cy=\"37\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"77\" cy=\"34\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"83\" cy=\"40\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"95\" cy=\"35\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"101\" cy=\"41\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"94\" cy=\"43\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"102\" cy=\"33\" r=\"3\" fill=\"#ffffff\" /></svg>",
+  "titre": "Du riz doublé sur 64 cases coûterait 950 ans de récoltes mondiales",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "etoile-neutrons",
+  "aTrier": true,
+  "cree": 1798068047000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Neutron_star"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Plus de cinq milliards de tonnes dans une petite cuillère.",
+  "texte": "Quand une très grosse étoile meurt, son cœur peut s’effondrer sur lui-même. Il reste une boule d’environ 10 kilomètres de rayon, qui contient plus de matière que le Soleil tout entier. C’est une étoile à neutrons.\n\nLa matière y est tellement tassée qu’une seule cuillère à café dépasserait 5 500 milliards de kilos.\n\n## Et ça tourne\n\nLa plus rapide que l’on connaisse fait 716 tours sur elle-même par seconde. Bien plus vite qu’un mixeur de cuisine, pour un objet de la taille d’une ville.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><path d=\"M24 112h112\" fill=\"none\" stroke=\"#dfe6ee\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"168\" cy=\"112\" rx=\"42\" ry=\"20\" fill=\"#dfe6ee\"/><circle cx=\"168\" cy=\"92\" r=\"25\" fill=\"#9fe0ff\" /><circle cx=\"160\" cy=\"84\" r=\"9\" fill=\"#ffffff\" /><path d=\"M168 58V22M202 78l26-20M134 78l-26-20\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une cuillère à café d’étoile à neutrons pèserait 900 pyramides de Khéops",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "frontiere-france",
+  "aTrier": true,
+  "cree": 1798068033000,
+  "enigme": "Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ?",
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_le_Br%C3%A9sil_et_la_France"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Le Brésil ! 730 kilomètres, grâce à la Guyane.",
+  "resume": "L’Espagne ? La Belgique ? L’Italie ? Non plus.",
+  "texte": "La plus longue frontière terrestre de la France est celle qu’elle partage avec le Brésil : 730 kilomètres. Elle longe la Guyane, qui fait partie de la France à part entière.\n\nLa frontière avec l’Espagne arrive derrière, avec environ une centaine de kilomètres de moins.\n\n## Pour aller plus loin\n\nLa Guyane touche aussi le Suriname. La France a donc deux voisins terrestres en Amérique du Sud. Et l’on peut passer directement du Brésil à un territoire de l’Union européenne en traversant un fleuve, l’Oyapock.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><rect x=\"0\" y=\"150\" width=\"250\" height=\"50\" fill=\"#1c3a96\" /><rect x=\"70\" y=\"60\" width=\"14\" height=\"104\" fill=\"#fffdfb\" /><rect x=\"166\" y=\"60\" width=\"14\" height=\"104\" fill=\"#fffdfb\" /><g transform=\"rotate(-7 125 92)\"><rect x=\"56\" y=\"82\" width=\"140\" height=\"20\" fill=\"#ffffff\" /><rect x=\"56\" y=\"82\" width=\"20\" height=\"20\" fill=\"#c4342d\" /><rect x=\"96\" y=\"82\" width=\"20\" height=\"20\" fill=\"#c4342d\" /><rect x=\"136\" y=\"82\" width=\"20\" height=\"20\" fill=\"#c4342d\" /><rect x=\"176\" y=\"82\" width=\"20\" height=\"20\" fill=\"#c4342d\" /></g><circle cx=\"77\" cy=\"52\" r=\"11\" fill=\"#ffd166\" /><circle cx=\"173\" cy=\"52\" r=\"11\" fill=\"#ffd166\" /></svg>",
+  "titre": "L’énigme de la plus longue frontière de la France",
+  "visuels": [
+   {
+    "legende": "La Guyane change tout au classement.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 216\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"216\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Les deux plus longues frontières terrestres</text><text x=\"30\" y=\"78\" text-anchor=\"start\">France et Brésil</text><rect x=\"30\" y=\"88\" width=\"400\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"442\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">730 km</text><text x=\"30\" y=\"152\" text-anchor=\"start\">France et Espagne</text><rect x=\"30\" y=\"162\" width=\"345.205\" height=\"26\" fill=\"#e2711d\" /><text x=\"387.205\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">environ 630 km</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "ghoti",
+  "aTrier": true,
+  "cree": 1798068053000,
+  "enigme": "Un plaisantin a inventé le mot « ghoti » pour se moquer de l’orthographe anglaise. Quel mot anglais très courant faut-il entendre quand on le prononce ?",
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Ghoti"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "reponse": "« Fish », le poisson : gh comme dans enough, o comme dans women, ti comme dans nation.",
+  "resume": "Cinq lettres, une prononciation que personne ne devine.",
+  "texte": "Il suffit de piocher dans l’orthographe anglaise :\n\n- « gh » se prononce F, comme dans enough\n- « o » se prononce I, comme dans women\n- « ti » se prononce CH, comme dans nation\n\nMis bout à bout, cela donne « fish », le poisson.\n\n## Qui a trouvé ça ?\n\nOn l’attribue presque toujours à l’écrivain George Bernard Shaw, mais rien ne le prouve. La blague circulait déjà dans une lettre de 1855, avant sa naissance. Et les inventeurs du klingon, la langue de Star Trek, ont bien aimé : dans cette langue, « poisson » se dit ghotI’.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M46 46h158v84H122l-34 32v-32H46z\" fill=\"#fffdfb\"/><circle cx=\"90\" cy=\"88\" r=\"10\" fill=\"#ff7657\" /><circle cx=\"125\" cy=\"88\" r=\"10\" fill=\"#ff7657\" /><circle cx=\"160\" cy=\"88\" r=\"10\" fill=\"#ff7657\" /></svg>",
+  "titre": "L’énigme du mot anglais « ghoti »",
+  "visuels": [],
+  "wow": 8
+ },
+ {
+  "id": "golf-lune",
+  "aTrier": true,
+  "cree": 1798068044000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Alan_Shepard"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il croyait avoir envoyé sa balle à des kilomètres. On a mesuré.",
+  "texte": "En février 1971, à la fin de la mission Apollo 14, Alan Shepard sort une tête de club de golf, un fer 6. Il la fixe au manche d’un outil qui sert à ramasser des échantillons, puis frappe deux balles.\n\nÀ la deuxième, il s’exclame qu’elle part « à des miles et des miles ».\n\n## La vérité, des années plus tard\n\nEn analysant les films de l’époque, on a retrouvé la distance : 22 mètres pour la première balle, 37 mètres pour la seconde. À sa décharge, il jouait en combinaison spatiale. Les deux balles sont toujours là-haut.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"204\" cy=\"52\" r=\"20\" fill=\"#49a6e0\" /><path d=\"M0 158q60-22 125-8t125-6v56H0z\" fill=\"#c9ced8\"/><ellipse cx=\"60\" cy=\"176\" rx=\"20\" ry=\"6\" fill=\"#a3aaba\"/><circle cx=\"92\" cy=\"58\" r=\"20\" fill=\"#fff\" /><rect x=\"80\" y=\"50\" width=\"28\" height=\"15\" fill=\"#ffd166\" rx=\"7\"/><rect x=\"74\" y=\"80\" width=\"38\" height=\"42\" fill=\"#fff\" rx=\"9\"/><path d=\"M82 122l-6 32M104 122l8 32\" fill=\"none\" stroke=\"#fff\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 92l24 18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 108l26 40h12\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"182\" cy=\"146\" r=\"6\" fill=\"#ffffff\" /></svg>",
+  "titre": "Un astronaute a joué au golf sur la Lune",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "goutte-de-poix",
+  "aTrier": true,
+  "cree": 1798068049000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Neuf gouttes en presque un siècle, et des rendez-vous manqués de très peu.",
+  "texte": "En 1927, à l’université du Queensland, en Australie, Thomas Parnell verse de la poix chaude dans un entonnoir. Froide, elle casse comme du verre sous un marteau. Il veut montrer que c’est pourtant un liquide. En 1930, il ouvre l’entonnoir. Et on attend.\n\nHuit gouttes sont tombées entre 1938 et 2000. La neuvième s’est détachée en 2014, pendant qu’on manipulait la cloche.\n\n## La malchance\n\nEn 1988, le responsable, John Mainstone, était sorti boire quelque chose au moment de la chute. En 2000, la caméra est tombée en panne. La poix est environ 230 milliards de fois plus épaisse que l’eau. L’expérience a reçu un prix Ig Nobel en 2005.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><path d=\"M66 176V74c0-66 118-66 118 0v102z\" fill=\"#fff3d0\"/><path d=\"M88 66h74l-28 40v14h-18v-14z\" fill=\"#14213d\"/><path d=\"M121 118h8c0 14 6 16 6 24a10 10 0 0 1-20 0c0-8 6-10 6-24z\" fill=\"#14213d\"/><path d=\"M100 172c0-22 50-22 50 0z\" fill=\"#cfe8f7\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 170q17-14 34 0z\" fill=\"#14213d\"/><rect x=\"50\" y=\"174\" width=\"150\" height=\"12\" fill=\"#7b4a21\" /></svg>",
+  "titre": "Une expérience attend depuis 1930 que des gouttes tombent",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "guerre-38-minutes",
+  "aTrier": true,
+  "cree": 1798068015000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Le Royaume-Uni contre Zanzibar, un matin d’août 1896.",
+  "texte": "Le 25 août 1896, le sultan de Zanzibar meurt soudainement. Khalid ben Barghach prend sa place sans l’accord des Britanniques, pourtant exigé par un traité. Ils lui donnent jusqu’au 27 août à 9 heures pour quitter le palais.\n\nIl refuse. Les navires ouvrent le feu à 9 h 02. Environ 38 minutes plus tard, tout est fini.\n\n## Un bilan très déséquilibré\n\nLa rapidité ne rend pas l’affaire légère : environ 500 personnes sont tuées ou blessées du côté de Zanzibar, civils compris. Côté britannique, on compte un seul blessé. Selon les sources, la durée varie de 38 à 45 minutes, ce qui reste un record.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><circle cx=\"125\" cy=\"98\" r=\"64\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"7\"/><path d=\"M125 98V52A46 46 0 1 1 90 128z\" fill=\"#ffd166\"/><path d=\"M125 98V50M125 98l-35 30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"98\" r=\"7\" fill=\"#14213d\" /></svg>",
+  "titre": "La guerre la plus courte de l’histoire a duré 38 minutes",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "guerre-emeus",
+  "aTrier": true,
   "cree": 1798007200000,
   "liens": [
    {
@@ -47,11 +599,124 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 230\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"230\" fill=\"#fff\"/><text x=\"30\" y=\"40\" font-weight=\"700\">Ce que le major a compté</text><rect x=\"30\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"64\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"98\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"132\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"166\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"200\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"234\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"268\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"302\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><rect x=\"336\" y=\"66\" width=\"15\" height=\"46\" rx=\"7\" fill=\"#e2711d\"/><text x=\"390\" y=\"97\" font-size=\"30\" font-weight=\"700\">= 1 émeu</text><text x=\"30\" y=\"160\">9 860 balles pour 986 émeus revendiqués,</text><text x=\"30\" y=\"188\">sur environ 20 000 oiseaux présents.</text></svg>"
    }
   ],
-  "wow": 9,
-  "aTrier": true
+  "wow": 9
+ },
+ {
+  "id": "guillotine-star-wars",
+  "aTrier": true,
+  "cree": 1798068017000,
+  "liens": [
+   {
+    "titre": "La dernière exécution, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Hamida_Djandoubi"
+   },
+   {
+    "titre": "La sortie du film, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Le film sort en mai 1977. La dernière exécution a lieu en septembre.",
+  "texte": "Star Wars sort aux États-Unis le 25 mai 1977. Le 10 septembre de la même année, à 4 h 40 du matin, Hamida Djandoubi est guillotiné à la prison des Baumettes, à Marseille.\n\nC’est la dernière exécution en France, et la dernière à la guillotine dans le monde. La peine de mort est abolie en France en 1981.\n\n## Pourquoi ça surprend\n\nLa guillotine évoque la Révolution, les perruques et les charrettes. On oublie qu’elle est restée en service pendant presque deux siècles, jusqu’à l’époque des sabres laser.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><rect x=\"70\" y=\"26\" width=\"9\" height=\"146\" fill=\"#8a5a2b\" /><rect x=\"126\" y=\"26\" width=\"9\" height=\"146\" fill=\"#8a5a2b\" /><rect x=\"62\" y=\"20\" width=\"81\" height=\"11\" fill=\"#8a5a2b\" /><path d=\"M79 44h47v26l-47 22z\" fill=\"#dfe6ee\"/><rect x=\"56\" y=\"168\" width=\"94\" height=\"10\" fill=\"#8a5a2b\" /><g transform=\"rotate(24 196 110)\"><rect x=\"191\" y=\"40\" width=\"10\" height=\"92\" fill=\"#7dff9b\" rx=\"5\"/><rect x=\"189\" y=\"132\" width=\"14\" height=\"34\" fill=\"#c9d3ee\" /></g></svg>",
+  "titre": "La France guillotinait encore quand Star Wars est sorti au cinéma",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "hotel-hilbert",
+  "aTrier": true,
+  "cree": 1798068013000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_de_Hilbert"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il suffit de demander à tout le monde de se décaler d’une chambre.",
+  "texte": "Imagine un hôtel avec une infinité de chambres, toutes occupées. Un client arrive. Le patron demande à chacun de passer dans la chambre suivante : la 1 va dans la 2, la 2 dans la 3, et ainsi de suite. La chambre 1 est libre.\n\n## Et si un car arrive avec une infinité de passagers ?\n\nPas de souci. Chacun va dans la chambre dont le numéro est le double du sien. Toutes les chambres impaires se libèrent, et il y en a une infinité.\n\nLe mathématicien David Hilbert a raconté cette histoire dans une conférence en 1925, pour montrer à quel point l’infini se moque de notre bon sens.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><rect x=\"70\" y=\"26\" width=\"110\" height=\"150\" fill=\"#fffdfb\" /><rect x=\"82\" y=\"40\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"105\" y=\"40\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"128\" y=\"40\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"151\" y=\"40\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"82\" y=\"66\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"105\" y=\"66\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"128\" y=\"66\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"151\" y=\"66\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"82\" y=\"92\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"105\" y=\"92\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"128\" y=\"92\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"151\" y=\"92\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"82\" y=\"118\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"105\" y=\"118\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"128\" y=\"118\" width=\"15\" height=\"17\" fill=\"#ffd166\" /><rect x=\"151\" y=\"118\" width=\"15\" height=\"17\" fill=\"#14213d\" /><rect x=\"113\" y=\"148\" width=\"24\" height=\"28\" fill=\"#14213d\" /><rect x=\"58\" y=\"176\" width=\"134\" height=\"8\" fill=\"#14213d\" /></svg>",
+  "titre": "Un hôtel infini et complet a toujours de la place",
+  "visuels": [
+   {
+    "legende": "Tout le monde se décale d’une chambre.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 210\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"210\" fill=\"#fff\"/><rect x=\"40\" y=\"60\" width=\"92\" height=\"80\" fill=\"#d8f0dd\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"86\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">1</text><rect x=\"152\" y=\"60\" width=\"92\" height=\"80\" fill=\"#ffe1d9\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"198\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">2</text><rect x=\"264\" y=\"60\" width=\"92\" height=\"80\" fill=\"#ffe1d9\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"310\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">3</text><rect x=\"376\" y=\"60\" width=\"92\" height=\"80\" fill=\"#ffe1d9\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"422\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">4</text><rect x=\"488\" y=\"60\" width=\"92\" height=\"80\" fill=\"#ffe1d9\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"534\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">5</text><path d=\"M86 52q56-34 104-4l-10-10m10 10l-13 3\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M198 52q56-34 104-4l-10-10m10 10l-13 3\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 52q56-34 104-4l-10-10m10 10l-13 3\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M422 52q56-34 104-4l-10-10m10 10l-13 3\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"40\" y=\"180\" text-anchor=\"start\">La chambre 1 est libre, et ça continue à l’infini.</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "ile-des-faisans",
+  "aTrier": true,
+  "cree": 1798068031000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_des_Faisans"
+   },
+   {
+    "titre": "Les dates exactes, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pheasant_Island"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Espagnole de février à juillet, française d’août à janvier.",
+  "texte": "L’île des Faisans se trouve au milieu de la Bidassoa, le fleuve qui sépare Hendaye d’Irun. Du 1er février au 31 juillet, l’Espagne l’administre. Du 1er août au 31 janvier, c’est la France. Et ça recommence chaque année, depuis une convention de 1901.\n\nElle mesure environ 210 mètres de long et 40 de large. Personne n’y habite.\n\n## Pourquoi elle\n\nC’est là que la France et l’Espagne ont négocié le traité des Pyrénées, au 17e siècle, parce qu’aucune ne voulait se déplacer chez l’autre. On y a aussi arrangé le mariage de Louis XIV.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><ellipse cx=\"125\" cy=\"140\" rx=\"92\" ry=\"30\" fill=\"#5fb878\"/><path d=\"M20 178q14-10 28 0t28 0 28 0 28 0 28 0 28 0 28 0\" fill=\"none\" stroke=\"#cfe8f7\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 136V44\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M162 136V44\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"91\" y=\"46\" width=\"14\" height=\"34\" fill=\"#2a4fc9\" /><rect x=\"105\" y=\"46\" width=\"14\" height=\"34\" fill=\"#ffffff\" /><rect x=\"119\" y=\"46\" width=\"14\" height=\"34\" fill=\"#c4342d\" /><rect x=\"165\" y=\"46\" width=\"44\" height=\"9\" fill=\"#c4342d\" /><rect x=\"165\" y=\"55\" width=\"44\" height=\"16\" fill=\"#ffd166\" /><rect x=\"165\" y=\"71\" width=\"44\" height=\"9\" fill=\"#c4342d\" /></svg>",
+  "titre": "Une île change de pays tous les six mois",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "iles-diomede",
+  "aTrier": true,
+  "cree": 1798068032000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Diom%C3%A8de"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "On les surnomme l’île d’hier et l’île de demain.",
+  "texte": "Entre la Sibérie et l’Alaska, la Grande Diomède est russe et la Petite Diomède est américaine. Moins de 4 kilomètres les séparent. Mais la ligne de changement de date passe exactement entre les deux.\n\nQuand il est midi un lundi sur la Petite Diomède, il est déjà 9 heures du matin le mardi sur la Grande. En été, le décalage est de 20 heures.\n\n## Voir demain depuis sa fenêtre\n\nPar temps clair, un habitant de la Petite Diomède peut donc regarder une île où l’on est déjà le lendemain. La Russie et les États-Unis se retrouvent ici à une distance qu’un bon marcheur ferait en moins d’une heure.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M0 150l14-52 34-26 40 12 24 66z\" fill=\"#6b7a8f\"/><path d=\"M160 150l12-34 26-16 30 10 22 40z\" fill=\"#8a97a8\"/><rect x=\"0\" y=\"148\" width=\"250\" height=\"52\" fill=\"#0a5c66\" /><path d=\"M136 20V190\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"10 11\"/><circle cx=\"54\" cy=\"38\" r=\"17\" fill=\"#ffd166\" /><path d=\"M204 24a18 18 0 1 0 14 30 22 22 0 0 1-14-30z\" fill=\"#ffffff\"/></svg>",
+  "titre": "Deux îles séparées de 3,8 kilomètres ont 21 heures de décalage",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "inondation-melasse",
+  "aTrier": true,
+  "cree": 1798068019000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Huit mètres de haut, lancée à 56 kilomètres par heure.",
+  "texte": "Le 15 janvier 1919, vers midi et demi, un immense réservoir cède dans le nord de Boston. Il contenait 8 700 mètres cubes de mélasse, un sirop de sucre très épais.\n\nLa vague atteint environ 8 mètres de haut et avance à près de 56 km/h. Elle emporte tout sur son passage.\n\n## Une vraie catastrophe\n\nLe mot prête à sourire, mais l’accident a tué 21 personnes et en a blessé environ 150. On pense que la mélasse est lente. En grande quantité et poussée par son propre poids, elle ne l’est plus du tout.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><rect x=\"20\" y=\"60\" width=\"40\" height=\"112\" fill=\"#fffdfb\" /><rect x=\"66\" y=\"84\" width=\"34\" height=\"88\" fill=\"#e8d9c0\" /><rect x=\"28\" y=\"72\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"42\" y=\"72\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"28\" y=\"94\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"42\" y=\"94\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"28\" y=\"116\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"42\" y=\"116\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"28\" y=\"138\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"42\" y=\"138\" width=\"8\" height=\"12\" fill=\"#14213d\" /><path d=\"M250 200H40c24-10 34-30 40-54 14-58 66-92 112-78-26 6-36 22-32 40 14-18 52-24 90-6z\" fill=\"#5a2d0c\"/><path d=\"M110 130c12-24 32-40 54-44\" fill=\"none\" stroke=\"#a8632a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "En 1919, Boston a été submergée par une vague de mélasse",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "jeu-52-cartes",
+  "aTrier": true,
   "cree": 1798010800000,
   "liens": [
    {
@@ -76,11 +741,35 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><g font-size=\"19\"><text x=\"30\" y=\"40\" font-weight=\"700\">Nombre de zéros après le premier chiffre</text><text x=\"30\" y=\"84\">Secondes depuis le Big Bang</text><rect x=\"30\" y=\"94\" width=\"145\" height=\"26\" fill=\"#0b8790\"/><text x=\"188\" y=\"114\" font-weight=\"700\">17 zéros</text><text x=\"30\" y=\"166\">Ordres possibles d’un jeu de 52 cartes</text><rect x=\"30\" y=\"176\" width=\"570\" height=\"26\" fill=\"#2a4fc9\"/><text x=\"590\" y=\"196\" fill=\"#fff\" text-anchor=\"end\" font-weight=\"700\">67 zéros</text></g></svg>"
    }
   ],
-  "wow": 10,
-  "aTrier": true
+  "wow": 10
+ },
+ {
+  "id": "joconde-volee",
+  "aTrier": true,
+  "cree": 1798068060000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde"
+   },
+   {
+    "titre": "La Joconde, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Mona_Lisa"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Et la police a interrogé Picasso.",
+  "texte": "Le 21 août 1911, un lundi, la Joconde quitte le Louvre. On ne s’en aperçoit que le lendemain. Les visiteurs affluent alors pour regarder l’endroit où elle n’est plus, plus nombreux qu’à l’époque où elle y était.\n\nLa police arrête le poète Guillaume Apollinaire, puis interroge son ami Pablo Picasso. Les deux sont innocentés.\n\n## Le vrai voleur\n\nC’est Vincenzo Peruggia, un vitrier qui avait travaillé pour le musée. Il garde le tableau chez lui pendant plus de deux ans, puis tente de le vendre à Florence, en 1913. Il voulait, dit-il, le rendre à l’Italie.\n\nCette histoire a beaucoup fait pour la célébrité du tableau.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7d1f1b\"/><rect x=\"24\" y=\"34\" width=\"46\" height=\"58\" fill=\"#ffd166\" /><rect x=\"31\" y=\"41\" width=\"32\" height=\"44\" fill=\"#3f8f6b\" /><rect x=\"180\" y=\"34\" width=\"46\" height=\"58\" fill=\"#ffd166\" /><rect x=\"187\" y=\"41\" width=\"32\" height=\"44\" fill=\"#3f6fe0\" /><rect x=\"90\" y=\"24\" width=\"70\" height=\"88\" fill=\"#a8453c\" /><path d=\"M125 24v-12\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"12\" r=\"4\" fill=\"#ffffff\" /><circle cx=\"46\" cy=\"148\" r=\"14\" fill=\"#14213d\" /><path d=\"M26 200c0-46 40-46 40 0z\" fill=\"#14213d\"/><circle cx=\"98\" cy=\"148\" r=\"14\" fill=\"#24507a\" /><path d=\"M78 200c0-46 40-46 40 0z\" fill=\"#24507a\"/><circle cx=\"150\" cy=\"148\" r=\"14\" fill=\"#14213d\" /><path d=\"M130 200c0-46 40-46 40 0z\" fill=\"#14213d\"/><circle cx=\"202\" cy=\"148\" r=\"14\" fill=\"#24507a\" /><path d=\"M182 200c0-46 40-46 40 0z\" fill=\"#24507a\"/></svg>",
+  "titre": "Quand la Joconde a été volée, on a fait la queue pour voir le mur vide",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "jour-venus",
+  "aTrier": true,
   "cree": 1798021600000,
   "liens": [
    {
@@ -101,11 +790,360 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 230\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"230\" fill=\"#fff\"/><text x=\"30\" y=\"50\">Un tour sur elle-même</text><rect x=\"30\" y=\"62\" width=\"500\" height=\"34\" fill=\"#4a2f9e\"/><text x=\"542\" y=\"86\" font-weight=\"700\">243 jours</text><text x=\"30\" y=\"142\">Un tour du Soleil</text><rect x=\"30\" y=\"154\" width=\"463\" height=\"34\" fill=\"#e2711d\"/><text x=\"505\" y=\"178\" font-weight=\"700\">225 jours</text></svg>"
    }
   ],
-  "wow": 9,
-  "aTrier": true
+  "wow": 9
+ },
+ {
+  "id": "kaprekar-6174",
+  "aTrier": true,
+  "cree": 1798068011000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Kaprekar%27s_routine"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Prends quatre chiffres, suis une petite recette, et tu arrives au même endroit.",
+  "texte": "Choisis un nombre de quatre chiffres, avec au moins deux chiffres différents. Range ses chiffres du plus grand au plus petit, puis du plus petit au plus grand, et soustrais. Recommence avec le résultat.\n\nEn sept étapes au maximum, tu tombes sur 6174. Et tu n’en sors plus, car 7641 moins 1467 donne encore 6174.\n\n## Un exemple avec 8991\n\n- 9981 − 1899 = 8082\n- 8820 − 0288 = 8532\n- 8532 − 2358 = 6174\n\nL’astuce porte le nom du mathématicien indien D. R. Kaprekar, qui l’a publiée en 1955. Si tu obtiens un résultat à trois chiffres, garde bien le zéro devant.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><path d=\"M125 100L128 101L128 105L124 108L117 109L110 105L106 97L108 88L117 79L132 76L148 81L159 93L161 110L152 127L132 137L106 137L83 125L71 103L74 78L93 56L125 46L160 52L188 73L198 105L187 138L155 163L112 169L68 155\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 100L122 101L119 100L117 95L120 90L127 87L137 87L146 94L150 105L146 117L133 126L115 128L96 121L84 106L83 86L96 68L120 57L149 59L174 74L186 99L180 127L156 150L121 159L83 151L55 126L46 90L61 55L97 31\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 100L125 97L129 96L134 97L138 101L138 108L132 115L121 119L108 116L97 107L94 93L101 78L118 68L139 67L160 77L173 95L171 118L155 138L127 149L95 145L69 126L58 98L67 67L94 44L134 36L175 47L203 76L210 115\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"100\" r=\"14\" fill=\"#14213d\" /></svg>",
+  "titre": "6174, le nombre où l’on finit toujours par tomber",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "langue-sifflee",
+  "aTrier": true,
+  "cree": 1798068054000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Silbo_Gomero"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Le silbo s’entend jusqu’à 8 ou 10 kilomètres, et s’apprend à l’école.",
+  "texte": "Sur l’île de La Gomera, les ravins sont si profonds que rejoindre son voisin prend des heures. Les habitants ont donc appris à siffler l’espagnol. Le silbo gomero n’est pas un code de quelques signaux : on peut y faire passer de vraies phrases.\n\nUn sifflement ne peut pas imiter toutes les lettres. Les voyelles et les consonnes sont donc regroupées en quelques sons, et c’est le contexte qui fait le reste.\n\n## Sauvé par l’école\n\nLe silbo est enseigné aux enfants depuis 1999, et l’Unesco l’a inscrit à son patrimoine en 2009.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><path d=\"M0 200V96l52-30 40 60 22 74z\" fill=\"#1c5c33\"/><path d=\"M250 200V80l-54-20-36 70-20 70z\" fill=\"#2f8a4e\"/><circle cx=\"48\" cy=\"46\" r=\"13\" fill=\"#14213d\" /><path d=\"M36 68c0-10 26-10 26 0v18H36z\" fill=\"#14213d\"/><circle cx=\"202\" cy=\"40\" r=\"13\" fill=\"#14213d\" /><path d=\"M190 62c0-10 26-10 26 0v16h-26z\" fill=\"#14213d\"/><path d=\"M74 34q8 14 0 28\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 32q10 14 0 32\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 30q12 14 0 36\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 28q14 14 0 40\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Aux Canaries, on peut tenir une conversation en sifflant",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "licorne-ecosse",
+  "aTrier": true,
+  "cree": 1798068063000,
+  "liens": [
+   {
+    "titre": "La licorne, par le National Trust for Scotland (en anglais)",
+    "url": "https://www.nts.org.uk/stories/the-unicorn-scotlands-national-animal"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Et elle porte des chaînes, parce qu’elle serait trop dangereuse.",
+  "texte": "D’autres pays ont choisi le lion, l’aigle ou le coq. L’Écosse a choisi un animal qui n’existe pas. La licorne apparaît sur les armoiries royales écossaises vers le milieu du 16e siècle. Elle représente la pureté, la puissance et l’indépendance.\n\nOn la dessine souvent avec des chaînes en or. L’explication la plus courante : seuls les rois d’Écosse étaient assez forts pour la dompter. Mais personne n’en est certain.\n\n## Le voisin\n\nEn 1603, le roi d’Écosse devient aussi roi d’Angleterre. Il remplace l’une des deux licornes de ses armoiries par le lion anglais, en signe d’union entre les deux pays.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><path d=\"M20 20L230 180M230 20L20 180\" fill=\"none\" stroke=\"#5f7ee0\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 200c0-44 10-66 28-88 10-14 24-28 46-32l10-14 6 18c16 8 24 24 34 44 4 12-12 20-22 12l-24-8c-6 20 2 40 12 68z\" fill=\"#fffdfb\"/><path d=\"M160 72l30-54-16 60z\" fill=\"#ffd166\"/><path d=\"M98 112c-20 0-34 12-38 30 8-2 12-2 16 0-10 8-14 20-14 34 8-6 14-6 18-4z\" fill=\"#ff7657\"/><circle cx=\"164\" cy=\"104\" r=\"5\" fill=\"#14213d\" /><path d=\"M98 158q28 16 54 2\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’animal national de l’Écosse est la licorne",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "loi-benford",
+  "aTrier": true,
+  "cree": 1798068012000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_de_Benford"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Factures, populations, longueurs de fleuves : le 1 gagne, le 9 perd.",
+  "texte": "On s’attend à voir chaque chiffre une fois sur neuf en première position. Dans beaucoup de données réelles, le 1 arrive pourtant en tête environ 30 % du temps, et le 9 moins de 5 %.\n\nL’astronome Simon Newcomb le remarque en 1881 : dans les livres de calcul, les premières pages sont plus usées que les dernières. Frank Benford le redécouvre vers 1938, et c’est son nom qui est resté.\n\n## À quoi ça sert\n\nÀ repérer des chiffres inventés. Un fraudeur met trop de 5 et de 6. En 2011, des économistes ont comparé les comptes des pays européens : c’est la Grèce qui s’écartait le plus de la loi. Ce n’est qu’un indice, jamais une preuve.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><rect x=\"24\" y=\"37.56\" width=\"18\" height=\"132.44\" fill=\"#ffd166\" /><rect x=\"47\" y=\"92.56\" width=\"18\" height=\"77.44\" fill=\"#ffffff\" /><rect x=\"70\" y=\"115\" width=\"18\" height=\"55\" fill=\"#ffffff\" /><rect x=\"93\" y=\"127.32\" width=\"18\" height=\"42.68\" fill=\"#ffffff\" /><rect x=\"116\" y=\"135.24\" width=\"18\" height=\"34.76\" fill=\"#ffffff\" /><rect x=\"139\" y=\"140.52\" width=\"18\" height=\"29.48\" fill=\"#ffffff\" /><rect x=\"162\" y=\"144.48\" width=\"18\" height=\"25.52\" fill=\"#ffffff\" /><rect x=\"185\" y=\"147.56\" width=\"18\" height=\"22.44\" fill=\"#ffffff\" /><rect x=\"208\" y=\"149.76\" width=\"18\" height=\"20.24\" fill=\"#ffffff\" /></svg>",
+  "titre": "Presque un nombre sur trois commence par le chiffre 1",
+  "visuels": [
+   {
+    "legende": "La loi de Benford, en pourcentages arrondis.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"270\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Fréquence du premier chiffre</text><rect x=\"40\" y=\"74.5\" width=\"46\" height=\"150.5\" fill=\"#ff7657\" /><text x=\"63\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">1</text><text x=\"63\" y=\"66.5\" text-anchor=\"middle\" font-size=\"17\">30 %</text><rect x=\"103\" y=\"137\" width=\"46\" height=\"88\" fill=\"#2a4fc9\" /><text x=\"126\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">2</text><text x=\"126\" y=\"129\" text-anchor=\"middle\" font-size=\"17\">18 %</text><rect x=\"166\" y=\"162.5\" width=\"46\" height=\"62.5\" fill=\"#2a4fc9\" /><text x=\"189\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">3</text><text x=\"189\" y=\"154.5\" text-anchor=\"middle\" font-size=\"17\">12 %</text><rect x=\"229\" y=\"176.5\" width=\"46\" height=\"48.5\" fill=\"#2a4fc9\" /><text x=\"252\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">4</text><text x=\"252\" y=\"168.5\" text-anchor=\"middle\" font-size=\"17\">10 %</text><rect x=\"292\" y=\"185.5\" width=\"46\" height=\"39.5\" fill=\"#2a4fc9\" /><text x=\"315\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">5</text><text x=\"315\" y=\"177.5\" text-anchor=\"middle\" font-size=\"17\">8 %</text><rect x=\"355\" y=\"191.5\" width=\"46\" height=\"33.5\" fill=\"#2a4fc9\" /><text x=\"378\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">6</text><text x=\"378\" y=\"183.5\" text-anchor=\"middle\" font-size=\"17\">7 %</text><rect x=\"418\" y=\"196\" width=\"46\" height=\"29\" fill=\"#2a4fc9\" /><text x=\"441\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">7</text><text x=\"441\" y=\"188\" text-anchor=\"middle\" font-size=\"17\">6 %</text><rect x=\"481\" y=\"199.5\" width=\"46\" height=\"25.5\" fill=\"#2a4fc9\" /><text x=\"504\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">8</text><text x=\"504\" y=\"191.5\" text-anchor=\"middle\" font-size=\"17\">5 %</text><rect x=\"544\" y=\"202\" width=\"46\" height=\"23\" fill=\"#2a4fc9\" /><text x=\"567\" y=\"252\" text-anchor=\"middle\" font-weight=\"700\">9</text><text x=\"567\" y=\"194\" text-anchor=\"middle\" font-size=\"17\">5 %</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "mammouths-pyramides",
+  "aTrier": true,
+  "cree": 1798068023000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Wrangel_Island"
+   },
+   {
+    "titre": "La pyramide de Khéops sur Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kh%C3%A9ops"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Ils n’étaient plus nombreux, et ils habitaient sur une île très loin de l’Égypte.",
+  "texte": "La plupart des mammouths ont disparu il y a environ 10 000 ans. Mais un petit groupe est resté isolé sur l’île Wrangel, au nord de la Sibérie. Il y a survécu jusque vers 2000 avant notre ère.\n\nLa grande pyramide de Khéops, elle, date d’environ 2560 avant notre ère. Les derniers mammouths lui ont donc survécu pendant plusieurs siècles.\n\n## À préciser\n\nAucun Égyptien n’a jamais croisé ces mammouths-là : plusieurs milliers de kilomètres les séparaient. Et des chercheurs discutent encore la date exacte de leur disparition.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M130 170l56-96 56 96z\" fill=\"#f3d08a\"/><path d=\"M186 74l56 96h-30z\" fill=\"#d9962b\"/><path d=\"M26 170v-52c0-34 26-46 52-40 12-20 42-18 50 4 8 20 4 40 2 56 0 10 10 12 14 4l8 4c-4 18-32 18-34-6l-2-22c-6 6-12 8-18 8v44H80v-28H48v28z\" fill=\"#6d4527\"/><path d=\"M112 118c4 22 24 28 36 14\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"110\" cy=\"92\" r=\"4\" fill=\"#ffffff\" /><rect x=\"0\" y=\"170\" width=\"250\" height=\"30\" fill=\"#f3f7fb\" /></svg>",
+  "titre": "Des mammouths vivaient encore quand on a bâti les pyramides",
+  "visuels": [
+   {
+    "legende": "En corail, les siècles où les deux ont coexisté.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"78\" y=\"142\" width=\"112\" height=\"16\" fill=\"#ff7657\" /><path d=\"M78 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"78\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">vers −2560</text><text x=\"78\" y=\"74\" text-anchor=\"start\">Grande pyramide</text><text x=\"78\" y=\"98\" text-anchor=\"start\">de Khéops</text><path d=\"M190 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"190\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"190\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">vers −2000</text><text x=\"190\" y=\"240\" text-anchor=\"middle\">Derniers</text><text x=\"190\" y=\"264\" text-anchor=\"middle\">mammouths</text><path d=\"M584 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"584\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"584\" y=\"48\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">−30</text><text x=\"584\" y=\"74\" text-anchor=\"end\">Mort de</text><text x=\"584\" y=\"98\" text-anchor=\"end\">Cléopâtre</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "marathon-1904",
+  "aTrier": true,
+  "cree": 1798068025000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Une voiture, de la mort-aux-rats, des pommes pourries et un chien.",
+  "texte": "À Saint-Louis, aux États-Unis, 32 coureurs prennent le départ. Seuls 14 arrivent.\n\n- Fred Lorz abandonne, monte dans une voiture, puis finit en courant quand elle tombe en panne. On le fête comme vainqueur, avant de le disqualifier.\n- Thomas Hicks, le vrai gagnant, avance grâce à du cognac, du blanc d’œuf et de la strychnine, un poison pour rats. On doit le porter pour franchir la ligne.\n- Andarín Carvajal court en vêtements de ville. Il mange des pommes pourries, a des crampes, fait une sieste et termine quatrième.\n- Len Taunyane est poursuivi hors du parcours par un chien.\n\nLe temps du vainqueur, 3 h 28 min 53 s, reste le plus lent de l’histoire olympique.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><rect x=\"0\" y=\"150\" width=\"250\" height=\"50\" fill=\"#8a3f0c\" /><path d=\"M20 175h30M80 175h30M140 175h30M200 175h30\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116 140v-34h28l14-26h48l12 26h16v34z\" fill=\"#c4342d\"/><path d=\"M150 104l11-18h16v18zM184 86h18l9 18h-27z\" fill=\"#cfe8f7\"/><circle cx=\"144\" cy=\"142\" r=\"15\" fill=\"#14213d\" /><circle cx=\"212\" cy=\"142\" r=\"15\" fill=\"#14213d\" /><circle cx=\"60\" cy=\"54\" r=\"13\" fill=\"#ffffff\" /><path d=\"M60 68l-6 36M56 78l22 12M56 78l-20 14M54 104l20 16-8 24M54 104l-14 22-20 2\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le marathon olympique de 1904 a été un désastre du début à la fin",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "matisse-envers",
+  "aTrier": true,
+  "cree": 1798068059000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Le_Bateau"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Personne n’avait rien vu, jusqu’à une visiteuse têtue.",
+  "texte": "En 1961, le musée d’Art moderne de New York expose Le Bateau, d’Henri Matisse. C’est un papier découpé très simple : une voile et son reflet dans l’eau.\n\nPendant 47 jours, le reflet est en haut et la voile en bas. Une employée de la Bourse, Genevieve Habert, finit par s’en rendre compte et prévient un gardien.\n\n## Le bon réflexe\n\nElle ne s’arrête pas là et l’erreur arrive jusqu’au New York Times, qui contacte le musée. Le tableau est aussitôt remis à l’endroit. Un journal a donc été plus rapide à convaincre qu’un gardien.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><rect x=\"44\" y=\"22\" width=\"162\" height=\"156\" fill=\"#fffdfb\" stroke=\"#ffd166\" stroke-width=\"9\"/><path d=\"M60 98q16-10 32 0t32 0 32 0 32 0\" fill=\"none\" stroke=\"#49a6e0\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 108h58l-14 14h-32z\" fill=\"#14213d\"/><path d=\"M122 122v40l28-40z\" fill=\"#ff7657\"/><path d=\"M96 88h58l-14-12h-32z\" fill=\"#14213d\"/><path d=\"M122 76V40l28 36z\" fill=\"#ffc3b3\"/></svg>",
+  "titre": "Un tableau de Matisse est resté 47 jours à l’envers dans un musée",
+  "visuels": [],
+  "wow": 8
+ },
+ {
+  "id": "meduse-immortelle",
+  "aTrier": true,
+  "cree": 1798068035000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Vieille, blessée ou affamée, elle recommence tout depuis le début.",
+  "texte": "La minuscule Turritopsis dohrnii mesure environ 4,5 millimètres. Quand elle est blessée, affamée ou trop vieille, elle se transforme. Ses tentacules se rétractent, elle se fixe au sol et redevient un polype, sa forme d’enfance. De ce polype naîtront de nouvelles méduses.\n\nC’est un peu comme si un papillon fatigué redevenait chenille.\n\n## Immortelle, vraiment ?\n\nEn théorie, elle peut recommencer autant de fois qu’elle veut. En pratique, elle finit souvent mangée ou malade. Et ce retour en arrière n’a été observé qu’en laboratoire, jamais dans la nature.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><path d=\"M66 98c0-74 118-74 118 0-10 12-20 12-30 0-10 12-20 12-29 0-10 12-20 12-29 0-10 12-20 12-30 0z\" fill=\"#ffb3a0\"/><path d=\"M100 88c0-26 50-26 50 0z\" fill=\"#ff7657\"/><path d=\"M80 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M152 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 106q-10 22 0 40t0 36\" fill=\"none\" stroke=\"#ffd9cf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"28\" cy=\"40\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"150\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"44\" r=\"2\" fill=\"#ffffff\" /></svg>",
+  "titre": "Une méduse sait redevenir bébé quand la vie devient trop dure",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "mike-sans-tete",
+  "aTrier": true,
+  "cree": 1798068037000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Mike est même parti en tournée.",
+  "texte": "Le 10 septembre 1945, dans le Colorado, le fermier Lloyd Olsen coupe la tête d’un coq pour le dîner. Le lendemain, Mike est toujours debout.\n\nLa hache était passée un peu trop haut. Presque tout le tronc cérébral, qui commande la respiration et les réflexes, était resté en place, et un caillot avait stoppé l’hémorragie.\n\n## Une vedette\n\nOlsen le nourrit au compte-gouttes, avec du lait, de l’eau et un peu de maïs, puis l’emmène en tournée. Mike meurt étouffé en mars 1947, dans un motel de Phoenix. Les seringues qui servaient à le soigner avaient été oubliées la veille sur le lieu du spectacle.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><rect x=\"0\" y=\"168\" width=\"250\" height=\"32\" fill=\"#8a5a2b\" /><path d=\"M108 142v28M136 142v28M100 170h14M128 170h14\" fill=\"none\" stroke=\"#e2711d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 60c4 14 6 26 6 40 0 34-26 50-54 46-34-4-52-34-56-76 14 14 28 20 44 18 20-2 26-14 34-30z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"137\" cy=\"59\" rx=\"14\" ry=\"6\" fill=\"#c4342d\"/><path d=\"M84 108q18 20 40 4\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 58c0 16 4 30 12 40M44 52c0 14 4 26 10 36\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un poulet a vécu dix-huit mois sans tête",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "monty-hall",
+  "aTrier": true,
+  "cree": 1798068003000,
+  "enigme": "Derrière trois portes se cachent une voiture et deux chèvres. Tu choisis une porte. L’animateur, qui sait tout, en ouvre une autre et montre une chèvre. Il te propose alors de changer de porte. Vaut-il mieux garder, changer, ou est-ce égal ?",
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_Monty_Hall"
+   },
+   {
+    "titre": "L’histoire des lettres (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Il faut changer : on gagne alors deux fois sur trois, contre une fois sur trois en gardant sa porte.",
+  "resume": "Un choix tout simple, sur lequel près de mille docteurs se sont trompés.",
+  "texte": "Au départ, ta porte a une chance sur trois d’être la bonne. Les deux autres réunies ont donc deux chances sur trois. En ouvrant une porte perdante, l’animateur ne change rien à cela : toute la chance des deux autres portes se concentre sur celle qui reste.\n\nEn changeant, on gagne deux fois sur trois. En gardant sa porte, une fois sur trois.\n\n## La polémique\n\nEn septembre 1990, Marilyn vos Savant donne cette réponse dans le magazine Parade. Elle reçoit environ 10 000 lettres, dont près de 1 000 de titulaires d’un doctorat, et la plupart lui disent qu’elle a tort. Le grand mathématicien Paul Erdős lui-même n’a été convaincu que par une simulation sur ordinateur.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><rect x=\"28\" y=\"50\" width=\"52\" height=\"112\" fill=\"#ff7657\" /><circle cx=\"70\" cy=\"108\" r=\"4\" fill=\"#14213d\" /><rect x=\"99\" y=\"50\" width=\"52\" height=\"112\" fill=\"#ffd166\" /><circle cx=\"141\" cy=\"108\" r=\"4\" fill=\"#14213d\" /><rect x=\"170\" y=\"50\" width=\"52\" height=\"112\" fill=\"#7fd1c7\" /><circle cx=\"212\" cy=\"108\" r=\"4\" fill=\"#14213d\" /><rect x=\"16\" y=\"162\" width=\"218\" height=\"9\" fill=\"#ffffff\" /></svg>",
+  "titre": "L’énigme des trois portes et des deux chèvres",
+  "visuels": [
+   {
+    "legende": "Quand une porte s’ouvre, ses chances passent à sa voisine.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><rect x=\"60\" y=\"50\" width=\"100\" height=\"120\" fill=\"#ff7657\" rx=\"6\"/><circle cx=\"144\" cy=\"114\" r=\"5\" fill=\"#14213d\" /><rect x=\"290\" y=\"50\" width=\"100\" height=\"120\" fill=\"#c9d3ee\" rx=\"6\"/><circle cx=\"374\" cy=\"114\" r=\"5\" fill=\"#14213d\" /><rect x=\"440\" y=\"50\" width=\"100\" height=\"120\" fill=\"#ffd166\" rx=\"6\"/><circle cx=\"524\" cy=\"114\" r=\"5\" fill=\"#14213d\" /><text x=\"110\" y=\"205\" text-anchor=\"middle\">Ta porte</text><text x=\"110\" y=\"232\" text-anchor=\"middle\" font-weight=\"700\">1 chance sur 3</text><text x=\"415\" y=\"205\" text-anchor=\"middle\">Les deux autres, ensemble</text><text x=\"415\" y=\"232\" text-anchor=\"middle\" font-weight=\"700\">2 chances sur 3</text><text x=\"340\" y=\"88\" text-anchor=\"middle\">chèvre</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "nenuphars-lac",
+  "aTrier": true,
+  "cree": 1798068005000,
+  "enigme": "Des nénuphars doublent de surface chaque jour. Il leur faut 48 jours pour couvrir tout un lac. Combien de jours leur faut-il pour en couvrir la moitié ?",
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "47 jours. La veille du dernier jour, le lac est encore à moitié vide.",
+  "resume": "Une question de trois lignes qui piège presque tout le monde.",
+  "texte": "Le nombre de nénuphars double chaque jour. S’ils couvrent tout le lac le 48e jour, ils en couvraient forcément la moitié la veille.\n\nL’esprit propose tout de suite 24, parce que « la moitié du lac » fait penser à « la moitié du temps ».\n\n## D’où ça vient\n\nC’est l’une des trois questions du test de réflexion cognitive, publié en 2005 par Shane Frederick. Il mesure notre capacité à nous méfier de la première réponse qui vient.\n\nEncore plus frappant : dix jours avant la fin, les nénuphars couvrent moins d’un millième du lac. Personne ne s’inquiéterait.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M80 120l36.0 -10.799999999999999a38.4 24.0 0 1 1 -7.199999999999999 -7.199999999999999z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 90l27.0 -8.1a28.8 18.0 0 1 1 -5.4 -5.4z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 160l39.0 -11.700000000000001a41.6 26.0 0 1 1 -7.800000000000001 -7.800000000000001z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 60l21.0 -6.3a22.4 14.0 0 1 1 -4.199999999999999 -4.199999999999999z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"140\" r=\"9\" fill=\"#ff9ec4\" /><circle cx=\"76\" cy=\"102\" r=\"8\" fill=\"#ff9ec4\" /></svg>",
+  "titre": "L’énigme des nénuphars qui doublent chaque jour",
+  "visuels": [
+   {
+    "legende": "En remontant le temps, on divise par deux chaque jour.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 364\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"364\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Part du lac couverte</text><text x=\"30\" y=\"78\" text-anchor=\"start\">Jour 48</text><rect x=\"30\" y=\"88\" width=\"400\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"442\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">100 %</text><text x=\"30\" y=\"152\" text-anchor=\"start\">Jour 47</text><rect x=\"30\" y=\"162\" width=\"200\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"242\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">50 %</text><text x=\"30\" y=\"226\" text-anchor=\"start\">Jour 46</text><rect x=\"30\" y=\"236\" width=\"100\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"142\" y=\"256\" text-anchor=\"start\" font-weight=\"700\">25 %</text><text x=\"30\" y=\"300\" text-anchor=\"start\">Jour 45</text><rect x=\"30\" y=\"310\" width=\"50\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"92\" y=\"330\" text-anchor=\"start\" font-weight=\"700\">12,5 %</text></svg>"
+   }
+  ],
+  "wow": 8
+ },
+ {
+  "id": "nintendo-1889",
+  "aTrier": true,
+  "cree": 1798068018000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Nintendo"
+   },
+   {
+    "titre": "La tour Eiffel sur Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "En 1889, l’entreprise fabrique des cartes à jouer.",
+  "texte": "Le 23 septembre 1889, Fusajirō Yamauchi fonde à Kyoto une petite entreprise. Elle fabrique des hanafuda, des cartes à jouer japonaises décorées de fleurs. C’est Nintendo.\n\nLa même année, en mars, la tour Eiffel est achevée à Paris, juste à temps pour l’Exposition universelle.\n\n## Presque un siècle d’attente\n\nIl faudra patienter jusqu’aux années 1980 pour voir arriver Mario. Nintendo a donc passé plus de temps sans lui qu’avec lui.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><path d=\"M64 172c14-34 22-76 24-140 2 64 10 106 24 140h-14c-4-14-16-14-20 0z\" fill=\"#14213d\"/><rect x=\"72\" y=\"112\" width=\"32\" height=\"6\" fill=\"#14213d\" /><rect x=\"80\" y=\"76\" width=\"16\" height=\"5\" fill=\"#14213d\" /><g transform=\"rotate(-14 180 170)\"><rect x=\"154\" y=\"62\" width=\"46\" height=\"74\" fill=\"#fffdfb\" rx=\"5\" stroke=\"#14213d\" stroke-width=\"3\"/><circle cx=\"188\" cy=\"98\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"180.395\" cy=\"108.463\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"168.096\" cy=\"104.459\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"168.108\" cy=\"91.5247\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"180.414\" cy=\"87.5433\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"177\" cy=\"98\" r=\"5\" fill=\"#ffd166\" /></g><g transform=\"rotate(12 180 170)\"><rect x=\"154\" y=\"62\" width=\"46\" height=\"74\" fill=\"#fffdfb\" rx=\"5\" stroke=\"#14213d\" stroke-width=\"3\"/><circle cx=\"188\" cy=\"98\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"180.395\" cy=\"108.463\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"168.096\" cy=\"104.459\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"168.108\" cy=\"91.5247\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"180.414\" cy=\"87.5433\" r=\"8\" fill=\"#ff7657\" /><circle cx=\"177\" cy=\"98\" r=\"5\" fill=\"#ffd166\" /></g></svg>",
+  "titre": "Nintendo est né la même année que la tour Eiffel",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "nom-85-lettres",
+  "aTrier": true,
+  "cree": 1798068055000,
+  "liens": [
+   {
+    "titre": "La colline, sur Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu"
+   },
+   {
+    "titre": "Le village d’Y, sur Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Y_(Somme)"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "La Nouvelle-Zélande et la Somme se partagent les extrêmes.",
+  "texte": "En Nouvelle-Zélande, une colline de 305 mètres s’appelle :\n\nTaumatawhakatangihanga koauauotamateaturipukaka pikimaungahoronukupokai whenuakitanatahu\n\nOn l’écrit en un seul mot ; les espaces sont là pour qu’il tienne sur l’écran. Le nom raconte, en gros, l’histoire de Tamatea, l’homme aux gros genoux, qui a joué ici de la flûte pour l’être qu’il aimait. Le Guinness le reconnaît comme le plus long nom de lieu du monde.\n\n## À l’autre bout\n\nDans la Somme, un village de 88 habitants s’appelle Y. C’est le nom de commune le plus court de France. Ses habitants sont les Yssois, ou les Ypsiloniens, ce qui est déjà nettement plus long que leur village.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><path d=\"M0 200V150q70-70 140-30t110-10v90z\" fill=\"#1c5c33\"/><rect x=\"20\" y=\"58\" width=\"210\" height=\"34\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" rx=\"5\"/><rect x=\"30\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"43\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"56\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"69\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"82\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"95\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"108\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"121\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"134\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"147\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"160\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"173\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"186\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"199\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><rect x=\"212\" y=\"69\" width=\"8\" height=\"12\" fill=\"#14213d\" /><path d=\"M48 92v56M202 92v36\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"130\" width=\"50\" height=\"32\" fill=\"#fffdfb\" stroke=\"#c4342d\" stroke-width=\"5\" rx=\"4\"/><rect x=\"121\" y=\"139\" width=\"8\" height=\"14\" fill=\"#14213d\" /><path d=\"M125 162v26\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une colline a un nom de 85 lettres, un village français n’en a qu’une",
+  "visuels": [],
+  "wow": 8
+ },
+ {
+  "id": "olympus-mons",
+  "aTrier": true,
+  "cree": 1798068045000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Olympus_Mons"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Olympus Mons, sur Mars, fait deux fois et demie la hauteur de l’Everest.",
+  "texte": "Olympus Mons s’élève à environ 22,5 kilomètres au-dessus de la plaine qui l’entoure. L’Everest culmine à moins de 9 kilomètres au-dessus de la mer.\n\nMais il est aussi incroyablement large : 648 kilomètres, à peu près la distance entre Paris et Marseille à vol d’oiseau.\n\n## Une montagne sans pente\n\nRésultat, sa pente moyenne n’est que de 5 degrés environ. On marcherait pendant des centaines de kilomètres en montant doucement. Il y a tout de même une mauvaise surprise au départ : le volcan est bordé par une falaise, bien plus raide.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#b8401f\"/><circle cx=\"206\" cy=\"38\" r=\"12\" fill=\"#ffe0c2\" /><path d=\"M0 160l24-20 78-40h46l78 40 24 20v40H0z\" fill=\"#e8845a\"/><path d=\"M102 100h46l-9 10h-28z\" fill=\"#7d2410\"/><path d=\"M24 140v26M226 140v26\" fill=\"none\" stroke=\"#7d2410\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 176l16-26 16 26z\" fill=\"#ffffff\"/></svg>",
+  "titre": "Le plus grand volcan connu est si plat qu’on le gravirait en se promenant",
+  "visuels": [
+   {
+    "legende": "Largeur et hauteur sont dessinées à la même échelle.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">À la même échelle</text><path d=\"M30 200L36 197L290 180L310 180L564 197L570 200z\" fill=\"#e8845a\"/><path d=\"M590 200l8-8 8 8z\" fill=\"#14213d\"/><text x=\"300\" y=\"165\" text-anchor=\"middle\">Olympus Mons, 648 km de large</text><text x=\"612\" y=\"184\" text-anchor=\"end\">Everest</text><path d=\"M20 200H620\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"30\" y=\"232\" text-anchor=\"start\">Sa vraie forme : presque une crêpe.</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "ours-wojtek",
+  "aTrier": true,
+  "cree": 1798068021000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Wojtek_(ours)"
+   },
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Wojtek avait un grade, buvait de la bière et portait des munitions.",
+  "texte": "En 1942, des soldats polonais achètent un ourson à un berger en Iran. Ils l’appellent Wojtek et l’élèvent avec eux. Pour pouvoir l’emmener partout, on l’enrôle officiellement comme simple soldat dans la 22e compagnie d’approvisionnement d’artillerie. Il finira caporal.\n\nIl adore la bière, et les cigarettes, qu’il fume ou qu’il mange.\n\n## À Monte Cassino\n\nEn 1944, il aurait transporté des caisses d’obus pendant la bataille. Ce passage est discuté, même si un soldat britannique a dit l’avoir vu. L’emblème de la compagnie est en tout cas devenu un ours portant un obus.\n\nAprès la guerre, il a pris sa retraite au zoo d’Édimbourg, où il est mort en 1963.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><circle cx=\"78\" cy=\"48\" r=\"17\" fill=\"#6d4527\" /><circle cx=\"142\" cy=\"48\" r=\"17\" fill=\"#6d4527\" /><circle cx=\"110\" cy=\"76\" r=\"43\" fill=\"#8b5e3c\" /><path d=\"M50 200c0-60 22-84 60-84s60 24 60 84z\" fill=\"#8b5e3c\"/><ellipse cx=\"110\" cy=\"92\" rx=\"19\" ry=\"14\" fill=\"#d9b48a\"/><circle cx=\"110\" cy=\"86\" r=\"6\" fill=\"#14213d\" /><circle cx=\"94\" cy=\"68\" r=\"5\" fill=\"#14213d\" /><circle cx=\"126\" cy=\"68\" r=\"5\" fill=\"#14213d\" /><path d=\"M72 42q38-32 76 0l-6 10q-32-12-64 0z\" fill=\"#4c5b2f\"/><g transform=\"rotate(28 180 130)\"><rect x=\"166\" y=\"96\" width=\"28\" height=\"72\" fill=\"#ffd166\" /><path d=\"M166 96c0-22 8-34 14-40 6 6 14 18 14 40z\" fill=\"#c4342d\"/></g><path d=\"M150 146l40-12\" fill=\"none\" stroke=\"#8b5e3c\" stroke-width=\"20\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un ours a été caporal dans l’armée polonaise",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "oxford-azteques",
+  "aTrier": true,
   "cree": 1798003600000,
   "liens": [
    {
@@ -126,11 +1164,245 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"300\" fill=\"#fff\"/><path d=\"M40 160H610\" stroke=\"#3b0a1f\" stroke-width=\"5\"/><path d=\"M463 160H568\" stroke=\"#e2711d\" stroke-width=\"16\"/><path d=\"M92 110V160\" stroke=\"#3b0a1f\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"160\" r=\"9\" fill=\"#c4342d\"/><text x=\"85.52\" y=\"52\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">1096</text><text x=\"85.52\" y=\"78\" text-anchor=\"start\">On enseigne</text><text x=\"85.52\" y=\"102\" text-anchor=\"start\">à Oxford</text><path d=\"M348 160V200\" stroke=\"#3b0a1f\" stroke-width=\"3\"/><circle cx=\"348\" cy=\"160\" r=\"9\" fill=\"#c4342d\"/><text x=\"342.0\" y=\"222\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">1325</text><text x=\"342.0\" y=\"248\" text-anchor=\"start\">Fondation de</text><text x=\"342.0\" y=\"272\" text-anchor=\"start\">Tenochtitlan</text><path d=\"M463 110V160\" stroke=\"#3b0a1f\" stroke-width=\"3\"/><circle cx=\"463\" cy=\"160\" r=\"9\" fill=\"#c4342d\"/><text x=\"457.36\" y=\"52\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">1428</text><text x=\"457.36\" y=\"78\" text-anchor=\"start\">Alliance aztèque</text><text x=\"457.36\" y=\"102\" text-anchor=\"start\"></text><path d=\"M568 160V200\" stroke=\"#3b0a1f\" stroke-width=\"3\"/><circle cx=\"568\" cy=\"160\" r=\"9\" fill=\"#c4342d\"/><text x=\"573.52\" y=\"222\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">1521</text><text x=\"573.52\" y=\"248\" text-anchor=\"end\">Chute de</text><text x=\"573.52\" y=\"272\" text-anchor=\"end\">Tenochtitlan</text></svg>"
    }
   ],
-  "wow": 8,
-  "aTrier": true
+  "wow": 8
+ },
+ {
+  "id": "pape-cadavre",
+  "aTrier": true,
+  "cree": 1798068020000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Concile_cadav%C3%A9rique"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le mort avait un avocat. Il a perdu quand même.",
+  "texte": "En janvier 897, le pape Étienne VI fait déterrer Formose, un de ses prédécesseurs, mort depuis plusieurs mois. Le corps est habillé en pape, assis sur un trône, et un diacre est chargé de répondre à sa place.\n\nFormose est condamné. On annule ses décisions, on lui coupe les doigts de la main droite, et on jette son corps dans le Tibre.\n\n## La suite\n\nUne partie des Romains se révolte. Étienne VI est renversé, puis étranglé en prison. Formose, lui, est repêché et enterré de nouveau avec les honneurs.\n\nLes actes du procès ont été brûlés, donc certains détails relèvent peut-être de la légende.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><rect x=\"70\" y=\"60\" width=\"110\" height=\"116\" fill=\"#8a5a2b\" rx=\"10\"/><path d=\"M92 176v-54c0-20 66-20 66 0v54z\" fill=\"#fffdfb\"/><circle cx=\"125\" cy=\"88\" r=\"23\" fill=\"#f3ead2\" /><circle cx=\"117\" cy=\"86\" r=\"6\" fill=\"#14213d\" /><circle cx=\"133\" cy=\"86\" r=\"6\" fill=\"#14213d\" /><path d=\"M118 101h14M122 98v6M128 98v6\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M102 70c0-24 12-40 23-50 11 10 23 26 23 50z\" fill=\"#ffd166\"/><path d=\"M125 32v26M116 42h18M125 124v34M114 134h22\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "En 897, un pape a fait un procès au cadavre d’un autre pape",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "papier-toilette-brevet",
+  "aTrier": true,
+  "cree": 1798068062000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Toilet_paper_orientation"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Le bout qui dépasse doit pendre par-dessus, devant.",
+  "texte": "Faut-il que la feuille pende devant le rouleau ou derrière, contre le mur ? Le débat divise les familles depuis des générations.\n\nLe 15 septembre 1891, l’Américain Seth Wheeler obtient un brevet pour un rouleau de papier. Le dessin montre la feuille qui passe par-dessus, côté utilisateur.\n\n## Affaire classée ?\n\nPas tout à fait. Wheeler a déposé plusieurs brevets de porte-rouleaux, et au moins un montre la feuille en dessous. Le public, lui, a tranché : selon les sondages, environ 70 % des gens préfèrent par-dessus. Le sujet a son propre article sur Wikipédia, long et rempli de sources.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><rect x=\"0\" y=\"0\" width=\"40\" height=\"200\" fill=\"#0a5c66\" /><path d=\"M40 92h72\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"122\" cy=\"92\" r=\"52\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"122\" cy=\"92\" r=\"17\" fill=\"#d9a566\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"122\" cy=\"92\" r=\"36\" fill=\"none\" stroke=\"#c9d3ee\" stroke-width=\"3\"/><path d=\"M122 40c32 0 52 22 52 52v84h-22V92z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M153 140h20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un dessin de 1891 donne le bon sens du papier toilette",
+  "visuels": [],
+  "wow": 8
+ },
+ {
+  "id": "patates-eau",
+  "aTrier": true,
+  "cree": 1798068004000,
+  "enigme": "On laisse dehors 100 kg de patates composées à 99 % d’eau. Le lendemain, elles ne contiennent plus que 98 % d’eau. Combien pèsent-elles ?",
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Potato_paradox"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "reponse": "50 kilos. Elles ont perdu la moitié de leur poids.",
+  "resume": "Elles passent de 99 % à 98 % d’eau. Elles ont donc à peine changé. Vraiment ?",
+  "texte": "Au départ, 100 kg de patates à 99 % d’eau contiennent 1 kg de matière sèche. Cette matière ne s’évapore pas : il y en a toujours 1 kg le lendemain.\n\nMais si les patates ne contiennent plus que 98 % d’eau, ce kilo représente maintenant 2 % du total. Et si 1 kg fait 2 %, le total fait 50 kg.\n\n## Pourquoi on se trompe\n\nOn regarde l’eau, qui semble passer de 99 à 98. Il faut regarder le reste, dont la part double, de 1 % à 2 %. Pour doubler la part de quelque chose qui ne bouge pas, il faut diviser le total par deux.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><ellipse cx=\"82\" cy=\"132\" rx=\"38\" ry=\"26\" fill=\"#d9a566\" stroke=\"#14213d\" stroke-width=\"3\" transform=\"rotate(-12 82 132)\"/><circle cx=\"72\" cy=\"127\" r=\"3\" fill=\"#8a5a2b\" /><circle cx=\"94\" cy=\"138\" r=\"3\" fill=\"#8a5a2b\" /><ellipse cx=\"160\" cy=\"136\" rx=\"38\" ry=\"26\" fill=\"#d9a566\" stroke=\"#14213d\" stroke-width=\"3\" transform=\"rotate(10 160 136)\"/><circle cx=\"150\" cy=\"131\" r=\"3\" fill=\"#8a5a2b\" /><circle cx=\"172\" cy=\"142\" r=\"3\" fill=\"#8a5a2b\" /><ellipse cx=\"122\" cy=\"92\" rx=\"38\" ry=\"26\" fill=\"#d9a566\" stroke=\"#14213d\" stroke-width=\"3\" transform=\"rotate(-4 122 92)\"/><circle cx=\"112\" cy=\"87\" r=\"3\" fill=\"#8a5a2b\" /><circle cx=\"134\" cy=\"98\" r=\"3\" fill=\"#8a5a2b\" /><path d=\"M200 30c14 18 12 32 0 32s-14-14 0-32zM52 34c12 16 10 28 0 28s-12-12 0-28z\" fill=\"#9fe0ff\"/></svg>",
+  "titre": "L’énigme des patates qui sèchent",
+  "visuels": [
+   {
+    "legende": "Il a fallu perdre 50 kg d’eau pour gagner un seul point.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 216\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"216\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Le même kilo de matière sèche</text><text x=\"30\" y=\"78\" text-anchor=\"start\">Le soir : 1 kg sec et 99 kg d’eau</text><rect x=\"30\" y=\"88\" width=\"400\" height=\"26\" fill=\"#e2711d\" /><text x=\"442\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">100 kg</text><text x=\"30\" y=\"152\" text-anchor=\"start\">Le matin : 1 kg sec et 49 kg d’eau</text><rect x=\"30\" y=\"162\" width=\"200\" height=\"26\" fill=\"#ff7657\" /><text x=\"242\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">50 kg</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "petit-fils-president",
+  "aTrier": true,
+  "cree": 1798068022000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Harrison_Ruffin_Tyler"
+   },
+   {
+    "titre": "Son père, Lyon Gardiner Tyler (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Lyon_Gardiner_Tyler"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Trois générations ont suffi pour couvrir 235 ans.",
+  "texte": "John Tyler, dixième président des États-Unis, naît en 1790, un an après la prise de la Bastille. Il a 63 ans quand naît son fils Lyon, en 1853. Lyon a lui-même 75 ans quand naît Harrison, en novembre 1928.\n\nHarrison Ruffin Tyler est mort le 25 mai 2025, à 96 ans. Son grand-père avait connu l’époque de Napoléon.\n\n## La recette\n\nDeux pères très âgés d’affilée, puis un petit-fils à la santé solide. Dans une famille ordinaire, une telle durée représente plutôt huit ou neuf générations.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><rect x=\"20\" y=\"40\" width=\"60\" height=\"82\" fill=\"#ffd166\" rx=\"4\"/><rect x=\"27\" y=\"47\" width=\"46\" height=\"68\" fill=\"#fffdfb\" /><circle cx=\"50\" cy=\"74\" r=\"13\" fill=\"#d9a566\" /><path d=\"M30 115c0-28 40-28 40 0z\" fill=\"#14213d\"/><path d=\"M38 70c0-20 24-20 24 0-6-8-18-8-24 0z\" fill=\"#c9d3ee\"/><rect x=\"95\" y=\"40\" width=\"60\" height=\"82\" fill=\"#ffd166\" rx=\"4\"/><rect x=\"102\" y=\"47\" width=\"46\" height=\"68\" fill=\"#fffdfb\" /><circle cx=\"125\" cy=\"74\" r=\"13\" fill=\"#d9a566\" /><path d=\"M105 115c0-28 40-28 40 0z\" fill=\"#14213d\"/><path d=\"M113 70c0-20 24-20 24 0-6-8-18-8-24 0z\" fill=\"#8a5a2b\"/><rect x=\"170\" y=\"40\" width=\"60\" height=\"82\" fill=\"#ffd166\" rx=\"4\"/><rect x=\"177\" y=\"47\" width=\"46\" height=\"68\" fill=\"#fffdfb\" /><circle cx=\"200\" cy=\"74\" r=\"13\" fill=\"#d9a566\" /><path d=\"M180 115c0-28 40-28 40 0z\" fill=\"#14213d\"/><path d=\"M188 70c0-20 24-20 24 0-6-8-18-8-24 0z\" fill=\"#c9d3ee\"/><path d=\"M50 132v24h150v-24M125 132v24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un président né en 1790 avait encore un petit-fils vivant en 2025",
+  "visuels": [
+   {
+    "legende": "Grand-père, père et fils, et 235 ans.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"50\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">1790</text><text x=\"50\" y=\"74\" text-anchor=\"start\">Naissance</text><text x=\"50\" y=\"98\" text-anchor=\"start\">du grand-père</text><path d=\"M195 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"194.766\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"194.766\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1853</text><text x=\"194.766\" y=\"240\" text-anchor=\"middle\">Naissance</text><text x=\"194.766\" y=\"264\" text-anchor=\"middle\">du père</text><path d=\"M367 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"367.106\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"367.106\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1928</text><text x=\"367.106\" y=\"74\" text-anchor=\"middle\">Naissance</text><text x=\"367.106\" y=\"98\" text-anchor=\"middle\">du petit-fils</text><path d=\"M590 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"590\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"590\" y=\"214\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">2025</text><text x=\"590\" y=\"240\" text-anchor=\"end\">Mort du</text><text x=\"590\" y=\"264\" text-anchor=\"end\">petit-fils</text></svg>"
+   }
+  ],
+  "wow": 9
+ },
+ {
+  "id": "pigeons-picasso",
+  "aTrier": true,
+  "cree": 1798068040000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pigeon_intelligence"
+   },
+   {
+    "titre": "L’étude d’origine (en anglais)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334394/"
+   },
+   {
+    "titre": "Les lauréats japonais du prix Ig Nobel, sur Nippon.com",
+    "url": "https://www.nippon.com/fr/japan-topics/c12401/"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Même devant des tableaux qu’ils n’avaient jamais vus.",
+  "texte": "En 1995, le chercheur japonais Shigeru Watanabe et ses collègues montrent des tableaux à des pigeons. Un coup de bec devant un Picasso donne à manger, un coup de bec devant un Monet ne donne rien. Les pigeons finissent par ne plus picorer que les Picasso.\n\nMieux, ils réussissent aussi avec des tableaux inconnus des deux peintres.\n\n## Le détail qui tue\n\nQuand on leur montre un Monet à l’envers, les pigeons ne s’y retrouvent plus. Avec un tableau cubiste à l’envers, ça ne les gêne pas. L’étude a reçu un prix Ig Nobel, qui récompense les recherches drôles, puis sérieuses.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><rect x=\"128\" y=\"28\" width=\"102\" height=\"100\" fill=\"#ffd166\" /><rect x=\"136\" y=\"36\" width=\"86\" height=\"84\" fill=\"#fffdfb\" /><path d=\"M150 108l18-58 22 20 22-14-6 52z\" fill=\"#2a4fc9\"/><path d=\"M168 50l22 20-12 38z\" fill=\"#ff7657\"/><circle cx=\"182\" cy=\"82\" r=\"6\" fill=\"#14213d\" /><rect x=\"0\" y=\"168\" width=\"250\" height=\"32\" fill=\"#7d1a54\" /><path d=\"M22 146c10-20 24-26 36-38 4-20 30-24 38-6l14 6-14 6c0 36-22 48-46 44z\" fill=\"#8fa3b5\"/><circle cx=\"82\" cy=\"100\" r=\"4\" fill=\"#14213d\" /><path d=\"M62 156v14M74 154v16\" fill=\"none\" stroke=\"#e2711d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 142c16 4 30-2 40-14\" fill=\"none\" stroke=\"#5d7286\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Des pigeons ont appris à distinguer un Picasso d’un Monet",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "planete-la-plus-proche",
+  "aTrier": true,
+  "cree": 1798068046000,
+  "enigme": "En moyenne, sur toute l’année, quelle est la planète la plus proche de la Terre ?",
+  "liens": [
+   {
+    "titre": "L’article de Physics Today (en anglais)",
+    "url": "https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor"
+   },
+   {
+    "titre": "L’explication de Live Science (en anglais)",
+    "url": "https://www.livescience.com/65002-closest-planet-earth.html"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Mercure ! Vénus s’approche davantage, mais elle passe aussi beaucoup plus de temps très loin.",
+  "resume": "Presque tout le monde donne la mauvaise réponse, manuels compris.",
+  "texte": "Vénus est bien la planète qui passe le plus près de nous. Mais elle passe aussi beaucoup de temps de l’autre côté du Soleil, très loin.\n\nMercure tourne tout près du Soleil. Elle n’est donc jamais vraiment loin de nous. En moyenne, elle est à 1,04 fois la distance Terre-Soleil, contre 1,14 pour Vénus.\n\n## Encore plus fort\n\nPour la même raison, Mercure est en moyenne la planète la plus proche de toutes les autres, y compris de Neptune. Trois chercheurs l’ont expliqué en 2019 dans la revue Physics Today.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><circle cx=\"125\" cy=\"100\" r=\"34\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-opacity=\".6\"/><circle cx=\"125\" cy=\"100\" r=\"56\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-opacity=\".6\"/><circle cx=\"125\" cy=\"100\" r=\"82\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-opacity=\".6\"/><circle cx=\"125\" cy=\"100\" r=\"18\" fill=\"#ffd166\" /><circle cx=\"125\" cy=\"66\" r=\"7\" fill=\"#dfe6ee\" /><circle cx=\"173\" cy=\"129\" r=\"9\" fill=\"#f0a35e\" /><circle cx=\"60\" cy=\"50\" r=\"11\" fill=\"#49a6e0\" /></svg>",
+  "titre": "L’énigme de la planète la plus proche de la Terre",
+  "visuels": [
+   {
+    "legende": "1 vaut la distance entre la Terre et le Soleil.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 216\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"216\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Distance moyenne à la Terre</text><text x=\"30\" y=\"78\" text-anchor=\"start\">Mercure</text><rect x=\"30\" y=\"88\" width=\"320\" height=\"26\" fill=\"#4a2f9e\" /><text x=\"362\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">1,04</text><text x=\"30\" y=\"152\" text-anchor=\"start\">Vénus</text><rect x=\"30\" y=\"162\" width=\"350.769\" height=\"26\" fill=\"#e2711d\" /><text x=\"392.769\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">1,14</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "planetes-terre-lune",
+  "aTrier": true,
+  "cree": 1798068042000,
+  "liens": [
+   {
+    "titre": "Le calcul détaillé, Bad Astronomy (en anglais)",
+    "url": "https://www.syfy.com/syfy-wire/can-you-really-fit-all-planets-between-earth-and-moon"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Même Jupiter et Saturne. À condition de bien choisir le jour.",
+  "texte": "Si on met côte à côte Mercure, Vénus, Mars, Jupiter, Saturne, Uranus et Neptune, on obtient une file d’environ 380 000 kilomètres. La Lune est en moyenne à 384 400 kilomètres. Ça passe, de justesse.\n\n## Le petit piège\n\nCette distance se mesure de centre à centre. Il faut encore enlever la moitié de la Terre et la moitié de la Lune, et là, ça coince.\n\nHeureusement, la Lune s’éloigne et se rapproche. Quand elle est au plus loin, il reste environ 398 000 kilomètres de vide entre les deux surfaces, et toute la famille rentre à l’aise.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"16\" cy=\"104\" r=\"20\" fill=\"#49a6e0\" /><circle cx=\"238\" cy=\"104\" r=\"8\" fill=\"#dfe6ee\" /><circle cx=\"42\" cy=\"104\" r=\"3\" fill=\"#b0b7c3\" /><circle cx=\"52\" cy=\"104\" r=\"5\" fill=\"#ffd166\" /><circle cx=\"62\" cy=\"104\" r=\"4\" fill=\"#ff7657\" /><circle cx=\"100\" cy=\"104\" r=\"32\" fill=\"#e0a873\" /><path d=\"M70 94h60M69 110h62\" fill=\"none\" stroke=\"#b5713c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"158\" cy=\"104\" r=\"24\" fill=\"#f0d59a\" /><ellipse cx=\"158\" cy=\"104\" rx=\"25\" ry=\"7\" fill=\"none\" stroke=\"#c9a45c\" stroke-width=\"4\" transform=\"rotate(78 158 104)\"/><circle cx=\"195\" cy=\"104\" r=\"12\" fill=\"#9fe0ff\" /><circle cx=\"219\" cy=\"104\" r=\"11\" fill=\"#3f6fe0\" /></svg>",
+  "titre": "Toutes les planètes tiendraient entre la Terre et la Lune",
+  "visuels": [
+   {
+    "legende": "Ça ne rentre que lorsque la Lune est assez loin.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 290\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"290\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Longueur, en kilomètres</text><text x=\"30\" y=\"78\" text-anchor=\"start\">Les sept planètes alignées</text><rect x=\"30\" y=\"88\" width=\"381.926\" height=\"26\" fill=\"#4a2f9e\" /><text x=\"423.926\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">380 016</text><text x=\"30\" y=\"152\" text-anchor=\"start\">Vide jusqu’à la Lune, en moyenne</text><rect x=\"30\" y=\"162\" width=\"377.889\" height=\"26\" fill=\"#e2711d\" /><text x=\"419.889\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">376 000</text><text x=\"30\" y=\"226\" text-anchor=\"start\">Vide jusqu’à la Lune, au plus loin</text><rect x=\"30\" y=\"236\" width=\"400\" height=\"26\" fill=\"#2f8a4e\" /><text x=\"442\" y=\"256\" text-anchor=\"start\" font-weight=\"700\">398 000</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "pliage-lune",
+  "aTrier": true,
+  "cree": 1798068000000,
+  "liens": [
+   {
+    "titre": "Le calcul, dans Scientific American (en anglais)",
+    "url": "https://www.scientificamerican.com/article/how-many-paper-folds-would-get-you-to-the-moon/"
+   },
+   {
+    "titre": "Le record de pliage, Guinness (en anglais)",
+    "url": "https://www.guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "À chaque pli, l’épaisseur double. Et doubler, ça s’emballe très vite.",
+  "texte": "Une feuille de papier fait environ 0,1 millimètre d’épaisseur. Pliée une fois, elle fait 0,2 mm. Au bout de 10 plis, 10 centimètres. Au bout de 26 plis, on arrive à 6,7 kilomètres. Au 42e, on obtient environ 440 000 kilomètres, alors que la Lune est en moyenne à 384 400.\n\n## Dans la vraie vie\n\nOn cale beaucoup plus tôt, car la feuille devient trop petite et trop épaisse. Le record appartient à Britney Gallivan : 12 plis, le 27 janvier 2002, avec une bande de papier très fin de 1 219 mètres.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"198\" cy=\"48\" r=\"28\" fill=\"#f3ead2\" /><circle cx=\"190\" cy=\"42\" r=\"5\" fill=\"#d8ccab\" /><circle cx=\"206\" cy=\"56\" r=\"4\" fill=\"#d8ccab\" /><path d=\"M50 176l60-14 18 8-60 14z\" fill=\"#cfe0ff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M53 159l60-14 18 8-60 14z\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 142l60-14 18 8-60 14z\" fill=\"#cfe0ff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M59 125l60-14 18 8-60 14z\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 108l60-14 18 8-60 14z\" fill=\"#cfe0ff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 91l60-14 18 8-60 14z\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68 74l60-14 18 8-60 14z\" fill=\"#cfe0ff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M71 57l60-14 18 8-60 14z\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une feuille pliée 42 fois en deux irait plus loin que la Lune",
+  "visuels": [
+   {
+    "legende": "En partant d’une feuille de 0,1 mm.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"270\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Épaisseur de la feuille</text><text x=\"30\" y=\"84\" text-anchor=\"start\">10 plis</text><text x=\"230\" y=\"84\" text-anchor=\"start\" font-weight=\"700\">10 cm</text><text x=\"420\" y=\"84\" text-anchor=\"start\">une main</text><text x=\"30\" y=\"126\" text-anchor=\"start\">20 plis</text><text x=\"230\" y=\"126\" text-anchor=\"start\" font-weight=\"700\">105 m</text><text x=\"420\" y=\"126\" text-anchor=\"start\">un immeuble</text><text x=\"30\" y=\"168\" text-anchor=\"start\">26 plis</text><text x=\"230\" y=\"168\" text-anchor=\"start\" font-weight=\"700\">6,7 km</text><text x=\"420\" y=\"168\" text-anchor=\"start\">une montagne</text><text x=\"30\" y=\"210\" text-anchor=\"start\">30 plis</text><text x=\"230\" y=\"210\" text-anchor=\"start\" font-weight=\"700\">107 km</text><text x=\"420\" y=\"210\" text-anchor=\"start\">l’espace</text><text x=\"30\" y=\"252\" text-anchor=\"start\">42 plis</text><text x=\"230\" y=\"252\" text-anchor=\"start\" font-weight=\"700\">439 805 km</text><text x=\"420\" y=\"252\" text-anchor=\"start\">après la Lune</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "point-nemo",
+  "aTrier": true,
+  "cree": 1798068034000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "C’est l’endroit de l’océan le plus éloigné de toute terre.",
+  "texte": "Le point Nemo se trouve dans le Pacifique Sud. Il faut parcourir environ 2 688 kilomètres pour rejoindre la terre la plus proche, un îlot désert le plus souvent.\n\nLa Station spatiale internationale, elle, tourne à environ 400 kilomètres d’altitude. Quand elle passe au-dessus, ses occupants sont donc de loin les humains les plus proches.\n\n## Un cimetière spatial\n\nComme il n’y a personne, on y fait tomber les engins spatiaux en fin de vie, par centaines. La station elle-même doit y finir vers 2031. L’endroit a été calculé en 1992 par un ingénieur, Hrvoje Lukatela, sans quitter son ordinateur.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1d5fa8\"/><rect x=\"0\" y=\"0\" width=\"250\" height=\"96\" fill=\"#14213d\" /><circle cx=\"40\" cy=\"24\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"90\" cy=\"60\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"205\" cy=\"70\" r=\"2\" fill=\"#ffffff\" /><rect x=\"112\" y=\"34\" width=\"28\" height=\"16\" fill=\"#dfe6ee\" /><rect x=\"62\" y=\"30\" width=\"42\" height=\"24\" fill=\"#49a6e0\" /><rect x=\"148\" y=\"30\" width=\"42\" height=\"24\" fill=\"#49a6e0\" /><path d=\"M104 42h44\" fill=\"none\" stroke=\"#dfe6ee\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M126 60v64\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 9\"/><path d=\"M98 144h56l-9 18h-38z\" fill=\"#c4342d\"/><path d=\"M124 142v-22l18 18z\" fill=\"#ffffff\"/><path d=\"M10 178q14-10 28 0t28 0 28 0 28 0 28 0 28 0 28 0 28 0\" fill=\"none\" stroke=\"#49a6e0\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Au point Nemo, les voisins les plus proches sont parfois des astronautes",
+  "visuels": [
+   {
+    "legende": "Six fois plus près vers le haut que sur les côtés.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 216\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"216\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Distances depuis le point Nemo</text><text x=\"30\" y=\"78\" text-anchor=\"start\">La terre la plus proche</text><rect x=\"30\" y=\"88\" width=\"316.235\" height=\"26\" fill=\"#0b8790\" /><text x=\"358.235\" y=\"108\" text-anchor=\"start\" font-weight=\"700\">2 688 km</text><text x=\"30\" y=\"152\" text-anchor=\"start\">La Station spatiale, quand elle passe</text><rect x=\"30\" y=\"162\" width=\"47.0588\" height=\"26\" fill=\"#ff7657\" /><text x=\"89.0588\" y=\"182\" text-anchor=\"start\" font-weight=\"700\">400 km</text></svg>"
+   }
+  ],
+  "wow": 10
  },
  {
   "id": "polygone-17",
+  "aTrier": true,
   "cree": 1798014400000,
   "liens": [
    {
@@ -151,11 +1423,208 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"320\" fill=\"#fff\"/><text x=\"30\" y=\"34\" font-weight=\"700\">Possibles à la règle et au compas</text><polygon points=\"70.0,52.0 99.4,103.0 40.6,103.0\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"70\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">3</text><polygon points=\"168.0,52.0 202.0,86.0 168.0,120.0 134.0,86.0\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"168\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">4</text><polygon points=\"266.0,52.0 298.3,75.5 286.0,113.5 246.0,113.5 233.7,75.5\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"266\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">5</text><polygon points=\"364.0,52.0 393.4,69.0 393.4,103.0 364.0,120.0 334.6,103.0 334.6,69.0\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"364\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">6</text><polygon points=\"462.0,52.0 486.0,62.0 496.0,86.0 486.0,110.0 462.0,120.0 438.0,110.0 428.0,86.0 438.0,62.0\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"462\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">8</text><polygon points=\"560.0,52.0 572.3,54.3 582.9,60.9 590.4,70.8 593.9,82.9 592.7,95.3 587.1,106.5 577.9,114.9 566.2,119.4 553.8,119.4 542.1,114.9 532.9,106.5 527.3,95.3 526.1,82.9 529.6,70.8 537.1,60.9 547.7,54.3\" fill=\"#2a4fc9\" fill-opacity=\".2\" stroke=\"#2a4fc9\" stroke-width=\"4\"/><text x=\"560\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">17</text><text x=\"30\" y=\"196\" font-weight=\"700\">Impossibles</text><polygon points=\"70.0,212.0 96.6,224.8 103.1,253.6 84.8,276.6 55.2,276.6 36.9,253.6 43.4,224.8\" fill=\"#c4342d\" fill-opacity=\".2\" stroke=\"#c4342d\" stroke-width=\"4\"/><text x=\"70\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\">7</text><polygon points=\"168.0,212.0 189.9,220.0 201.5,240.1 197.4,263.0 179.6,277.9 156.4,277.9 138.6,263.0 134.5,240.1 146.1,220.0\" fill=\"#c4342d\" fill-opacity=\".2\" stroke=\"#c4342d\" stroke-width=\"4\"/><text x=\"168\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\">9</text><polygon points=\"266.0,212.0 284.4,217.4 296.9,231.9 299.7,250.8 291.7,268.3 275.6,278.6 256.4,278.6 240.3,268.3 232.3,250.8 235.1,231.9 247.6,217.4\" fill=\"#c4342d\" fill-opacity=\".2\" stroke=\"#c4342d\" stroke-width=\"4\"/><text x=\"266\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\">11</text></svg>"
    }
   ],
-  "wow": 8,
-  "aTrier": true
+  "wow": 8
+ },
+ {
+  "id": "poulpe-trois-coeurs",
+  "aTrier": true,
+  "cree": 1798068036000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Octopus"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Et l’un de ses cœurs s’arrête quand il nage.",
+  "texte": "Deux de ses cœurs envoient le sang vers les branchies, le troisième vers le reste du corps. Ce dernier s’arrête quand l’animal nage. Le poulpe se fatigue donc vite, et préfère marcher au fond.\n\nSon sang est bleuté parce qu’il transporte l’oxygène avec du cuivre, là où le nôtre utilise du fer. C’est plus efficace dans une eau froide et pauvre en oxygène.\n\n## Des bras presque autonomes\n\nIl possède environ 500 millions de neurones, et les deux tiers se trouvent dans ses bras. Un bras coupé peut continuer à bouger et à réagir pendant un moment.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M92.6 118c-28.8 30 -57.6 34 -72.0 58q-7.2 10 -21.6 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M104.3 118c-18.4 30 -36.8 34 -46.0 58q-4.6 10 -13.799999999999999 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116 118c-8 30 -16 34 -20 58q-2 10 -6 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 118c8 30 16 34 20 58q2 10 6 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M145.7 118c18.4 30 36.8 34 46.0 58q4.6 10 13.799999999999999 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157.4 118c28.8 30 57.6 34 72.0 58q7.2 10 21.6 4\" fill=\"none\" stroke=\"#d8572f\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M74 100c-10-92 112-92 102 0 0 22-18 34-51 34s-51-12-51-34z\" fill=\"#ff7657\"/><circle cx=\"104\" cy=\"98\" r=\"12\" fill=\"#ffffff\" /><circle cx=\"146\" cy=\"98\" r=\"12\" fill=\"#ffffff\" /><circle cx=\"106\" cy=\"100\" r=\"6\" fill=\"#14213d\" /><circle cx=\"148\" cy=\"100\" r=\"6\" fill=\"#14213d\" /><path d=\"M108 66c-12-9-8-18-2-15l2 2 2-2c6-3 10 6-2 15z\" fill=\"#2a4fc9\"/><path d=\"M125 56c-12-9-8-18-2-15l2 2 2-2c6-3 10 6-2 15z\" fill=\"#2a4fc9\"/><path d=\"M142 66c-12-9-8-18-2-15l2 2 2-2c6-3 10 6-2 15z\" fill=\"#2a4fc9\"/></svg>",
+  "titre": "Le poulpe a trois cœurs, le sang bleu et des bras qui réfléchissent",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "reacteur-oklo",
+  "aTrier": true,
+  "cree": 1798068051000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9acteur_nucl%C3%A9aire_naturel_d%27Oklo"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "C’était au Gabon, il y a deux milliards d’années.",
+  "texte": "En juillet 1972, un laboratoire français analyse de l’uranium venu de la mine d’Oklo, au Gabon. Il en manque un tout petit peu, d’un type bien précis. Comme s’il avait déjà servi.\n\nC’était le cas. Il y a environ deux milliards d’années, le minerai était assez riche pour qu’une réaction nucléaire démarre toute seule.\n\n## Un réacteur qui se réglait lui-même\n\nL’eau souterraine entretenait la réaction. Quand elle bouillait et disparaissait, tout s’arrêtait. Quand elle revenait, ça repartait : environ 30 minutes de marche, 2 h 30 de pause. Et cela pendant des centaines de milliers d’années, pour une puissance d’une centaine de kilowatts seulement.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><rect x=\"0\" y=\"84\" width=\"250\" height=\"30\" fill=\"#a8632a\" /><rect x=\"0\" y=\"114\" width=\"250\" height=\"34\" fill=\"#7b4a21\" /><rect x=\"0\" y=\"148\" width=\"250\" height=\"52\" fill=\"#4a2a10\" /><circle cx=\"125\" cy=\"132\" r=\"30\" fill=\"#ffd166\" /><circle cx=\"125\" cy=\"132\" r=\"17\" fill=\"#fff3d0\" /><ellipse cx=\"125\" cy=\"132\" rx=\"50\" ry=\"17\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" transform=\"rotate(0 125 132)\"/><ellipse cx=\"125\" cy=\"132\" rx=\"50\" ry=\"17\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" transform=\"rotate(60 125 132)\"/><ellipse cx=\"125\" cy=\"132\" rx=\"50\" ry=\"17\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" transform=\"rotate(120 125 132)\"/><path d=\"M44 84V52M206 84V46\" fill=\"none\" stroke=\"#4a2a10\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"40\" r=\"24\" fill=\"#1c5c33\" /><circle cx=\"206\" cy=\"34\" r=\"26\" fill=\"#1c5c33\" /></svg>",
+  "titre": "La nature a fait marcher un réacteur nucléaire bien avant nous",
+  "visuels": [
+   {
+    "legende": "L’eau servait à la fois d’accélérateur et de frein.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 190\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"190\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Un cycle du réacteur, d’environ trois heures</text><rect x=\"30\" y=\"64\" width=\"32\" height=\"44\" fill=\"#ff7657\" /><rect x=\"62\" y=\"64\" width=\"161\" height=\"44\" fill=\"#cfe8f7\" /><rect x=\"223\" y=\"64\" width=\"32\" height=\"44\" fill=\"#ff7657\" /><rect x=\"255\" y=\"64\" width=\"161\" height=\"44\" fill=\"#cfe8f7\" /><rect x=\"416\" y=\"64\" width=\"32\" height=\"44\" fill=\"#ff7657\" /><rect x=\"448\" y=\"64\" width=\"161\" height=\"44\" fill=\"#cfe8f7\" /><rect x=\"30\" y=\"136\" width=\"26\" height=\"24\" fill=\"#ff7657\" /><text x=\"66\" y=\"155\" text-anchor=\"start\">30 min de réaction</text><rect x=\"300\" y=\"136\" width=\"26\" height=\"24\" fill=\"#cfe8f7\" /><text x=\"336\" y=\"155\" text-anchor=\"start\">2 h 30 de repos</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "requin-groenland",
+  "aTrier": true,
+  "cree": 1798068039000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Requin_du_Groenland"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Le requin du Groenland pourrait vivre près de 400 ans.",
+  "texte": "En 2016, des chercheurs ont daté au carbone 14 le cristallin de l’œil de requins du Groenland. La plus grande femelle, longue de 5 mètres, avait environ 392 ans. La marge d’erreur est large, 120 ans en plus ou en moins, mais même l’estimation basse en fait le champion des vertébrés.\n\n## Une vie au ralenti\n\nIl nage à environ 1,6 km/h, moins vite qu’un promeneur. Et il ne devient adulte que vers 150 ans.\n\nCertains individus vivants aujourd’hui pourraient donc avoir connu l’époque de Louis XIV, au fond de l’eau, sans s’en douter.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#24507a\"/><path d=\"M18 108c40-40 112-46 168-18l40-28-8 44 14 34-44-20c-60 26-126 24-170-12z\" fill=\"#8fa3b5\"/><path d=\"M110 76l22-32 12 36zM104 130l-8 30 32-26z\" fill=\"#73899d\"/><circle cx=\"50\" cy=\"102\" r=\"5\" fill=\"#14213d\" /><path d=\"M34 118q16 10 30 4\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 96v24M86 94v28M96 93v30\" fill=\"none\" stroke=\"#5d7286\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"212\" cy=\"164\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"224\" cy=\"148\" r=\"4\" fill=\"#ffffff\" /><circle cx=\"206\" cy=\"144\" r=\"2\" fill=\"#ffffff\" /></svg>",
+  "titre": "Des requins nés avant la Révolution française nagent encore",
+  "visuels": [
+   {
+    "legende": "La vie de la plus vieille femelle étudiée, à 120 ans près.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"80.1395\" y=\"142\" width=\"492.279\" height=\"16\" fill=\"#ff7657\" /><path d=\"M80 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80.1395\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"80.1395\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">vers 1624</text><text x=\"80.1395\" y=\"74\" text-anchor=\"start\">Naissance</text><text x=\"80.1395\" y=\"98\" text-anchor=\"start\">estimée</text><path d=\"M287 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"287.349\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"287.349\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1789</text><text x=\"287.349\" y=\"240\" text-anchor=\"middle\">Révolution</text><text x=\"287.349\" y=\"264\" text-anchor=\"middle\">française</text><path d=\"M572 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"572.419\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"572.419\" y=\"48\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">2016</text><text x=\"572.419\" y=\"74\" text-anchor=\"end\">Étude des</text><text x=\"572.419\" y=\"98\" text-anchor=\"end\">chercheurs</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "roman-sans-e",
+  "aTrier": true,
+  "cree": 1798068056000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/La_Disparition_(roman)"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Un critique l’a lu sans même s’en apercevoir.",
+  "texte": "En 1969, Georges Perec publie La Disparition, un roman policier où quelque chose a disparu. Ce quelque chose, c’est la lettre E, la plus fréquente du français. Impossible donc d’écrire le, je, elle ou même Perec.\n\nLe critique R.-M. Albérès en a fait un article sans remarquer l’absence.\n\n## Les suites\n\n- Le livre a été traduit en anglais, toujours sans E. En espagnol, c’est le A qui a disparu.\n- En 1972, Perec a fait l’inverse avec Les Revenentes, où la seule voyelle utilisée est le E.\n\nÀ toi d’essayer d’écrire une phrase entière sans E. C’est très dur.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><path d=\"M36 48c30-14 62-12 89 6 27-18 59-20 89-6v112c-30-12-62-10-89 6-27-16-59-18-89-6z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 54v112\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 74h22\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 74h18\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 96h12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M82 96h26\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 118h34\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 118h8\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 74h14\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 74h26\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 96h30\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M188 96h10\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 118h10\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 118h30\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"76\" y=\"68\" width=\"10\" height=\"12\" fill=\"#ffd166\" /><rect x=\"68\" y=\"90\" width=\"10\" height=\"12\" fill=\"#ffd166\" /><rect x=\"88\" y=\"112\" width=\"10\" height=\"12\" fill=\"#ffd166\" /><rect x=\"158\" y=\"68\" width=\"10\" height=\"12\" fill=\"#ffd166\" /><rect x=\"175\" y=\"90\" width=\"10\" height=\"12\" fill=\"#ffd166\" /><rect x=\"154\" y=\"112\" width=\"10\" height=\"12\" fill=\"#ffd166\" /></svg>",
+  "titre": "Un roman de 300 pages a été écrit sans une seule lettre E",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "roue-carree",
+  "aTrier": true,
+  "cree": 1798068009000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Square_wheel"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il suffit d’une route en bosses, avec exactement la bonne forme.",
+  "texte": "Sur une route faite de bosses en « chaînettes renversées », une roue carrée avance sans la moindre secousse. La chaînette est la courbe que dessine une chaîne tenue par ses deux bouts. Retournée, elle compense pile la forme du carré, et le centre de la roue reste toujours à la même hauteur.\n\n## Ça existe vraiment\n\nLe mathématicien Stan Wagon a construit un tricycle à roues carrées en 1997, au Macalester College, aux États-Unis. À force de rouler, il s’est usé, et une version améliorée l’a remplacé en 2004.\n\nC’est aussi, depuis peu, l’histoire du logo de Futilissime.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><path d=\"M0 150q31-34 62 0q31-34 62 0q31-34 62 0q31-34 62 0q31-34 62 0V200H0z\" fill=\"#14213d\"/><rect x=\"38\" y=\"78\" width=\"48\" height=\"48\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"162\" y=\"78\" width=\"48\" height=\"48\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M62 102l32-46h62l30 46M94 56l28 46h-60M122 102l34-46M150 44h18M86 48h18\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une roue carrée roule parfaitement, si on change la route",
+  "visuels": [
+   {
+    "legende": "La même roue à deux moments du trajet.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"260\" fill=\"#fff\"/><path d=\"M30 230V164.3L32 164.6L35 165.1L38 165.8L41 166.6L44 167.7L47 168.9L50 170.2L53 171.8L56 173.5L59 175.4L62 177.5L65 179.8L68 182.3L71 185.1L74 186.4L77 183.6L80 181.0L83 178.6L86 176.4L89 174.4L92 172.6L95 170.9L98 169.5L101 168.2L104 167.1L107 166.2L110 165.4L113 164.8L116 164.4L119 164.1L122 164.0L125 164.1L128 164.3L131 164.6L134 165.2L137 165.9L140 166.7L143 167.8L146 169.0L149 170.4L152 171.9L155 173.7L158 175.6L161 177.7L164 180.0L167 182.6L170 185.3L173 186.1L176 183.3L179 180.7L182 178.4L185 176.2L188 174.2L191 172.4L194 170.8L197 169.3L200 168.1L203 167.0L206 166.1L209 165.4L212 164.8L215 164.4L218 164.1L221 164.0L224 164.1L227 164.3L230 164.7L233 165.2L236 165.9L239 166.8L242 167.9L245 169.1L248 170.5L251 172.1L254 173.8L257 175.8L260 177.9L263 180.3L266 182.8L269 185.6L272 185.9L275 183.1L278 180.5L281 178.1L284 176.0L287 174.0L290 172.2L293 170.6L296 169.2L299 168.0L302 166.9L305 166.0L308 165.3L311 164.7L314 164.3L317 164.1L320 164.0L323 164.1L326 164.3L329 164.7L332 165.3L335 166.0L338 166.9L341 168.0L344 169.2L347 170.6L350 172.2L353 174.0L356 176.0L359 178.1L362 180.5L365 183.1L368 185.9L371 185.6L374 182.8L377 180.3L380 177.9L383 175.8L386 173.8L389 172.1L392 170.5L395 169.1L398 167.9L401 166.8L404 165.9L407 165.2L410 164.7L413 164.3L416 164.1L419 164.0L422 164.1L425 164.4L428 164.8L431 165.4L434 166.1L437 167.0L440 168.1L443 169.3L446 170.8L449 172.4L452 174.2L455 176.2L458 178.4L461 180.7L464 183.3L467 186.1L470 185.3L473 182.6L476 180.0L479 177.7L482 175.6L485 173.7L488 171.9L491 170.4L494 169.0L497 167.8L500 166.7L503 165.9L506 165.2L509 164.6L512 164.3L515 164.1L518 164.0L521 164.1L524 164.4L527 164.8L530 165.4L533 166.2L536 167.1L539 168.2L542 169.5L545 170.9L548 172.6L551 174.4L554 176.4L557 178.6L560 181.0L563 183.6L566 186.4L569 185.1L572 182.3L575 179.8L578 177.5L581 175.4L584 173.5L587 171.8L590 170.2L593 168.9L596 167.7L599 166.6L602 165.8L605 165.1L608 164.6L611 164.2V230z\" fill=\"#c9d3ee\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"rotate(0 221.3 108)\"><rect x=\"165.283\" y=\"52\" width=\"112\" height=\"112\" fill=\"#ff7657\" fill-opacity=\".55\" stroke=\"#14213d\" stroke-width=\"4\"/></g><circle cx=\"221.283\" cy=\"108\" r=\"6\" fill=\"#14213d\" /><g transform=\"rotate(45 369.4 108)\"><rect x=\"313.358\" y=\"52\" width=\"112\" height=\"112\" fill=\"#ff7657\" fill-opacity=\".55\" stroke=\"#14213d\" stroke-width=\"4\"/></g><circle cx=\"369.358\" cy=\"108\" r=\"6\" fill=\"#14213d\" /><path d=\"M30 108H610\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"252\" text-anchor=\"middle\">Le centre reste toujours sur la ligne rouge</text></svg>"
+   }
+  ],
+  "wow": 10
+ },
+ {
+  "id": "ruban-mobius",
+  "aTrier": true,
+  "cree": 1798068007000,
+  "enigme": "Prends une bande de papier, fais-lui faire un demi-tour, puis colle les deux bouts. Coupe maintenant l’anneau en deux au milieu, sur toute sa longueur. Combien d’anneaux obtiens-tu ?",
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ruban_de_M%C3%B6bius"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "reponse": "Un seul, deux fois plus long ! Tu peux vérifier tout de suite avec du papier et des ciseaux.",
+  "resume": "Un ruban de papier, une paire de ciseaux, et un résultat que personne n’attend.",
+  "texte": "Ce ruban s’appelle un ruban de Möbius. À cause du demi-tour, il n’a qu’une seule face et un seul bord : une fourmi peut en parcourir toute la surface sans jamais passer par-dessus le bord.\n\nQuand on le coupe au milieu, dans la longueur, il ne se sépare pas. On obtient un seul anneau, deux fois plus long et vrillé.\n\n## Pour continuer\n\n- Recoupe ce nouvel anneau au milieu : cette fois, tu obtiens deux anneaux entrelacés.\n- Coupe un ruban neuf au tiers de sa largeur : tu obtiens un grand et un petit anneau, accrochés l’un à l’autre.\n\nIl a été décrit en 1858 par deux mathématiciens, Möbius et Listing, chacun de son côté.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><path d=\"M46 100c0-44 60-50 82-8s76 40 76 4-54-40-76 4-82 44-82 0z\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M46 100c0-44 60-50 82-8s76 40 76 4-54-40-76 4-82 44-82 0z\" fill=\"none\" stroke=\"#c02f83\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’énigme du ruban coupé en deux",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "saturne-flotte",
+  "aTrier": true,
+  "cree": 1798068043000,
+  "liens": [
+   {
+    "titre": "Saturne vue par la NASA (en anglais)",
+    "url": "https://science.nasa.gov/saturn/facts/"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "C’est la seule planète du système solaire moins dense que l’eau.",
+  "texte": "Saturne est immense : environ 120 500 kilomètres de diamètre, neuf fois la Terre. Mais elle est surtout faite de gaz légers, de l’hydrogène et de l’hélium. En moyenne, elle est moins dense que l’eau.\n\nUn objet moins dense que l’eau flotte. La NASA elle-même s’amuse donc à dire que Saturne flotterait dans une baignoire.\n\n## En pratique\n\nIl faudrait une baignoire plus grande que Jupiter. Et une planète faite de gaz ne resterait pas en un seul morceau : elle se mélangerait à l’eau bien avant l’heure du bain. L’image est juste pour la densité, pas pour le reste.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><circle cx=\"125\" cy=\"86\" r=\"42\" fill=\"#f0d59a\" /><path d=\"M86 74h78M84 92h82\" fill=\"none\" stroke=\"#d9b06a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"125\" cy=\"86\" rx=\"76\" ry=\"16\" fill=\"none\" stroke=\"#ffe9bd\" stroke-width=\"7\" transform=\"rotate(-14 125 86)\"/><path d=\"M26 112h198c0 44-20 62-50 62H76c-30 0-50-18-50-62z\" fill=\"#fffdfb\"/><path d=\"M36 112q15-10 30 0t30 0 30 0 30 0 30 0 28 0v8H36z\" fill=\"#49a6e0\"/><path d=\"M72 174l-8 14M178 174l8 14\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"196\" cy=\"96\" r=\"8\" fill=\"#ffffff\" /><circle cx=\"210\" cy=\"84\" r=\"5\" fill=\"#ffffff\" /></svg>",
+  "titre": "Saturne flotterait dans une baignoire, si on en trouvait une assez grande",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "sept-foudres",
+  "aTrier": true,
+  "cree": 1798068028000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Roy_Sullivan"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Roy Sullivan a survécu à chaque fois.",
+  "texte": "Roy Sullivan travaillait au parc national de Shenandoah, en Virginie. Entre 1942 et 1977, la foudre l’a touché sept fois : près d’une tour de guet, dans son camion, dans son jardin, dans un poste de garde, en patrouille et à la pêche.\n\nIl y a laissé ses sourcils, ses cils et plusieurs fois ses cheveux, qui prenaient feu.\n\n## Le septième coup\n\nEn 1977, il pêche quand la foudre le frappe. Un ours s’approche alors de lui. Les cheveux encore fumants, Sullivan le repousse avec une branche.\n\nLe Guinness le reconnaît comme la personne la plus souvent foudroyée. Le directeur du parc a consigné les sept accidents, sans y avoir assisté.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><path d=\"M40 70a30 30 0 0 1 42-34 40 40 0 0 1 72-4 32 32 0 0 1 52 38z\" fill=\"#c9d3ee\"/><path d=\"M48 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M72 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M96 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M150 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M174 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M198 78l-12 30h10l-8 26 24-36h-11l9-20z\" fill=\"#ffd166\"/><path d=\"M129 78l-14 34h12l-10 30 28-42h-13l11-22z\" fill=\"#ff7657\"/><circle cx=\"125\" cy=\"160\" r=\"11\" fill=\"#ffffff\" /><path d=\"M108 200c0-32 34-32 34 0z\" fill=\"#ffffff\"/><path d=\"M104 154h42l-10-7h-22z\" fill=\"#8a5a2b\"/></svg>",
+  "titre": "Un garde forestier a été frappé sept fois par la foudre",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "tour-eiffel-vendue",
+  "aTrier": true,
+  "cree": 1798068024000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Victor_Lustig"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Victor Lustig cherchait un ferrailleur un peu pressé.",
+  "texte": "En 1925, Victor Lustig se fait passer pour un haut fonctionnaire. Il réunit cinq ferrailleurs dans un grand hôtel parisien, le Crillon, et leur confie un secret : la tour Eiffel coûte trop cher, l’État veut la vendre au poids.\n\nL’un d’eux, André Poisson, paie. Quand il comprend, il a si honte qu’il ne porte pas plainte.\n\n## La fois de trop\n\nUn mois plus tard, Lustig revient à Paris et recommence. Le second acheteur prévient la police, et il doit s’enfuir. On raconte qu’il a aussi escroqué Al Capone de 5 000 dollars. Il a terminé sa carrière à Alcatraz.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><path d=\"M44 176c20-40 34-86 38-150 4 64 18 110 38 150h-20c-6-22-30-22-36 0z\" fill=\"#14213d\"/><rect x=\"58\" y=\"118\" width=\"48\" height=\"7\" fill=\"#14213d\" /><rect x=\"69\" y=\"78\" width=\"26\" height=\"6\" fill=\"#14213d\" /><path d=\"M120 74l74-26 34 92-74 26z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 84l40-14M148 102l54-19M154 118l54-19\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"198\" cy=\"134\" r=\"13\" fill=\"#c4342d\" /></svg>",
+  "titre": "Un escroc a vendu la tour Eiffel, puis a voulu la revendre",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "wombat-cubes",
+  "aTrier": true,
   "cree": 1798018000000,
   "liens": [
    {
@@ -180,7 +1649,6 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#3b0a1f\"><rect width=\"640\" height=\"300\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#c4342d\" stroke-width=\"11\"><circle cx=\"110\" cy=\"130\" r=\"52\"/><rect x=\"268\" y=\"80\" width=\"104\" height=\"100\" rx=\"34\"/></g>\n<g fill=\"#e9c46a\"><circle cx=\"110\" cy=\"130\" r=\"42\"/><rect x=\"280\" y=\"92\" width=\"80\" height=\"76\" rx=\"22\"/><path d=\"M490 82h90v90h-90z\"/></g><path d=\"M490 82l20-18h90l-20 18zM580 82l20-18v90l-20 18z\" fill=\"#c39a3c\"/>\n<g stroke=\"#3b0a1f\" stroke-width=\"4\" fill=\"none\"><path d=\"M185 130h52M225 120l12 10-12 10M396 130h66M450 120l12 10-12 10\"/></g>\n<g text-anchor=\"middle\"><text x=\"110\" y=\"228\">Matière molle,</text><text x=\"110\" y=\"254\">intestin rond</text><text x=\"320\" y=\"228\">La paroi se contracte</text><text x=\"320\" y=\"254\">à deux vitesses</text><text x=\"540\" y=\"228\">Cube d’environ</text><text x=\"540\" y=\"254\">2 cm de côté</text></g></svg>"
    }
   ],
-  "wow": 9,
-  "aTrier": true
+  "wow": 9
  }
 ]
