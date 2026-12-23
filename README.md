@@ -1,8 +1,11 @@
 # Futilissime
 
-Album personnel de trouvailles incroyables et inutiles, classées par thème.
+Des trouvailles incroyables et parfaitement inutiles, classées par thème.
 
-- `index.html` : le site. En ligne sur Claude, les fiches sont gardées dans la base du site ; ouvert comme simple fichier, elles restent dans le navigateur.
-- `exemples.json` : les fiches d'exemple, avec leurs dessins et schémas.
-- `outils/construire.py` : refait `exemples.json` et `apercu/futilissime.html`, la version à ouvrir directement.
-- `logos/index.html` : les quatre propositions de logo.
+Version publique, en lecture seule : https://vincentferrand-alt.github.io/amazing-and-useless/
+
+- `index.html` : le site. Sur Claude, il lit et écrit dans sa base ; ailleurs, il affiche `trouvailles.json`.
+- `trouvailles.json` : les fiches publiques. Les fiches privées n'y vont jamais.
+- `outils/exporter.py` : refait `trouvailles.json` depuis un export de la base.
+- `images/` : le logo, les icônes et l'image de partage. Les trois fichiers `android-*` sont les couches de l'icône adaptative du futur APK.
+- `logos/` : les quatre propositions de logo de départ.

@@ -1,17 +1,22 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Futilissime</title>
-<meta name="claude:search" content="Futilissime, un album personnel de trouvailles incroyables et inutiles, présentées en cartes illustrées. On y colle un lien, une vidéo ou une note, puis on range la fiche par thème : histoire, humanité, mathématiques, animaux, espace. Chaque fiche accueille un long texte, des liens, des images, des schémas et des dessins. Recherche, tri et tirage au hasard.">
+<meta name="claude:search" content="Futilissime, un album personnel de trouvailles incroyables et inutiles, présentées en fiches illustrées, avec un vélo à roues carrées pour logo. On y colle un lien, une vidéo ou une note, puis on range la fiche par thème : histoire, humanité, mathématiques, animaux, espace. Chaque fiche accueille un long texte, des liens, des images, des schémas et des dessins. Recherche, tri, tirage au hasard, énigmes à réponse cachée, thème clair et thème sombre.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+<meta name="description" content="Des trouvailles incroyables et parfaitement inutiles, bien rangées pour ne pas les oublier.">
+<meta property="og:title" content="Futilissime"><meta property="og:description" content="Des trouvailles incroyables et parfaitement inutiles.">
+<meta property="og:image" content="https://vincentferrand-alt.github.io/amazing-and-useless/images/partage.png">
+<link rel="icon" href="images/icone-ronde.svg"><link rel="apple-touch-icon" href="images/icone-180.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f7c4d1,#2c0d1b);--ink:light-dark(#3b0a1f,#fde6ec);--soft:light-dark(#6d2a45,#e0a9bb);--page:light-dark(#fff,#401629);--line:light-dark(#d98aa1,#7d3a55);--act:light-dark(#3b0a1f,#fbd0db);--acti:light-dark(#fff,#3b0a1f);--papier:#fffdfb;--encre:#3b0a1f}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1730);--ink:light-dark(#14213d,#f4f2ee);--soft:light-dark(#4a5673,#b3bdd6);--page:light-dark(#eef1f6,#1b2848);--line:light-dark(#bcc5d6,#40507a);--act:light-dark(#14213d,#ff8a6e);--acti:light-dark(#fff,#0e1730);--hero:light-dark(#ff7657,#1b2848);--heroi:light-dark(#14213d,#f4f2ee);--roue:light-dark(#fff,#ff7657);--champ:light-dark(#fff,#0e1730)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-choix=clair]{color-scheme:light}:root[data-choix=sombre]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Outfit,Futura,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,6vw,60px)}
 p{margin:0}
 a{color:inherit;text-underline-offset:3px}
@@ -23,41 +28,50 @@ button{cursor:pointer}
 .btn.plein{background:var(--act);color:var(--acti)}
 .btn:disabled{opacity:.55;cursor:default}
 .rang{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-input:not([type=range],[type=file]),textarea,select{width:100%;min-height:46px;padding:10px 13px;border:2px solid var(--line);border-radius:8px;background:var(--page)}
+input:not([type=range],[type=file]),textarea,select{width:100%;min-height:46px;padding:10px 13px;border:2px solid var(--line);border-radius:8px;background:var(--champ)}
 textarea{resize:vertical;display:block}
 ::placeholder{color:var(--soft);opacity:1}
 ::file-selector-button{font:inherit;font-weight:600;min-height:40px;padding:6px 16px;margin-right:12px;border:2px solid var(--act);border-radius:99px;background:none;color:var(--ink)}
 .msg{color:var(--soft);font-size:15px}
 
-.haut{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:44px 48px}
+.hero{background:var(--hero);color:var(--heroi)}
+.hero .msg,.hero .intro{color:inherit}.hero input,.hero textarea{border-color:var(--heroi)!important}
+.barreh{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:18px}
+.barreh .velo{width:76px;overflow:visible}.velo,.nom{display:block;height:auto}.nom{width:min(100%,500px)}
+.mode{display:flex;border:2px solid currentColor;border-radius:99px;overflow:hidden}.mode button{min-height:44px;padding:4px 14px;border:0;background:none;font-weight:600;font-size:15px}.mode button[aria-pressed=true]{background:var(--heroi);color:var(--hero)}
+.hero .btn{border-color:var(--heroi)}.hero .btn.plein{background:var(--heroi);color:var(--hero)}
+.haut{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:30px 60px}
 .haut .intro{margin:14px 0 26px;font-size:19px;max-width:34em}
-.capture label{display:block;font-weight:600;margin-bottom:7px}
+.capture{max-width:640px}.capture label{display:block;font-weight:600;margin-bottom:7px}
 .capture .rang{margin-top:12px}
 .capture .msg{margin-top:10px;min-height:1.5em}
 .jour{position:relative;max-width:330px;margin:auto;width:100%}
-.jour .t b{font-size:26px}
-.jour h2{font-size:22px;margin-bottom:12px}
+.jour .t{padding-top:22px}.jour .t b{font-size:27px}
+.jour h2{font-size:20px;margin-bottom:20px}
 
-.carte{display:block;height:100%;text-decoration:none;color:var(--encre)}
-.carte>span{display:flex;flex-direction:column;height:100%;background:var(--papier);border-radius:10px;overflow:hidden}
-.vue{display:block;aspect-ratio:5/4;background:var(--c);overflow:hidden}
+.carte{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.jour .vue,.tete .vue{transform:rotate(-3deg);border-radius:6px}
+.vue{display:block;border-radius:6px;aspect-ratio:5/4;background:var(--c);overflow:hidden}
 .vue img{width:100%;height:100%;object-fit:cover;display:block}
-.t{display:flex;flex-direction:column;flex:1;gap:8px;padding:13px 14px 14px}
-.t b{font:400 19px/1.14 Caprasimo,Georgia,serif;overflow-wrap:break-word}
-.t small{margin-top:auto;font-size:14px;line-height:1.3;color:#6d2a45}
+.t{display:flex;flex-direction:column;flex:1;gap:8px;padding:12px 2px 0}
+.t b{font:800 19px/1.18 Outfit,Futura,sans-serif;letter-spacing:-.01em;overflow-wrap:break-word}
+.t small{margin-top:auto;font-size:14px;line-height:1.3;color:var(--soft)}.hero .t small{color:inherit}
 
-.barre{border-top:2px solid var(--line);padding-top:22px}
+.barre{padding-top:34px}
 .outils{display:grid;grid-template-columns:minmax(0,1fr) 230px auto;gap:12px;margin-bottom:14px}
 .themes{display:flex;gap:8px;flex-wrap:wrap}
 .themes button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 15px;border:2px solid transparent;border-radius:99px;background:var(--page);font-weight:500}
 .themes button[aria-pressed=true]{background:var(--act);color:var(--acti)}
 .themes i{width:13px;height:13px;border-radius:50%;background:var(--c);border:1px solid #fff}
 #liste{display:flex;flex-wrap:wrap;column-gap:22px}
-.groupe{padding-top:38px;flex:0 0 min(100%,calc(var(--n)*234px - 22px))}.groupe.seul{flex-basis:100%}
+.groupe{padding-top:42px;flex:0 0 min(100%,calc(var(--n)*234px - 22px))}.groupe.seul{flex-basis:100%}
 .groupe h2{font-size:29px;margin-bottom:16px}
 .grille{display:grid;align-items:stretch;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px}
 .vide{padding:50px 0;max-width:34em}
-.pied{margin-top:60px;padding-block:22px 40px;border-top:2px solid var(--line)}
+.pied{height:60px}
+.tri{display:flex;gap:8px;margin-top:10px}.tri .btn{flex:1;padding:6px 8px}
+.enigme{font:700 clamp(22px,4vw,30px)/1.3 Outfit,sans-serif;margin-bottom:22px}.reponse{font-size:21px;font-weight:600;padding:18px 20px;border-radius:8px;background:var(--bg)}
+.coche{display:flex!important;gap:10px;align-items:center;min-height:44px}.coche input{width:22px!important;min-height:22px!important;height:22px;accent-color:var(--act)}
 
 #fiche{padding-block:24px 60px}
 .retour{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
@@ -67,8 +81,8 @@ textarea{resize:vertical;display:block}
 .puce{display:inline-flex;gap:8px;align-items:center;font-weight:600}
 .puce i{width:14px;height:14px;border-radius:50%;background:var(--c);border:1px solid #fff}
 .notes{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:center;max-width:380px;margin-top:20px;font-size:15px}
-.jauge{height:12px;border-radius:9px;background:light-dark(#e79bb0,#5e2540);overflow:hidden}
-.jauge i{display:block;height:100%;background:var(--act)}
+.jauge{height:12px;border-radius:9px;background:var(--line);overflow:hidden}
+.jauge i{display:block;height:100%;background:#ff7657}
 .feuille{background:var(--page);border-radius:6px;padding:clamp(22px,5vw,54px)}
 .corps{max-width:66ch;margin:auto}
 .corps>*+*{margin-top:1em}
@@ -85,7 +99,7 @@ figcaption{font-size:15px;color:var(--soft);margin-top:8px}
 .actions{justify-content:center;margin-top:24px}
 
 dialog{width:min(720px,100%);max-width:100%;max-height:100dvh;margin:auto;padding:0;border:0;border-radius:10px;background:var(--bg);color:var(--ink)}
-dialog::backdrop{background:#1d0410b0}
+dialog::backdrop{background:#0a1020c0}
 #form{padding:26px}
 #form h2{font-size:30px;margin-bottom:6px}
 .champ{margin-top:17px}
@@ -105,28 +119,29 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
 #toast button{min-height:44px;border:0;background:none;text-decoration:underline;font-weight:700}
 
 @media(max-width:760px){
- .haut{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:28px 40px}
- .jour{max-width:270px}
+ .haut{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:22px 44px}
+ .jour{max-width:300px}
  .outils{grid-template-columns:minmax(0,1fr) auto}.outils input{grid-column:1/-1}
  .themes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px}
  #liste{column-gap:12px}.groupe{flex-basis:100%;padding-top:30px}.groupe h2{font-size:23px;margin-bottom:12px}
  .groupe.un{flex-basis:calc(50% - 6px)}.groupe.un .grille{grid-template-columns:minmax(0,1fr)}
  .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
- .grille .t{padding:11px 11px 12px}.grille .t b{font-size:16.5px}
+.grille .t b{font-size:16.5px}
  .tete{grid-template-columns:minmax(0,1fr);gap:26px}.tete .carte{max-width:230px}
  .feuille{margin-inline:-20px;border-radius:0}
  #form{padding:20px}.bas{margin:20px -20px -20px;padding:12px 20px}
 }
 </style></head><body>
-<script id="exemples" type="application/json">[]</script>
-<noscript><p class="wrap">Cette page a besoin de JavaScript. Sur iPhone, ouvre plutôt la version en ligne.</p></noscript>
+<noscript><p class="wrap">Cette page a besoin de JavaScript.</p></noscript>
 
 <main id="album">
+ <div class="hero"><div class="wrap barreh"><svg class="velo" viewBox="0 18 100 80" aria-hidden="true"><g fill="none" stroke="var(--roue)" stroke-width="6.5" stroke-linejoin="round"><rect x="5" y="50" width="34" height="34" rx="3"/><rect x="61" y="50" width="34" height="34" rx="3" transform="rotate(24 78 67)"/></g><g fill="none" stroke="var(--heroi)" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"><path d="M22 67 36 38H67L49 67zM67 38 78 67M36 38 49 67M36 38l-3-9M67 38l-4-15h11"/><path d="M25 28h16"/></g></svg>
+  <div class="mode" id="mode" role="group" aria-label="Apparence"><button type="button" data-c="">Auto</button><button type="button" data-c="clair">Clair</button><button type="button" data-c="sombre">Sombre</button></div></div>
  <div class="wrap haut">
   <div>
-   <h1>Futilissime</h1>
+   <h1><svg class="nom" viewBox="0 6 531 104" role="img" aria-label="Futilissime"><g fill="none" stroke="var(--heroi)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(10 0)" d="M26 18H22A14 14 0 0 0 8 32V100M-2 56H24"/><path transform="translate(49 0)" d="M6 56V84A16 16 0 0 0 22 100H42V56"/><path transform="translate(112 0)" d="M8 30V86A14 14 0 0 0 22 100H26M-2 56H25"/><path transform="translate(156 0)" d="M6 56V100"/><path transform="translate(183 0)" d="M6 18V86A14 14 0 0 0 20 100"/><path transform="translate(218 0)" d="M6 56V100"/><path transform="translate(245 0)" d="M36 56H17A11 11 0 0 0 17 78H25A11 11 0 0 1 25 100H5"/><path transform="translate(300 0)" d="M36 56H17A11 11 0 0 0 17 78H25A11 11 0 0 1 25 100H5"/><path transform="translate(355 0)" d="M6 56V100"/><path transform="translate(382 0)" d="M6 100V56H26A13 13 0 0 1 39 69V100M39 69A13 13 0 0 1 52 56H56A16 16 0 0 1 72 72V100"/><path transform="translate(475 0)" d="M6 78H44V72A16 16 0 0 0 28 56H22A16 16 0 0 0 6 72V84A16 16 0 0 0 22 100H42"/></g><g fill="var(--roue)"><rect x="152.5" y="21.5" width="19" height="19" rx="2.5" transform="rotate(0 162 31)"/><rect x="214.5" y="18.5" width="19" height="19" rx="2.5" transform="rotate(28 224 28)"/><rect x="351.5" y="18.5" width="19" height="19" rx="2.5" transform="rotate(56 361 28)"/></g></svg></h1>
    <p class="intro" id="compte">Ouverture de ta collection…</p>
-   <form class="capture" id="capture">
+   <form class="capture" id="capture" hidden>
     <label for="depot">Qu’est-ce que tu as trouvé ?</label>
     <textarea id="depot" rows="3" placeholder="Colle un lien, une vidéo, ou raconte ce que tu as entendu"></textarea>
     <div class="rang"><button class="btn plein" id="auto" type="button" hidden>Préparer la fiche</button><button class="btn" id="manuel">Écrire la fiche moi-même</button></div>
@@ -134,7 +149,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
    </form>
   </div>
   <div class="jour" id="jour"></div>
- </div>
+ </div></div>
  <div class="wrap">
   <div class="barre">
    <div class="outils">
@@ -145,7 +160,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
    <div class="themes" id="themes" role="group" aria-label="Thèmes"></div>
   </div>
   <div id="liste"></div>
-  <div class="pied rang" id="pied" hidden><span>Les fiches marquées « exemple » sont là pour montrer le rendu.</span><button class="btn" id="purge">Retirer les exemples</button></div>
+  <div class="pied"></div>
  </div>
 </main>
 <article id="fiche" class="wrap" hidden></article>
@@ -161,6 +176,8 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
  <div class="champ" id="c-nouveau" hidden><label for="f-nouveau">Nom du nouveau thème</label><input id="f-nouveau" maxlength="40"></div>
  <div class="champ"><label for="f-resume">En une phrase</label><textarea id="f-resume" rows="2"></textarea></div>
  <div class="champ"><label for="f-texte">L’explication, aussi longue que tu veux</label><textarea id="f-texte" rows="9"></textarea><p class="msg">Commence une ligne par ## pour un sous-titre, par - pour une liste.</p></div>
+ <div class="champ"><label for="f-enigme">Question à poser aux amis, si c’est une énigme</label><textarea id="f-enigme" rows="2"></textarea></div>
+ <div class="champ"><label for="f-reponse">Sa réponse, qui restera cachée</label><textarea id="f-reponse" rows="2"></textarea></div>
  <div class="champ"><label for="f-liens">Liens et vidéos, un par ligne</label><textarea id="f-liens" rows="3" placeholder="https://…"></textarea></div>
  <div class="champ"><b>Images, schémas et dessins</b><div class="visuels" id="visuels"></div>
   <label class="msg" for="f-images">Ajouter des images</label><input id="f-images" type="file" accept="image/*" multiple>
@@ -172,6 +189,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
   <div class="champ"><label for="f-wow">Incroyable : <span id="v-wow"></span>/10</label><input id="f-wow" type="range" min="0" max="10"></div>
   <div class="champ"><label for="f-nul">Inutile : <span id="v-nul"></span>/10</label><input id="f-nul" type="range" min="0" max="10"></div>
  </div>
+ <div class="champ"><label class="coche" for="f-prive"><input id="f-prive" type="checkbox">Garder pour moi, ne pas mettre dans la version publique</label></div>
  <div class="bas"><p class="msg" id="f-msg" role="alert"></p><div class="rang"><button class="btn plein" id="garder">Enregistrer</button><button class="btn" type="button" id="fermer">Fermer sans enregistrer</button></div></div>
 </form></dialog>
 <div id="toast" role="status" hidden><span></span><button hidden>Annuler</button></div>
@@ -181,7 +199,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
 const $=i=>document.getElementById(i);
 // Fabrique un élément ; tout texte passe par textContent, jamais par du HTML.
 const el=(tag,props={},...enfants)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(props)){if(k==='c')e.style.setProperty('--c',v);else if(k in e)e[k]=v;else e.setAttribute(k,v)}e.append(...enfants.filter(x=>x!=null));return e};
-const THEMES={'Histoire':'#c4342d','Humanité':'#e2711d','Mathématiques':'#2a4fc9','Animaux':'#2f8a4e','Espace':'#4a2f9e','Sciences':'#0b8790','Langues et mots':'#d39a06','Arts':'#c02f83','Autre':'#75505f'};
+const THEMES={'Histoire':'#c4342d','Humanité':'#e2711d','Mathématiques':'#2a4fc9','Animaux':'#2f8a4e','Espace':'#4a2f9e','Sciences':'#0b8790','Langues et mots':'#d39a06','Arts':'#c02f83','Autre':'#5d6785'};
 const RESTE=['#8a5a1d','#486b1f','#1f6f9e','#8f2f5a','#5c4bb8'];
 const couleur=t=>Object.hasOwn(THEMES,t)?THEMES[t]:RESTE[[...String(t)].reduce((a,c)=>a+c.codePointAt(0),0)%RESTE.length];
 const svgUrl=s=>'data:image/svg+xml,'+encodeURIComponent(s);
@@ -189,20 +207,15 @@ const estSvg=s=>typeof s==='string'&&/^\s*<svg[\s>]/.test(s)&&s.length<60000;
 const srcVisuel=v=>estSvg(v.svg)?svgUrl(v.svg):/^[\w-]+$/.test(v.asset||'')?'/_blob/'+v.asset:/^data:image\//.test(v.data||'')?v.data:null;
 const plat=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const note=n=>Math.max(0,Math.min(10,Math.round(+n)||0));
-let items=[],theme='',pret=false,store=null,sample=null,edite=null,visuels=[],occupe=false;
+let items=[],theme='',special='',reveles=new Set,pret=false,store=null,sample=null,edite=null,visuels=[],occupe=false;
 
-/* ---------- Rangement : en ligne (db) ou dans ce navigateur ---------- */
-const CLE='incroyable-inutile';
-const local={
- nom:'local',
- demarre(){let d=null;try{d=JSON.parse(localStorage.getItem(CLE))}catch{}recu(Array.isArray(d)?d:JSON.parse($('exemples').textContent))},
- ecrit(l){localStorage.setItem(CLE,JSON.stringify(l));recu(l)},
- async garde(o){this.ecrit([...items.filter(x=>x.id!==o.id),o])},
- async retire(id){this.ecrit(items.filter(x=>x.id!==id))},
- async image(blob){return{data:await new Promise((ok,non)=>{const r=new FileReader;r.onload=()=>ok(r.result);r.onerror=non;r.readAsDataURL(blob)})}}
+/* ---------- Rangement : base du site sur Claude, ou trouvailles.json en lecture seule ailleurs ---------- */
+const PUBLIC='https://vincentferrand-alt.github.io/amazing-and-useless/';
+const publique={
+ lecture:true,
+ async demarre(){try{const x=await fetch('trouvailles.json',{cache:'no-cache'});if(!x.ok)throw 0;recu(await x.json())}catch{$('compte').textContent='Les trouvailles n’ont pas pu être chargées. Vérifie ta connexion, puis recharge la page.'}}
 };
 const enLigne=(db,assets)=>({
- nom:'ligne',
  demarre(){
   const t=setTimeout(()=>$('compte').textContent='Ta collection met du temps à répondre. Vérifie ta connexion, la page continue d’essayer.',10000);
   db.collection('trouvailles').onSnapshot(s=>{if(s.empty&&s.metadata.fromCache)return;if(!s.metadata.fromCache)clearTimeout(t);recu(s.docs.map(d=>({...d.data(),id:d.id})))},
@@ -219,24 +232,31 @@ const motif=c=>svgUrl(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 
 const couverture=o=>estSvg(o.timbre)?svgUrl(o.timbre):(o.visuels||[]).map(srcVisuel).find(Boolean)||motif(couleur(o.theme));
 const carte=(o,lien=true)=>el(lien?'a':'div',{className:'carte',c:couleur(o.theme),...(lien?{href:'#t-'+o.id}:{})},
  el('span',{},el('span',{className:'vue'},el('img',{src:couverture(o),alt:'',loading:'lazy'})),
- lien?el('span',{className:'t'},el('b',{},o.titre),el('small',{},o.theme+(o.exemple?', exemple':''))):null));
+ lien?el('span',{className:'t'},el('b',{},o.titre),el('small',{},[o.theme,o.enigme&&'énigme',o.prive&&'privée'].filter(Boolean).join(', '))):null));
 const visibles=()=>{const q=plat($('cherche').value).split(/\s+/).filter(Boolean);
- return items.filter(o=>(!theme||o.theme===theme)&&q.every(m=>plat([o.titre,o.resume,o.texte,o.theme].join(' ')).includes(m)))};
+ return items.filter(o=>(!theme||o.theme===theme)&&(!special||o[special])&&q.every(m=>plat([o.titre,o.resume,o.texte,o.theme,o.enigme].join(' ')).includes(m)))};
 const recents=(a,b)=>(b.cree||0)-(a.cree||0);
 const ordreTheme=l=>[...new Set(l.map(o=>o.theme))].sort((a,b)=>{const k=Object.keys(THEMES),i=x=>x==='Autre'?999:k.includes(x)?k.indexOf(x):500;return i(a)-i(b)||a.localeCompare(b,'fr')});
 function dessineAlbum(){
  if(!pret)return;
  const n=items.length;
- $('compte').textContent=n?`${n} trouvaille${n>1?'s':''} que personne ne t’a demandée${n>1?'s':''}, bien rangée${n>1?'s':''} pour ne pas les oublier.`:'Ta collection est vide. Dépose ta première trouvaille ci-dessous.';
+ $('compte').textContent=n?`${n} trouvaille${n>1?'s':''} que personne n’a demandée${n>1?'s':''}, bien rangée${n>1?'s':''} pour ne pas les oublier.`:store.lecture?'La collection est encore vide.':'Ta collection est vide. Dépose ta première trouvaille ci-dessous.';
  const noms=ordreTheme(items);if(theme&&!noms.includes(theme))theme='';
- $('themes').replaceChildren(...['',...noms].map(t=>{const b=el('button',{type:'button'},t?el('i',{c:couleur(t)}):null,(t||'Tout')+' '+(t?items.filter(o=>o.theme===t).length:n));b.setAttribute('aria-pressed',t===theme);b.onclick=()=>{theme=t;dessineAlbum()};return b}));
+ if(special&&!items.some(o=>o[special]))special='';
+ const puce=(nom,nb,actif,clic,c)=>{const b=el('button',{type:'button'},c?el('i',{c}):null,nom+' '+nb);b.setAttribute('aria-pressed',actif);b.onclick=clic;return b};
+ const sp=[['enigme','Énigmes'],...(store.lecture?[]:[['aTrier','À trier'],['prive','Privées']])].map(([k,t])=>[k,t,items.filter(o=>o[k]).length]).filter(x=>x[2]);
+ $('themes').replaceChildren(puce('Tout',n,!theme&&!special,()=>{theme=special='';dessineAlbum()}),
+  ...sp.map(([k,t,nb])=>puce(t,nb,special===k,()=>{special=special===k?'':k;theme='';dessineAlbum()})),
+  ...noms.map(t=>puce(t,items.filter(o=>o.theme===t).length,theme===t,()=>{theme=t;special='';dessineAlbum()},couleur(t))));
  dessineJour();dessineListe();
- $('pied').hidden=!items.some(o=>o.exemple);
 }
+const bouton=(t,fn,c='btn')=>{const x=el('button',{className:c,type:'button'},t);x.onclick=fn;return x};
+const boutonsTri=o=>el('div',{className:'tri'},bouton('Garder',()=>garde(o),'btn plein'),bouton('Jeter',()=>supprime(o)));
+async function garde(o){const{aTrier,...x}=o;try{await store.garde(x);toast('Trouvaille gardée',()=>store.garde(o).catch(e=>toast(erreur(e))))}catch(e){toast(erreur(e))}}
 function dessineListe(){
  const l=visibles().sort(recents),tri=$('tri').value,box=$('liste');
- if(!l.length){box.replaceChildren(el('p',{className:'vide'},items.length?'Aucune trouvaille ne correspond. Essaie un autre mot ou reviens sur « Tout ».':'Colle un lien ou raconte une anecdote en haut de la page pour créer ta première fiche.'));return}
- const grille=x=>el('div',{className:'grille'},...x.map(o=>carte(o)));
+ if(!l.length){box.replaceChildren(el('p',{className:'vide'},items.length?'Aucune trouvaille ne correspond. Essaie un autre mot ou reviens sur « Tout ».':store.lecture?'Reviens bientôt.':'Colle un lien ou raconte une anecdote en haut de la page pour créer ta première fiche.'));return}
+ const grille=x=>el('div',{className:'grille'},...x.map(o=>special==='aTrier'?el('div',{},carte(o),boutonsTri(o)):carte(o)));
  if(tri==='theme')box.replaceChildren(...ordreTheme(l).map(t=>{const x=l.filter(o=>o.theme===t);return el('section',{className:'groupe'+(x.length===1?' un':''),style:'--n:'+x.length},el('h2',{},t),grille(x))}));
  else{if(tri!=='date')l.sort((a,b)=>note(b[tri])-note(a[tri])||recents(a,b));box.replaceChildren(el('section',{className:'groupe seul'},el('h2',{},$('tri').selectedOptions[0].text),grille(l)))}
 }
@@ -264,21 +284,28 @@ function ouvreFiche(o){
  const f=$('fiche'),jauge=(n,v)=>[el('span',{},n),el('div',{className:'jauge'},el('i',{style:`width:${note(v)*10}%`})),el('b',{},note(v)+'/10')];
  const liens=(o.liens||[]).filter(l=>/^https?:\/\//.test(l.url));
  const date=o.cree?new Date(o.cree).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}):'';
- const b=(t,fn)=>{const x=el('button',{className:'btn',type:'button'},t);x.onclick=fn;return x};
+ const b=bouton,cache=o.enigme&&!reveles.has(o.id);
  f.replaceChildren(el('a',{className:'retour',href:'#album'},'Retour à l’album'),
   el('div',{className:'tete'},el('div',{},el('span',{className:'puce',c:couleur(o.theme)},el('i'),o.theme),el('h1',{},o.titre),el('p',{className:'resume'},o.resume||''),
    el('div',{className:'notes'},...jauge('Incroyable',o.wow),...jauge('Inutile',o.nul))),carte(o,false)),
-  el('div',{className:'feuille'},el('div',{className:'corps'},...corps(o.texte),
+  el('div',{className:'feuille'},el('div',{className:'corps'},o.enigme?el('p',{className:'enigme'},o.enigme):null,
+   ...(cache?[b('Voir la réponse',()=>{reveles.add(o.id);ouvreFiche(o)},'btn plein')]:[
+   o.enigme&&o.reponse?el('p',{className:'reponse'},o.reponse):null,...corps(o.texte),
    ...(o.visuels||[]).map(v=>[v,srcVisuel(v)]).filter(x=>x[1]).map(([v,s])=>el('figure',{},el('img',{src:s,alt:v.legende||'Illustration de la trouvaille'}),v.legende?el('figcaption',{},v.legende):null)),
    ...(liens.length?[el('h2',{},'À voir'),el('ul',{className:'liens'},...liens.map(lienCarte))]:[]),
-   el('p',{className:'msg'},[o.origine,date&&'rangé le '+date,o.exemple&&'fiche d’exemple'].filter(Boolean).join(', ')+'.'))),
-  el('div',{className:'rang actions'},b('Modifier',()=>ouvreForm(o)),b('Une autre au hasard',auHasard),b('Supprimer',()=>supprime(o))));
+   el('p',{className:'msg'},[o.origine,date&&'rangé le '+date].filter(Boolean).join(', ')+'.')]))),
+  el('div',{className:'rang actions'},...(o.aTrier&&!store.lecture?[b('Garder',()=>garde(o),'btn plein')]:[]),o.prive?null:b(o.enigme?'Poser à un ami':'Envoyer à un ami',()=>partage(o)),b('Une autre au hasard',auHasard),...(store.lecture?[]:[b('Modifier',()=>ouvreForm(o)),b('Supprimer',()=>supprime(o))])));
+}
+async function partage(o){
+ const url=PUBLIC+'#t-'+o.id,texte=o.enigme||o.titre;
+ if(store.lecture&&navigator.share){try{await navigator.share({title:'Futilissime',text:texte,url})}catch{}return}
+ try{await navigator.clipboard.writeText(texte+'\n'+url);toast('Lien copié, colle-le dans un message')}catch{toast('Copie ce lien : '+url)}
 }
 let vu=null;
 function route(){
  const m=location.hash.match(/^#t-(.+)$/),o=m&&items.find(x=>x.id===m[1]);
  if(m&&!pret)return;
- $('album').hidden=!!o;$('fiche').hidden=!o;
+ if(!o)reveles.clear();$('album').hidden=!!o;$('fiche').hidden=!o;
  if(o)ouvreFiche(o);
  const cle=o?o.id:'';if(vu!==null&&cle!==vu)scrollTo(0,0);vu=cle;
 }
@@ -287,10 +314,9 @@ function auHasard(){const l=items.filter(o=>'#t-'+o.id!==location.hash);if(l.len
 let tt;function toast(t,annule){const x=$('toast'),b=x.lastElementChild;x.firstElementChild.textContent=t;b.hidden=!annule;b.onclick=()=>{x.hidden=true;annule()};x.hidden=false;clearTimeout(tt);tt=setTimeout(()=>x.hidden=true,annule?9000:4000)}
 const erreur=e=>e?.name==='QuotaExceededError'||e?.code==='quota_exceeded'?'L’espace est plein. Retire des images ou des fiches, puis recommence.':'L’enregistrement a échoué. Vérifie ta connexion et recommence.';
 async function supprime(o){try{await store.retire(o.id);location.hash='album';toast('Trouvaille supprimée',()=>store.garde(o).catch(e=>toast(erreur(e))))}catch(e){toast(erreur(e))}}
-$('purge').onclick=async()=>{const l=items.filter(o=>o.exemple);$('purge').disabled=true;try{for(const o of l)await store.retire(o.id);toast('Exemples retirés',async()=>{try{for(const o of l)await store.garde(o)}catch(e){toast(erreur(e))}})}catch(e){toast(erreur(e))}$('purge').disabled=false};
 
 /* ---------- Formulaire ---------- */
-const CH=['titre','theme','nouveau','origine','resume','texte','liens','wow','nul'];
+const CH=['titre','theme','nouveau','origine','resume','texte','enigme','reponse','liens','wow','nul'];
 const lignesLiens=s=>s.split('\n').map(l=>l.match(/https?:\/\/\S+/)&&{url:l.match(/https?:\/\/\S+/)[0],titre:l.replace(/https?:\/\/\S+/,'').replace(/[\s:|]+$/,'').trim()}).filter(Boolean);
 function ouvreForm(o={},doute=''){
  if(!store)return;
@@ -299,7 +325,7 @@ function ouvreForm(o={},doute=''){
  $('f-theme').replaceChildren(...noms.map(t=>el('option',{value:t},t)),el('option',{value:'+'},'Nouveau thème…'));
  $('form-titre').textContent=edite?'Modifier la trouvaille':'Nouvelle trouvaille';
  $('f-titre').value=o.titre||'';$('f-theme').value=o.theme||'Autre';$('f-nouveau').value='';$('f-origine').value=o.origine||'Entendu';if(!$('f-origine').value)$('f-origine').selectedIndex=2;
- $('f-resume').value=o.resume||'';$('f-texte').value=o.texte||'';$('f-liens').value=(o.liens||[]).map(l=>(l.titre?l.titre+' : ':'')+l.url).join('\n');
+ $('f-resume').value=o.resume||'';$('f-texte').value=o.texte||'';$('f-enigme').value=o.enigme||'';$('f-reponse').value=o.reponse||'';$('f-prive').checked=!!o.prive;$('f-liens').value=(o.liens||[]).map(l=>(l.titre?l.titre+' : ':'')+l.url).join('\n');
  $('f-wow').value=note(o.wow??7);$('f-nul').value=note(o.nul??7);
  $('doute').hidden=!doute;$('doute').textContent=doute;$('f-msg').textContent='';$('atelier').hidden=true;traits=[];peint();
  brouillon=o;majForm();dessineVisuels();if(!$('boite').open)$('boite').showModal();$('form').scrollTop=0;
@@ -318,22 +344,25 @@ $('form').onsubmit=async e=>{
  const titre=$('f-titre').value.trim();if(!titre){$('f-msg').textContent='Donne un titre à la trouvaille pour pouvoir la retrouver.';$('f-titre').focus();return}
  if(traits.length&&!$('atelier').hidden)await gardeDessin();
  let th=$('f-theme').value;if(th==='+')th=$('f-nouveau').value.trim()||'Autre';
- const o={id:edite?.id||Date.now().toString(36)+Math.random().toString(36).slice(2,6),titre,theme:th,origine:$('f-origine').value,resume:$('f-resume').value.trim(),texte:$('f-texte').value.trim(),liens:lignesLiens($('f-liens').value),visuels,wow:+$('f-wow').value,nul:+$('f-nul').value,cree:edite?.cree||Date.now()};
+ const{exemple,enigme,reponse,prive,timbre,...ancien}=edite||{};
+ const o={...ancien,id:edite?.id||Date.now().toString(36)+Math.random().toString(36).slice(2,6),titre,theme:th,origine:$('f-origine').value,resume:$('f-resume').value.trim(),texte:$('f-texte').value.trim(),liens:lignesLiens($('f-liens').value),visuels,wow:+$('f-wow').value,nul:+$('f-nul').value,cree:edite?.cree||Date.now()};
  if(estSvg(brouillon.timbre))o.timbre=brouillon.timbre;
+ if($('f-enigme').value.trim()){o.enigme=$('f-enigme').value.trim();o.reponse=$('f-reponse').value.trim()}
+ if($('f-prive').checked)o.prive=true;
  occupe=true;$('garder').disabled=true;$('f-msg').textContent='Enregistrement…';
- try{await store.garde(o);if(!edite)$('depot').value='';$('etat').textContent='';$('boite').close();theme='';$('cherche').value='';dessineAlbum();location.hash='t-'+o.id;toast('Trouvaille enregistrée')}
+ try{await store.garde(o);if(!edite)$('depot').value='';$('etat').textContent='';$('boite').close();theme=special='';$('cherche').value='';dessineAlbum();location.hash='t-'+o.id;toast('Trouvaille enregistrée')}
  catch(x){$('f-msg').textContent=erreur(x)}
  occupe=false;$('garder').disabled=false;
 };
 
 /* ---------- Dessin ---------- */
-let traits=[],trait=null,encre='#3b0a1f';const toile=$('toile'),cx=toile.getContext('2d');
+let traits=[],trait=null,encre='#14213d';const toile=$('toile'),cx=toile.getContext('2d');
 function peint(){cx.fillStyle='#fff';cx.fillRect(0,0,1200,800);cx.lineCap=cx.lineJoin='round';cx.lineWidth=8;for(const t of traits){cx.strokeStyle=t.c;cx.beginPath();t.p.forEach(([x,y],i)=>i?cx.lineTo(x,y):cx.moveTo(x,y));if(t.p.length===1)cx.lineTo(t.p[0][0]+.1,t.p[0][1]);cx.stroke()}}
 const pos=e=>{const r=toile.getBoundingClientRect();return[(e.clientX-r.left)*1200/r.width,(e.clientY-r.top)*800/r.height]};
 toile.onpointerdown=e=>{e.preventDefault();toile.setPointerCapture(e.pointerId);traits.push(trait={c:encre,p:[pos(e)]});peint()};
 toile.onpointermove=e=>{if(trait){trait.p.push(pos(e));peint()}};
 toile.onpointerup=toile.onpointercancel=()=>trait=null;
-$('encres').append(...[['#3b0a1f','Prune'],['#c4342d','Rouge'],['#2a4fc9','Bleu'],['#2f8a4e','Vert'],['#e2711d','Orange']].map(([c,n],i)=>{const b=el('button',{type:'button',c,'aria-label':n});b.setAttribute('aria-pressed',!i);b.onclick=()=>{encre=c;for(const x of $('encres').children)x.setAttribute('aria-pressed',x===b)};return b}));
+$('encres').append(...[['#14213d','Bleu nuit'],['#c4342d','Rouge'],['#2a4fc9','Bleu'],['#2f8a4e','Vert'],['#e2711d','Orange']].map(([c,n],i)=>{const b=el('button',{type:'button',c,'aria-label':n});b.setAttribute('aria-pressed',!i);b.onclick=()=>{encre=c;for(const x of $('encres').children)x.setAttribute('aria-pressed',x===b)};return b}));
 $('dessiner').onclick=()=>{$('atelier').hidden=false;peint();$('atelier').scrollIntoView({block:'nearest'})};
 $('d-annule').onclick=()=>{traits.pop();peint()};
 const gardeDessin=()=>attend(async()=>{const b=await new Promise(r=>toile.toBlob(r,'image/png'));visuels.push({...await store.image(b),legende:'Mon dessin'});traits=[];$('atelier').hidden=true;dessineVisuels()},'Ajout du dessin…');
@@ -364,6 +393,11 @@ Dans "liens", ne mets que des adresses réellement trouvées, en plus de celles 
 };
 $('cherche').oninput=dessineListe;$('tri').onchange=dessineListe;$('hasard').onclick=auHasard;
 
+/* ---------- Apparence ---------- */
+const mode=c=>{if(c)document.documentElement.dataset.choix=c;else delete document.documentElement.dataset.choix;for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.c===c)};
+let choix='';try{choix=localStorage.getItem('futilissime-apparence')||''}catch{}mode(choix);
+$('mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;mode(b.dataset.c);try{localStorage.setItem('futilissime-apparence',b.dataset.c)}catch{}};
+
 /* ---------- Démarrage ---------- */
 async function demarre(etat){
  if(etat?.depot)$('depot').value=etat.depot;
@@ -373,13 +407,13 @@ async function demarre(etat){
   const[db,assets]=await Promise.all([window.claude.use('db').catch(()=>null),Promise.race([window.claude.use('assets').catch(()=>null),new Promise(r=>setTimeout(()=>r(null),15000))])]);
   clearTimeout(t);
   if(!db){$('compte').textContent='Connecte-toi à Claude pour ouvrir ta collection.';return}
-  store=enLigne(db,assets);
- }else store=local;
+  store=enLigne(db,assets);$('capture').hidden=false;
+ }else store=publique;
  store.demarre();
- if(etat?.form){ouvreForm({...etat.brouillon,...(etat.edite||{}),visuels:etat.visuels});for(const c of CH)$('f-'+c).value=etat.form[c];majForm()}
+ if(etat?.form){ouvreForm({...(etat.edite||{}),...etat.brouillon,visuels:etat.visuels});for(const c of CH)$('f-'+c).value=etat.form[c];majForm()}
 }
 const hot=window.claude?.hot;
-hot?.snapshot?.(()=>({depot:$('depot').value,...($('boite').open?{form:Object.fromEntries(CH.map(c=>[c,$('f-'+c).value])),visuels,edite,brouillon:{timbre:brouillon.timbre}}:{})}));
+hot?.snapshot?.(()=>({depot:$('depot').value,...($('boite').open?{form:Object.fromEntries(CH.map(c=>[c,$('f-'+c).value])),visuels,edite,brouillon:{timbre:brouillon.timbre,prive:$('f-prive').checked}}:{})}));
 if(hot?.ready)hot.ready(demarre);else demarre(hot?.data);
 }
 </script></body></html>
