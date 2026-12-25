@@ -62,6 +62,13 @@ textarea{resize:vertical;display:block}
 .themes{display:flex;gap:8px;flex-wrap:wrap}
 .themes button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 15px;border:2px solid transparent;border-radius:99px;background:var(--page);font-weight:500}
 .themes button[aria-pressed=true]{background:var(--act);color:var(--acti)}
+.themes+.themes{margin-top:10px}
+.avis{margin-top:22px}.avis b{display:block;font-size:15px;font-weight:600;margin-bottom:4px}.avis .rang{gap:6px 14px}
+.etoiles{display:inline-flex;vertical-align:-.15em}.etoiles svg{width:1.05em;height:1.05em;display:block}
+.saisie{border-radius:8px;cursor:pointer;touch-action:pan-y;margin-left:-4px}.saisie svg{width:44px;height:44px;padding:4px;pointer-events:none}
+.coeur{display:inline-flex;align-items:center;gap:8px;padding-inline:15px}.coeur svg{width:20px;height:20px}
+.efface{border:0;background:none;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:var(--soft);font-size:15px}
+.marques{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink)}.hero .marques{color:inherit}.marques>svg{width:17px;height:17px}
 .themes i{width:13px;height:13px;border-radius:50%;background:var(--c);border:1px solid #fff}
 #liste{display:flex;flex-wrap:wrap;column-gap:22px}
 .groupe{padding-top:42px;flex:0 0 min(100%,calc(var(--n)*234px - 22px))}.groupe.seul{flex-basis:100%}
@@ -161,8 +168,9 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
   <div class="barre">
    <div class="outils">
     <input id="cherche" type="search" placeholder="Chercher un mot" aria-label="Chercher dans les trouvailles">
-    <select id="tri" aria-label="Classer les trouvailles"><option value="theme">Classer par thème</option><option value="date">Les plus récentes</option><option value="wow">Les plus incroyables</option><option value="nul">Les plus inutiles</option></select>
+    <select id="tri" aria-label="Classer les trouvailles"><option value="theme">Classer par thème</option><option value="date">Les plus récentes</option><option value="wow">Les plus incroyables</option><option value="avis">Mes mieux notées</option><option value="nul">Les plus inutiles</option></select>
    </div>
+   <div class="themes" id="filtres" role="group" aria-label="Filtres"></div>
    <div class="themes" id="themes" role="group" aria-label="Thèmes"></div>
   </div>
   <div id="liste"></div>
@@ -230,8 +238,56 @@ const enLigne=(db,assets)=>({
  },
  async garde(o){const{id,...d}=o;await db.doc('trouvailles/'+id).set(d)},
  async retire(id){await db.doc('trouvailles/'+id).delete()},
+ lisAvis(){db.collection('notes').onSnapshot(s=>{if(s.empty&&s.metadata.fromCache)return;const l=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));for(const id of enAttente.keys())l[id]=avis[id];avis=l;majAvis()},()=>{})},
+ async gardeAvis(id,a){const d=db.doc('notes/'+id);if(a.e||a.c)await d.set(a);else await d.delete()},
  async image(blob){if(!assets)throw new Error('Les images ne peuvent pas être déposées dans cette vue.');return{asset:(await assets.upload(blob)).id}}
 });
+/* ---------- Mes notes et mes favoris : rangés à part des fiches, pour qu'une mise à jour des fiches n'y touche jamais ---------- */
+let avis={};
+const CLE_AVIS='futilissime-avis';
+const propre=a=>({e:Math.max(0,Math.min(10,Math.round((+a?.e||0)*2)))/2,c:a?.c===true});
+const monAvis=id=>propre(Object.hasOwn(avis,id)?avis[id]:null);
+publique.lisAvis=function(){
+ const lis=()=>{try{const d=JSON.parse(localStorage.getItem(CLE_AVIS));return d&&typeof d==='object'&&!Array.isArray(d)?d:{}}catch{return{}}};
+ avis=lis();addEventListener('storage',e=>{if(e.key===CLE_AVIS||e.key===null){avis=lis();majAvis()}});
+ publique.gardeAvis=async(id,a)=>{const d=lis();if(a.e||a.c)d[id]=a;else delete d[id];localStorage.setItem(CLE_AVIS,JSON.stringify(d));navigator.storage?.persist?.().catch(()=>{})};
+};
+// En ligne, une seule écriture à la fois par fiche ; si on change d'avis entre-temps, seule la dernière note part.
+const enAttente=new Map;
+async function changeAvis(id,a){
+ const avant=avis;avis={...avis,[id]:propre(a)};majAvis();
+ if(enAttente.has(id)){enAttente.set(id,avis[id]);return}
+ enAttente.set(id,null);let suite=avis[id];
+ try{while(suite){await store.gardeAvis(id,suite);suite=enAttente.get(id);enAttente.set(id,null)}}
+ catch{avis={...avis,[id]:propre(avant[id])};majAvis();toast('Ta note n’a pas pu être enregistrée sur cet appareil.')}
+ enAttente.delete(id);
+}
+let blocAvis=null;
+function majAvis(){if(pret)dessineAlbum();blocAvis?.()}
+const ETOILE='M12 2.2l3 6.3 6.9.9-5 4.8 1.2 6.9L12 17.7l-6.1 3.4 1.2-6.9-5-4.8 6.900-.9z',COEUR='M12 20.500C5 15.500 2.500 12 2.500 8.300A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.300c0 3.700-2.500 7.200-9.500 12.200z';
+const dessinSvg=(d,part)=>{const n='http://www.w3.org/2000/svg',mk=(t,a)=>{const e=document.createElementNS(n,t);for(const k in a)e.setAttribute(k,a[k]);return e},x=mk('svg',{viewBox:'0 0 24 24','aria-hidden':'true'});
+ if(part)x.append(mk('path',{d,fill:'#ff7657',style:part<1?'clip-path:inset(0 50% 0 0)':''}));x.append(mk('path',{d,fill:'none',stroke:'currentColor','stroke-width':1.6,'stroke-linejoin':'round'}));return x};
+const cinq=e=>[0,1,2,3,4].map(i=>dessinSvg(ETOILE,Math.max(0,Math.min(1,e-i))));
+const enMots=e=>e?String(e).replace('.',',')+' sur 5':'pas encore notée';
+const marques=o=>{const a=monAvis(o.id);if(!a.e&&!a.c)return null;const x=el('span',{className:'marques'});x.setAttribute('role','img');x.setAttribute('aria-label',[a.e&&'Ma note : '+enMots(a.e),a.c&&'favori'].filter(Boolean).join(', '));if(a.e)x.append(el('span',{className:'etoiles'},...cinq(a.e)));if(a.c)x.append(dessinSvg(COEUR,1));return x};
+function saisieAvis(o){
+ const zone=el('div',{className:'etoiles saisie',tabIndex:0}),mot=el('span'),coeur=el('button',{type:'button',className:'btn coeur'}),efface=el('button',{type:'button',className:'efface'},'Effacer ma note');
+ for(const[k,v]of Object.entries({role:'slider','aria-label':'Ma note, sur 5 étoiles','aria-valuemin':0,'aria-valuemax':5}))zone.setAttribute(k,v);
+ const montre=e=>{zone.replaceChildren(...cinq(e));mot.textContent=enMots(e);zone.setAttribute('aria-valuenow',e);zone.setAttribute('aria-valuetext',enMots(e))};
+ const maj=()=>{const a=monAvis(o.id);montre(a.e);efface.hidden=!a.e;coeur.setAttribute('aria-pressed',a.c);coeur.replaceChildren(dessinSvg(COEUR,a.c?1:0),a.c?'Dans mes favoris':'Ajouter aux favoris')};
+ const pose=x=>{const b=zone.getBoundingClientRect();return Math.max(.5,Math.min(5,Math.ceil((x-b.left)/b.width*10)/2))};
+ const donne=e=>changeAvis(o.id,{...monAvis(o.id),e});
+ let vise=0;
+ zone.onpointerdown=e=>{if(e.button)return;zone.setPointerCapture(e.pointerId);montre(vise=pose(e.clientX))};
+ zone.onpointermove=e=>{if(vise)montre(vise=pose(e.clientX))};
+ zone.onpointerup=()=>{if(vise){const v=vise;vise=0;donne(v)}};
+ zone.onpointercancel=()=>{vise=0;maj()};
+ zone.onkeydown=e=>{const a=monAvis(o.id).e,v={ArrowRight:a+.5,ArrowUp:a+.5,ArrowLeft:a-.5,ArrowDown:a-.5,Home:0,End:5}[e.key];if(v===undefined)return;e.preventDefault();donne(Math.max(0,Math.min(5,v)))};
+ efface.onclick=()=>donne(0);
+ coeur.onclick=()=>{const a=monAvis(o.id);changeAvis(o.id,{...a,c:!a.c})};
+ blocAvis=()=>{if(!vise)maj()};maj();
+ return el('div',{className:'avis'},el('b',{},'Ma note'),el('div',{className:'rang'},zone,mot,efface),el('div',{className:'rang',style:'margin-top:8px'},coeur));
+}
 function recu(l){items=l.filter(x=>x&&x.titre);pret=true;dessineAlbum();route()}
 
 /* ---------- Album ---------- */
@@ -239,9 +295,10 @@ const motif=c=>svgUrl(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 
 const couverture=o=>estSvg(o.timbre)?svgUrl(o.timbre):(o.visuels||[]).map(srcVisuel).find(Boolean)||motif(couleur(o.theme));
 const carte=(o,lien=true)=>el(lien?'a':'div',{className:'carte',c:couleur(o.theme),...(lien?{href:'#t-'+o.id}:{})},
  el('span',{},el('span',{className:'vue'},el('img',{src:couverture(o),alt:'',loading:'lazy'})),
- lien?el('span',{className:'t'},el('b',{},o.titre),el('small',{},[o.theme,o.enigme&&'énigme',o.prive&&'privée'].filter(Boolean).join(', '))):null));
+ lien?el('span',{className:'t'},el('b',{},o.titre),el('small',{},[o.theme,o.enigme&&'énigme',o.prive&&'privée'].filter(Boolean).join(', ')),marques(o)):null));
+const FILTRES={enigme:['Énigmes',o=>!!o.enigme],coeur:['Favoris',o=>monAvis(o.id).c],quatre:['4 étoiles et plus',o=>monAvis(o.id).e>=4],sans:['Pas encore notées',o=>!monAvis(o.id).e],aTrier:['À trier',o=>!!o.aTrier],prive:['Privées',o=>!!o.prive]};
 const visibles=()=>{const q=plat($('cherche').value).split(/\s+/).filter(Boolean);
- return items.filter(o=>(!theme||o.theme===theme)&&(!special||o[special])&&q.every(m=>plat([o.titre,o.resume,o.enigme||o.texte,o.theme].join(' ')).includes(m)))};
+ return items.filter(o=>(!theme||o.theme===theme)&&(!special||FILTRES[special][1](o))&&q.every(m=>plat([o.titre,o.resume,o.enigme||o.texte,o.theme].join(' ')).includes(m)))};
 const recents=(a,b)=>(b.cree||0)-(a.cree||0);
 const ordreTheme=l=>[...new Set(l.map(o=>o.theme))].sort((a,b)=>{const k=Object.keys(THEMES),i=x=>x==='Autre'?999:k.includes(x)?k.indexOf(x):500;return i(a)-i(b)||a.localeCompare(b,'fr')});
 function dessineAlbum(){
@@ -249,12 +306,12 @@ function dessineAlbum(){
  const n=items.length;
  $('compte').textContent=n?`${n} trouvaille${n>1?'s':''} que personne n’a demandée${n>1?'s':''}, bien rangée${n>1?'s':''} pour ne pas les oublier.`:store.lecture?'La collection est encore vide.':'Ta collection est vide. Dépose ta première trouvaille ci-dessous.';
  const noms=ordreTheme(items);if(theme&&!noms.includes(theme))theme='';
- if(special&&!items.some(o=>o[special]))special='';
  const puce=(nom,nb,actif,clic,c)=>{const b=el('button',{type:'button'},c?el('i',{c}):null,nom+' '+nb);b.setAttribute('aria-pressed',actif);b.onclick=clic;return b};
- const sp=[['enigme','Énigmes'],...(store.lecture?[]:[['aTrier','À trier'],['prive','Privées']])].map(([k,t])=>[k,t,items.filter(o=>o[k]).length]).filter(x=>x[2]);
- $('themes').replaceChildren(puce('Tout',n,!theme&&!special,()=>{theme=special='';dessineAlbum()}),
-  ...sp.map(([k,t,nb])=>puce(t,nb,special===k,()=>{special=special===k?'':k;theme='';dessineAlbum()})),
-  ...noms.map(t=>puce(t,items.filter(o=>o.theme===t).length,theme===t,()=>{theme=t;special='';dessineAlbum()},couleur(t))));
+ // Un filtre et un thème se combinent : « Pas encore notées » en Mathématiques, par exemple.
+ const cles=Object.keys(FILTRES).filter(k=>!store.lecture||k!=='aTrier'&&k!=='prive'),combien=k=>items.filter(FILTRES[k][1]).length;
+ $('filtres').replaceChildren(puce('Tout',n,!theme&&!special,()=>{theme=special='';dessineAlbum()}),
+  ...cles.map(k=>[k,combien(k)]).filter(([k,nb])=>nb||k===special).map(([k,nb])=>puce(FILTRES[k][0],nb,special===k,()=>{special=special===k?'':k;dessineAlbum()})));
+ $('themes').replaceChildren(...noms.map(t=>[t,items.filter(o=>o.theme===t&&(!special||FILTRES[special][1](o))).length]).filter(([t,nb])=>nb||t===theme).map(([t,nb])=>puce(t,nb,theme===t,()=>{theme=theme===t?'':t;dessineAlbum()},couleur(t))));
  dessineJour();dessineListe();
 }
 const bouton=(t,fn,c='btn')=>{const x=el('button',{className:c,type:'button'},t);x.onclick=fn;return x};
@@ -262,10 +319,10 @@ const boutonsTri=o=>el('div',{className:'tri'},bouton('Garder',()=>garde(o),'btn
 async function garde(o){const{aTrier,...x}=o;try{await store.garde(x);toast('Trouvaille gardée',()=>store.garde(o).catch(e=>toast(erreur(e))))}catch(e){toast(erreur(e))}}
 function dessineListe(){
  const l=visibles().sort(recents),tri=$('tri').value,box=$('liste');
- if(!l.length){box.replaceChildren(el('p',{className:'vide'},items.length?'Aucune trouvaille ne correspond. Essaie un autre mot ou reviens sur « Tout ».':store.lecture?'Reviens bientôt.':'Colle un lien ou raconte une anecdote en haut de la page pour créer ta première fiche.'));return}
+ if(!l.length){box.replaceChildren(el('p',{className:'vide'},items.length?special==='sans'&&!$('cherche').value?'Tout est noté ici. Bravo !':'Aucune trouvaille ne correspond. Essaie un autre mot ou reviens sur « Tout ».':store.lecture?'Reviens bientôt.':'Colle un lien ou raconte une anecdote en haut de la page pour créer ta première fiche.'));return}
  const grille=x=>el('div',{className:'grille'},...x.map(o=>special==='aTrier'?el('div',{},carte(o),boutonsTri(o)):carte(o)));
  if(tri==='theme')box.replaceChildren(...ordreTheme(l).map(t=>{const x=l.filter(o=>o.theme===t);return el('section',{className:'groupe'+(x.length===1?' un':''),style:'--n:'+x.length},el('h2',{},t),grille(x))}));
- else{if(tri!=='date')l.sort((a,b)=>note(b[tri])-note(a[tri])||recents(a,b));box.replaceChildren(el('section',{className:'groupe seul'},el('h2',{},$('tri').selectedOptions[0].text),grille(l)))}
+ else{const val=o=>tri==='avis'?monAvis(o.id).e:note(o[tri]);if(tri!=='date')l.sort((a,b)=>val(b)-val(a)||recents(a,b));box.replaceChildren(el('section',{className:'groupe seul'},el('h2',{},$('tri').selectedOptions[0].text),grille(l)))}
 }
 function dessineJour(){
  const j=$('jour');if(!items.length){j.replaceChildren();return}
@@ -313,7 +370,7 @@ function ouvreFiche(o){
  clearInterval(film);
  f.replaceChildren(el('a',{className:'retour',href:'#album'},'Retour à l’album'),
   el('div',{className:'tete'},el('div',{},el('span',{className:'puce',c:couleur(o.theme)},el('i'),o.theme),el('h1',{},o.titre),el('p',{className:'resume'},o.resume||''),
-   el('div',{className:'notes'},...jauge('Incroyable',o.wow),...jauge('Inutile',o.nul))),carte(o,false)),
+   el('div',{className:'notes'},...jauge('Incroyable',o.wow),...jauge('Inutile',o.nul)),saisieAvis(o)),carte(o,false)),
   el('div',{className:'feuille'},el('div',{className:'corps'},o.enigme?el('p',{className:'enigme'},o.enigme):null,
    ...(cache?[lecteur(etapes),...indices(o),b('Voir la réponse',()=>{reveles.add(o.id);ouvreFiche(o)},'btn plein')]:[
    o.enigme&&o.reponse?el('p',{className:'reponse'},o.reponse):null,lecteur([...etapes,...suite],suite.length?etapes.length:0),...corps(o.texte),
@@ -327,13 +384,14 @@ async function partage(o){
  if(store.lecture&&navigator.share){try{await navigator.share({title:'Futilissime',text:texte,url})}catch{}return}
  try{await navigator.clipboard.writeText(texte+'\n'+url);toast('Lien copié, colle-le dans un message')}catch{toast('Copie ce lien : '+url)}
 }
-let vu=null;
+let vu=null,hauteur=0;if('scrollRestoration'in history)history.scrollRestoration='manual';
+addEventListener('scroll',()=>{if(!$('album').hidden)hauteur=scrollY},{passive:true});
 function route(){
  const m=location.hash.match(/^#t-(.+)$/),o=m&&items.find(x=>x.id===m[1]);
  if(m&&!pret)return;
  clearInterval(film);if(!o){reveles.clear();indicesVus.clear()}$('album').hidden=!!o;$('fiche').hidden=!o;
- if(o)ouvreFiche(o);
- const cle=o?o.id:'';if(vu!==null&&cle!==vu)scrollTo(0,0);vu=cle;
+ const place=hauteur;if(o)ouvreFiche(o);else blocAvis=null;
+ const cle=o?o.id:'';if(vu!==null&&cle!==vu)scrollTo(0,o?0:place);vu=cle;
 }
 addEventListener('hashchange',route);
 // Le hasard ne repropose pas une fiche tant que toutes les autres n'ont pas été tirées.
@@ -445,7 +503,7 @@ async function demarre(etat){
   // Garde le site et les fiches sur l'appareil, pour les lire sans connexion.
   if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(async()=>{const neuf=!navigator.serviceWorker.controller;await navigator.serviceWorker.ready;if(neuf)toast('Futilissime est prêt à être lu sans connexion')}).catch(()=>{});
  }
- store.demarre();
+ store.lisAvis();store.demarre();
  if(etat?.form){ouvreForm({...(etat.edite||{}),...etat.brouillon,visuels:etat.visuels});for(const c of CH)$('f-'+c).value=etat.form[c];majForm()}
 }
 const hot=window.claude?.hot;
