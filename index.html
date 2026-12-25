@@ -58,7 +58,7 @@ textarea{resize:vertical;display:block}
 .t small{margin-top:auto;font-size:14px;line-height:1.3;color:var(--soft)}.hero .t small{color:inherit}
 
 .barre{padding-top:34px}
-.outils{display:grid;grid-template-columns:minmax(0,1fr) 230px auto;gap:12px;margin-bottom:14px}
+.outils{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:12px;margin-bottom:14px}
 .themes{display:flex;gap:8px;flex-wrap:wrap}
 .themes button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 15px;border:2px solid transparent;border-radius:99px;background:var(--page);font-weight:500}
 .themes button[aria-pressed=true]{background:var(--act);color:var(--acti)}
@@ -69,6 +69,12 @@ textarea{resize:vertical;display:block}
 .grille{display:grid;align-items:stretch;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px}
 .vide{padding:50px 0;max-width:34em}
 .pied{height:60px}
+.gestes{margin-top:24px}
+.etapes{margin:0 0 22px}.scene{display:grid;border-radius:6px;overflow:hidden;cursor:pointer;border:0;padding:0;width:100%;background:none}.scene img{grid-area:1/1;opacity:0;border-radius:0;transition:opacity .35s}.scene img.vu{opacity:1}
+.etapes .leg{color:var(--ink);font-size:18px;font-weight:600;min-height:4.7em;margin:12px 0 10px}.etapes .leg span{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.indices{margin:0 0 18px;padding-left:1.2em;font-size:18px}
+#qr{width:min(400px,calc(100% - 32px));padding:26px;text-align:center}#qr svg{display:block;width:100%;height:auto;border-radius:8px;margin:18px 0}#qr .rang{justify-content:center;margin-top:16px}#qr p{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.scene img{transition:none}}
 .tri{display:flex;gap:8px;margin-top:10px}.tri .btn{flex:1;padding:6px 8px}
 .enigme{font:700 clamp(22px,4vw,30px)/1.3 Outfit,sans-serif;margin-bottom:22px}.reponse{font-size:21px;font-weight:600;padding:18px 20px;border-radius:8px;background:var(--bg)}
 .coche{display:flex!important;gap:10px;align-items:center;min-height:44px}.coche input{width:22px!important;min-height:22px!important;height:22px;accent-color:var(--act)}
@@ -121,7 +127,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
 @media(max-width:760px){
  .haut{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:22px 44px}
  .jour{max-width:300px}
- .outils{grid-template-columns:minmax(0,1fr) auto}.outils input{grid-column:1/-1}
+ .outils{grid-template-columns:minmax(0,1fr)}
  .themes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px}
  #liste{column-gap:12px}.groupe{flex-basis:100%;padding-top:30px}.groupe h2{font-size:23px;margin-bottom:12px}
  .groupe.un{flex-basis:calc(50% - 6px)}.groupe.un .grille{grid-template-columns:minmax(0,1fr)}
@@ -140,7 +146,8 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
  <div class="wrap haut">
   <div>
    <h1><svg class="nom" viewBox="0 6 531 104" role="img" aria-label="Futilissime"><g fill="none" stroke="var(--heroi)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(10 0)" d="M26 18H22A14 14 0 0 0 8 32V100M-2 56H24"/><path transform="translate(49 0)" d="M6 56V84A16 16 0 0 0 22 100H42V56"/><path transform="translate(112 0)" d="M8 30V86A14 14 0 0 0 22 100H26M-2 56H25"/><path transform="translate(156 0)" d="M6 56V100"/><path transform="translate(183 0)" d="M6 18V86A14 14 0 0 0 20 100"/><path transform="translate(218 0)" d="M6 56V100"/><path transform="translate(245 0)" d="M36 56H17A11 11 0 0 0 17 78H25A11 11 0 0 1 25 100H5"/><path transform="translate(300 0)" d="M36 56H17A11 11 0 0 0 17 78H25A11 11 0 0 1 25 100H5"/><path transform="translate(355 0)" d="M6 56V100"/><path transform="translate(382 0)" d="M6 100V56H26A13 13 0 0 1 39 69V100M39 69A13 13 0 0 1 52 56H56A16 16 0 0 1 72 72V100"/><path transform="translate(475 0)" d="M6 78H44V72A16 16 0 0 0 28 56H22A16 16 0 0 0 6 72V84A16 16 0 0 0 22 100H42"/></g><g fill="var(--roue)"><rect x="152.5" y="21.5" width="19" height="19" rx="2.5" transform="rotate(0 162 31)"/><rect x="214.5" y="18.5" width="19" height="19" rx="2.5" transform="rotate(28 224 28)"/><rect x="351.5" y="18.5" width="19" height="19" rx="2.5" transform="rotate(56 361 28)"/></g></svg></h1>
-   <p class="intro" id="compte">Ouverture de ta collection…</p>
+   <p class="intro" id="compte">Ouverture de la collection…</p>
+   <div class="rang gestes" style="margin-bottom:26px"><button class="btn plein" id="hasard">Au hasard</button><button class="btn" id="partager">Partager Futilissime</button></div>
    <form class="capture" id="capture" hidden>
     <label for="depot">Qu’est-ce que tu as trouvé ?</label>
     <textarea id="depot" rows="3" placeholder="Colle un lien, une vidéo, ou raconte ce que tu as entendu"></textarea>
@@ -155,7 +162,6 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
    <div class="outils">
     <input id="cherche" type="search" placeholder="Chercher un mot" aria-label="Chercher dans les trouvailles">
     <select id="tri" aria-label="Classer les trouvailles"><option value="theme">Classer par thème</option><option value="date">Les plus récentes</option><option value="wow">Les plus incroyables</option><option value="nul">Les plus inutiles</option></select>
-    <button class="btn" id="hasard">Au hasard</button>
    </div>
    <div class="themes" id="themes" role="group" aria-label="Thèmes"></div>
   </div>
@@ -192,6 +198,7 @@ input[type=file]{max-width:100%;min-height:44px;padding-top:7px}
  <div class="champ"><label class="coche" for="f-prive"><input id="f-prive" type="checkbox">Garder pour moi, ne pas mettre dans la version publique</label></div>
  <div class="bas"><p class="msg" id="f-msg" role="alert"></p><div class="rang"><button class="btn plein" id="garder">Enregistrer</button><button class="btn" type="button" id="fermer">Fermer sans enregistrer</button></div></div>
 </form></dialog>
+<dialog id="qr" aria-labelledby="qr-titre"><h2 id="qr-titre">Partager Futilissime</h2><svg role="img" aria-label="QR code vers le site public" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="segno"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213d" d="M2 2.5h7m2 0h2m2 0h2m1 0h5m2 0h1m2 0h7m-33 1h1m5 0h1m2 0h3m1 0h4m4 0h2m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1m2 0h5m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h3m2 0h1m2 0h3m2 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m2 0h1m1 0h3m3 0h1m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m4 0h1m2 0h1m1 0h2m1 0h1m-24 1h1m1 0h5m2 0h1m1 0h5m1 0h2m3 0h1m1 0h1m1 0h5m-31 1h2m2 0h2m4 0h2m4 0h1m1 0h6m2 0h2m1 0h2m1 0h1m-32 1h1m1 0h1m2 0h7m2 0h2m3 0h2m3 0h2m1 0h1m1 0h1m-31 1h6m2 0h3m3 0h1m1 0h1m4 0h5m2 0h3m1 0h1m-33 1h4m2 0h1m1 0h1m6 0h1m1 0h1m4 0h1m1 0h2m1 0h3m-28 1h2m4 0h4m1 0h5m1 0h3m1 0h1m2 0h1m2 0h1m1 0h2m-33 1h3m3 0h4m1 0h1m2 0h1m5 0h3m1 0h3m4 0h1m-31 1h1m3 0h1m1 0h1m1 0h4m3 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h2m-30 1h1m1 0h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m4 0h4m1 0h2m3 0h1m-33 1h2m2 0h2m3 0h1m1 0h1m2 0h1m1 0h1m1 0h3m2 0h1m1 0h3m1 0h2m1 0h1m-33 1h1m1 0h1m2 0h4m2 0h5m1 0h2m3 0h1m1 0h1m2 0h2m1 0h2m-32 1h2m2 0h1m4 0h3m4 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h5m-32 1h2m4 0h1m2 0h1m1 0h4m2 0h1m2 0h1m1 0h4m1 0h3m1 0h1m-32 1h1m1 0h3m2 0h1m1 0h1m2 0h1m1 0h2m3 0h3m1 0h1m1 0h2m5 0h1m-33 1h1m1 0h1m1 0h4m2 0h1m3 0h2m2 0h1m1 0h1m1 0h1m2 0h1m2 0h4m-32 1h1m1 0h1m2 0h1m1 0h1m1 0h4m1 0h2m4 0h2m2 0h1m1 0h1m1 0h4m-32 1h1m2 0h1m1 0h2m5 0h2m1 0h1m1 0h1m2 0h1m1 0h7m3 0h1m-25 1h1m1 0h3m5 0h4m2 0h1m3 0h1m1 0h3m-33 1h7m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m2 0h4m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m1 0h2m1 0h4m2 0h1m1 0h1m1 0h2m3 0h3m-31 1h1m1 0h3m1 0h1m1 0h3m3 0h2m1 0h2m1 0h1m3 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h5m1 0h5m1 0h3m2 0h2m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h2m3 0h3m3 0h2m1 0h1m-30 1h1m5 0h1m2 0h5m2 0h1m1 0h1m1 0h3m3 0h1m1 0h1m1 0h1m-31 1h7m1 0h1m2 0h1m1 0h2m1 0h2m1 0h2m1 0h3m1 0h2m3 0h1"/></svg><p>Fais scanner ce code avec l’appareil photo d’un téléphone.</p><p class="msg">vincentferrand-alt.github.io/amazing-and-useless</p><div class="rang"><button class="btn plein" id="qr-lien">Envoyer le lien</button><button class="btn" id="qr-ferme">Fermer</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button hidden>Annuler</button></div>
 
 <script>
@@ -280,24 +287,43 @@ function corps(texte){
 const video=u=>/(youtube\.com|youtu\.be|vimeo\.com|dailymotion\.com|tiktok\.com|instagram\.com\/reel)/i.test(u);
 const hote=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return u}};
 const lienCarte=l=>el('li',{},el('a',{href:l.url,target:'_blank',rel:'noopener'},el('b',{},l.titre||hote(l.url)),(video(l.url)?'Voir la vidéo sur ':'Ouvrir sur ')+hote(l.url)));
+// Étapes illustrées : on avance d'un toucher, ou on lance la lecture comme une petite animation.
+let film=0;const indicesVus=new Map;
+function lecteur(l,debut=0){
+ if(!l.length)return null;
+ let i=debut;const imgs=l.map(e=>el('img',{src:svgUrl(e.svg),alt:e.texte||''})),scene=el('button',{type:'button',className:'scene','aria-label':'Étape suivante'},...imgs),leg=el('figcaption',{className:'leg'});
+ leg.setAttribute('aria-live','polite');
+ const va=n=>{i=n;imgs.forEach((x,k)=>x.classList.toggle('vu',k===i));leg.replaceChildren(el('span',{},`Étape ${i+1} sur ${l.length}`),l[i].texte||'');av.disabled=!i;ap.disabled=i===l.length-1};
+ const stop=()=>{clearInterval(film);film=0;jeu.textContent='Lecture'};
+ const av=bouton('Précédente',()=>{stop();va(i-1)}),ap=bouton('Suivante',()=>{stop();va(i+1)});
+ const jeu=bouton('Lecture',()=>{if(film)return stop();if(i===l.length-1)va(0);jeu.textContent='Pause';film=setInterval(()=>{if(i<l.length-1)va(i+1);if(i===l.length-1)stop()},3200)},'btn plein');
+ scene.onclick=()=>{stop();va((i+1)%l.length)};va(i);
+ return el('figure',{className:'etapes'},scene,leg,l.length>1?el('div',{className:'rang'},av,jeu,ap):null);
+}
+function indices(o){
+ const l=(Array.isArray(o.indices)?o.indices:[]).filter(x=>typeof x==='string'),n=indicesVus.get(o.id)||0;
+ return[n?el('ul',{className:'indices'},...l.slice(0,n).map(t=>el('li',{},t))):null,
+  n<l.length?el('p',{style:'margin-bottom:12px'},bouton(n?'Un autre indice':'Un indice',()=>{const y=scrollY;indicesVus.set(o.id,n+1);ouvreFiche(o);scrollTo(0,y)})):null];
+}
 function ouvreFiche(o){
  const f=$('fiche'),jauge=(n,v)=>[el('span',{},n),el('div',{className:'jauge'},el('i',{style:`width:${note(v)*10}%`})),el('b',{},note(v)+'/10')];
  const liens=(o.liens||[]).filter(l=>/^https?:\/\//.test(l.url));
  const date=o.cree?new Date(o.cree).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}):'';
- const b=bouton,cache=o.enigme&&!reveles.has(o.id);
+ const b=bouton,cache=o.enigme&&!reveles.has(o.id),liste=l=>(Array.isArray(l)?l:[]).filter(e=>estSvg(e?.svg)),etapes=liste(o.etapes),suite=liste(o.etapesReponse);
+ clearInterval(film);
  f.replaceChildren(el('a',{className:'retour',href:'#album'},'Retour à l’album'),
   el('div',{className:'tete'},el('div',{},el('span',{className:'puce',c:couleur(o.theme)},el('i'),o.theme),el('h1',{},o.titre),el('p',{className:'resume'},o.resume||''),
    el('div',{className:'notes'},...jauge('Incroyable',o.wow),...jauge('Inutile',o.nul))),carte(o,false)),
   el('div',{className:'feuille'},el('div',{className:'corps'},o.enigme?el('p',{className:'enigme'},o.enigme):null,
-   ...(cache?[b('Voir la réponse',()=>{reveles.add(o.id);ouvreFiche(o)},'btn plein')]:[
-   o.enigme&&o.reponse?el('p',{className:'reponse'},o.reponse):null,...corps(o.texte),
+   ...(cache?[lecteur(etapes),...indices(o),b('Voir la réponse',()=>{reveles.add(o.id);ouvreFiche(o)},'btn plein')]:[
+   o.enigme&&o.reponse?el('p',{className:'reponse'},o.reponse):null,lecteur([...etapes,...suite],suite.length?etapes.length:0),...corps(o.texte),
    ...(o.visuels||[]).map(v=>[v,srcVisuel(v)]).filter(x=>x[1]).map(([v,s])=>el('figure',{},el('img',{src:s,alt:v.legende||'Illustration de la trouvaille'}),v.legende?el('figcaption',{},v.legende):null)),
    ...(liens.length?[el('h2',{},'À voir'),el('ul',{className:'liens'},...liens.map(lienCarte))]:[]),
    el('p',{className:'msg'},[o.origine,date&&'rangé le '+date].filter(Boolean).join(', ')+'.')]))),
   el('div',{className:'rang actions'},...(o.aTrier&&!store.lecture?[b('Garder',()=>garde(o),'btn plein')]:[]),o.prive?null:b(o.enigme?'Poser à un ami':'Envoyer à un ami',()=>partage(o)),b('Une autre au hasard',auHasard),...(store.lecture?[]:[b('Modifier',()=>ouvreForm(o)),b('Supprimer',()=>supprime(o))])));
 }
 async function partage(o){
- const url=PUBLIC+'#t-'+o.id,texte=o.enigme||o.titre;
+ const url=o?PUBLIC+'#t-'+o.id:PUBLIC,texte=o?o.enigme||o.titre:'Des trouvailles incroyables et parfaitement inutiles';
  if(store.lecture&&navigator.share){try{await navigator.share({title:'Futilissime',text:texte,url})}catch{}return}
  try{await navigator.clipboard.writeText(texte+'\n'+url);toast('Lien copié, colle-le dans un message')}catch{toast('Copie ce lien : '+url)}
 }
@@ -305,12 +331,18 @@ let vu=null;
 function route(){
  const m=location.hash.match(/^#t-(.+)$/),o=m&&items.find(x=>x.id===m[1]);
  if(m&&!pret)return;
- if(!o)reveles.clear();$('album').hidden=!!o;$('fiche').hidden=!o;
+ clearInterval(film);if(!o){reveles.clear();indicesVus.clear()}$('album').hidden=!!o;$('fiche').hidden=!o;
  if(o)ouvreFiche(o);
  const cle=o?o.id:'';if(vu!==null&&cle!==vu)scrollTo(0,0);vu=cle;
 }
 addEventListener('hashchange',route);
-function auHasard(){const l=items.filter(o=>'#t-'+o.id!==location.hash);if(l.length)location.hash='t-'+l[Math.floor(Math.random()*l.length)].id}
+// Le hasard ne repropose pas une fiche tant que toutes les autres n'ont pas été tirées.
+const tirees=new Set;
+function auHasard(){
+ const ici=location.hash.slice(3);if(ici)tirees.add(ici);
+ let l=items.filter(o=>!tirees.has(o.id));if(!l.length){tirees.clear();l=items.filter(o=>o.id!==ici)}
+ if(l.length){const o=l[Math.floor(Math.random()*l.length)];tirees.add(o.id);location.hash='t-'+o.id}
+}
 let tt;function toast(t,annule){const x=$('toast'),b=x.lastElementChild;x.firstElementChild.textContent=t;b.hidden=!annule;b.onclick=()=>{x.hidden=true;annule()};x.hidden=false;clearTimeout(tt);tt=setTimeout(()=>x.hidden=true,annule?9000:4000)}
 const erreur=e=>e?.name==='QuotaExceededError'||e?.code==='quota_exceeded'?'L’espace est plein. Retire des images ou des fiches, puis recommence.':'L’enregistrement a échoué. Vérifie ta connexion et recommence.';
 async function supprime(o){try{await store.retire(o.id);location.hash='album';toast('Trouvaille supprimée',()=>store.garde(o).catch(e=>toast(erreur(e))))}catch(e){toast(erreur(e))}}
@@ -344,7 +376,7 @@ $('form').onsubmit=async e=>{
  const titre=$('f-titre').value.trim();if(!titre){$('f-msg').textContent='Donne un titre à la trouvaille pour pouvoir la retrouver.';$('f-titre').focus();return}
  if(traits.length&&!$('atelier').hidden)await gardeDessin();
  let th=$('f-theme').value;if(th==='+')th=$('f-nouveau').value.trim()||'Autre';
- const{exemple,enigme,reponse,prive,timbre,...ancien}=edite||{};
+ const{enigme,reponse,prive,timbre,...ancien}=edite||{};
  const o={...ancien,id:edite?.id||Date.now().toString(36)+Math.random().toString(36).slice(2,6),titre,theme:th,origine:$('f-origine').value,resume:$('f-resume').value.trim(),texte:$('f-texte').value.trim(),liens:lignesLiens($('f-liens').value),visuels,wow:+$('f-wow').value,nul:+$('f-nul').value,cree:edite?.cree||Date.now()};
  if(estSvg(brouillon.timbre))o.timbre=brouillon.timbre;
  if($('f-enigme').value.trim()){o.enigme=$('f-enigme').value.trim();o.reponse=$('f-reponse').value.trim()}
@@ -392,6 +424,7 @@ Dans "liens", ne mets que des adresses réellement trouvées, en plus de celles 
  $('auto').disabled=$('manuel').disabled=false;
 };
 $('cherche').oninput=dessineListe;$('tri').onchange=dessineListe;$('hasard').onclick=auHasard;
+$('partager').onclick=()=>$('qr').showModal();$('qr-ferme').onclick=()=>$('qr').close();$('qr-lien').onclick=()=>{$('qr').close();partage()};
 
 /* ---------- Apparence ---------- */
 const mode=c=>{if(c)document.documentElement.dataset.choix=c;else delete document.documentElement.dataset.choix;for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.c===c)};
@@ -408,7 +441,10 @@ async function demarre(etat){
   clearTimeout(t);
   if(!db){$('compte').textContent='Connecte-toi à Claude pour ouvrir ta collection.';return}
   store=enLigne(db,assets);$('capture').hidden=false;
- }else store=publique;
+  }else{store=publique;
+  // Garde le site et les fiches sur l'appareil, pour les lire sans connexion.
+  if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(async()=>{const neuf=!navigator.serviceWorker.controller;await navigator.serviceWorker.ready;if(neuf)toast('Futilissime est prêt à être lu sans connexion')}).catch(()=>{});
+ }
  store.demarre();
  if(etat?.form){ouvreForm({...(etat.edite||{}),...etat.brouillon,visuels:etat.visuels});for(const c of CH)$('f-'+c).value=etat.form[c];majForm()}
 }
