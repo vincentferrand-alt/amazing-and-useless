@@ -79,6 +79,26 @@
   "wow": 9
  },
  {
+  "id": "armee-81",
+  "aTrier": true,
+  "cree": 1798216107000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Military_of_Liechtenstein"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Le Liechtenstein, ou l’art de se faire des amis à la guerre.",
+  "texte": "En 1866, pendant la guerre entre l’Autriche et la Prusse, le Liechtenstein envoie son armée garder un col de montagne : 80 hommes. Ils ne rencontrent pas l’ennemi.\n\nD’après la légende, ils reviennent à 81. Un nouvel ami les aurait suivis. Selon les versions, c’était un officier de liaison autrichien ou un paysan italien.\n\n## Ce qui est sûr\n\nLa légende est très populaire, mais l’identité de ce 81e homme reste discutée. Deux ans plus tard, en 1868, le pays dissout son armée, jugée trop chère. Il n’en a plus depuis.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><path d=\"M0 150l70-90 50 60 40-50 90 80v50H0z\" fill=\"#1c5c33\"/><path d=\"M70 60l-18 24 18-6 16 8z\" fill=\"#ffffff\"/><g transform=\"translate(40 172) scale(0.75)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><g transform=\"translate(78 172) scale(0.75)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><g transform=\"translate(116 172) scale(0.75)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><g transform=\"translate(154 172) scale(0.75)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><g transform=\"translate(200 172) scale(0.75)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#ff7657\"/></g><path d=\"M200 124l4-12\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une armée serait partie à 80 et revenue à 81",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "avions-blindage",
   "aTrier": true,
   "cree": 1798215504000,
@@ -229,6 +249,26 @@
   "titre": "L’énigme de la batte et de la balle",
   "visuels": [],
   "wow": 7
+ },
+ {
+  "id": "bluetooth-viking",
+  "aTrier": true,
+  "cree": 1798216104000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Bluetooth"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Et le petit logo est fait de deux lettres vikings.",
+  "texte": "Harald, roi du Danemark au 10e siècle, était surnommé « Blåtand », la dent bleue. Il est resté célèbre pour avoir réuni des tribus rivales.\n\nEn 1997, Jim Kardach, ingénieur chez Intel, cherche un nom provisoire pour une technologie qui doit réunir ordinateurs et téléphones de toutes les marques. Il propose Bluetooth, dent bleue en anglais. Le nom provisoire est resté.\n\n## Regarde bien le logo\n\nIl superpose deux runes, les lettres des Vikings : celles qui correspondent à H et à B, les initiales du roi, Harald Blåtand.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#24507a\"/><circle cx=\"125\" cy=\"96\" r=\"56\" fill=\"#e9b98c\" /><path d=\"M69 88c0-60 112-60 112 0z\" fill=\"#9aa5bd\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 28v60\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"106\" cy=\"98\" r=\"5\" fill=\"#14213d\" /><circle cx=\"144\" cy=\"98\" r=\"5\" fill=\"#14213d\" /><path d=\"M76 112c6 70 92 70 98 0-12 10-30 8-49 8s-37 2-49-8z\" fill=\"#d9762b\"/><path d=\"M102 124h46q-23 22-46 0z\" fill=\"#14213d\"/><rect x=\"118\" y=\"124\" width=\"14\" height=\"13\" fill=\"#4fa3ff\" /></svg>",
+  "titre": "Bluetooth porte le nom d’un roi viking à la dent bleue",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "boites-manzoni",
@@ -669,6 +709,60 @@
   "wow": 10
  },
  {
+  "id": "concorde-eclipse",
+  "aTrier": true,
+  "cree": 1798216102000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#24507a\"/><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#d9a566\" /><circle cx=\"320\" cy=\"90\" r=\"50\" fill=\"#ffd166\" fill-opacity=\".4\"/><circle cx=\"320\" cy=\"90\" r=\"38\" fill=\"#ffffff\" /><circle cx=\"320\" cy=\"90\" r=\"34\" fill=\"#070d1c\" /><ellipse cx=\"150\" cy=\"320\" rx=\"90\" ry=\"16\" fill=\"#070d1c\"/><text x=\"320\" y=\"380\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#14213d\">Au sol : 7 minutes</text></svg>",
+    "texte": "Au sol, l’ombre de la Lune passe en quelques minutes."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#24507a\"/><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#d9a566\" /><circle cx=\"320\" cy=\"90\" r=\"50\" fill=\"#ffd166\" fill-opacity=\".4\"/><circle cx=\"320\" cy=\"90\" r=\"38\" fill=\"#ffffff\" /><circle cx=\"320\" cy=\"90\" r=\"34\" fill=\"#070d1c\" /><ellipse cx=\"300\" cy=\"320\" rx=\"90\" ry=\"16\" fill=\"#070d1c\"/><g transform=\"translate(300 230)\"><path d=\"M-90 10L50-6l40 8-40 8-30 16H-50l-20 6z\" fill=\"#ffffff\"/></g><text x=\"320\" y=\"380\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#14213d\">Il suit l’ombre…</text></svg>",
+    "texte": "Le Concorde vole dans l’ombre, dans le même sens qu’elle."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#24507a\"/><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#d9a566\" /><circle cx=\"320\" cy=\"90\" r=\"50\" fill=\"#ffd166\" fill-opacity=\".4\"/><circle cx=\"320\" cy=\"90\" r=\"38\" fill=\"#ffffff\" /><circle cx=\"320\" cy=\"90\" r=\"34\" fill=\"#070d1c\" /><ellipse cx=\"500\" cy=\"320\" rx=\"90\" ry=\"16\" fill=\"#070d1c\"/><g transform=\"translate(500 230)\"><path d=\"M-90 10L50-6l40 8-40 8-30 16H-50l-20 6z\" fill=\"#ffffff\"/></g><text x=\"320\" y=\"380\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#14213d\">… pendant 74 minutes</text></svg>",
+    "texte": "Résultat : plus de 74 minutes d’éclipse."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_June_30,_1973"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Au sol, elle n’en durait que sept.",
+  "texte": "Le 30 juin 1973, une éclipse totale de Soleil traverse l’Afrique. Même au meilleur endroit, au Niger, la nuit ne dure que 7 minutes et 4 secondes. L’ombre de la Lune file trop vite.\n\nTrop vite pour nous, mais pas pour un Concorde. Le prototype 001 emmène des scientifiques et vole dans l’ombre, dans le même sens qu’elle. Ils restent dans l’obscurité pendant plus de 74 minutes.\n\nAucun être humain n’avait observé une éclipse totale aussi longtemps d’affilée.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"176\" cy=\"62\" r=\"46\" fill=\"#ffd166\" fill-opacity=\".35\"/><circle cx=\"176\" cy=\"62\" r=\"37\" fill=\"#ffffff\" /><circle cx=\"176\" cy=\"62\" r=\"33\" fill=\"#070d1c\" /><path d=\"M20 150l150-26 34 4-26 12-52 14-40 30-14-2 16-24-44 6z\" fill=\"#fffdfb\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /></svg>",
+  "titre": "Un Concorde a suivi une éclipse pendant 74 minutes",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "corbeaux-rancuniers",
+  "aTrier": true,
+  "cree": 1798216112000,
+  "liens": [
+   {
+    "titre": "L’expérience, par la National Wildlife Federation (en anglais)",
+    "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Des chercheurs l’ont appris à leurs dépens, avec des masques.",
+  "texte": "En 2006, à Seattle, des chercheurs attrapent quelques corneilles pour les baguer. Ils portent tous le même masque en caoutchouc. Ensuite, ils se promènent à nouveau avec ce masque : les oiseaux les poursuivent en criant.\n\nAvec un autre masque, rien. Si quelqu’un d’autre porte le masque fautif, il se fait huer. Seul le visage compte.\n\n## Une rancune qui se transmet\n\nPresque sept ans plus tard, ça continuait. Le nombre d’oiseaux en colère avait même environ doublé. La plupart n’avaient jamais été attrapés, et certains n’étaient pas nés au moment des faits.\n\nSois donc poli avec les corbeaux.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#d39a06\"/><path d=\"M20 140c20-50 60-70 92-64 10-26 46-26 52 0l28 10-28 8c0 50-40 72-84 66l-46 24 8-34z\" fill=\"#14213d\"/><circle cx=\"142\" cy=\"72\" r=\"6\" fill=\"#ffffff\" /><circle cx=\"143\" cy=\"72\" r=\"3\" fill=\"#14213d\" /><path d=\"M88 160v24M106 158v26\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 58l22-14M196 86h26M190 112l22 14\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 128q30 18 60-14\" fill=\"none\" stroke=\"#3a4a6e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Les corbeaux retiennent ton visage, et préviennent leurs amis",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "corde-equateur",
   "aTrier": true,
   "cree": 1798068001000,
@@ -742,6 +836,26 @@
   "titre": "Une crevette tire des bulles presque aussi chaudes que le Soleil",
   "visuels": [],
   "wow": 10
+ },
+ {
+  "id": "cri-wilhelm",
+  "aTrier": true,
+  "cree": 1798216105000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Wilhelm_scream"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "De Star Wars à Indiana Jones, c’est toujours le même homme qui hurle.",
+  "texte": "En 1951, on enregistre un cri pour le film Les Aventures du capitaine Wyatt, dans une scène avec un alligator. Le son est rangé dans la sonothèque du studio, et on le réutilise.\n\nDans les années 1970, l’ingénieur du son Ben Burtt le retrouve et le baptise « cri Wilhelm », du nom d’un personnage de western qui semble le pousser. Il le glisse dans Star Wars. C’est devenu une blague entre professionnels, présente dans plus de 400 films.\n\n## Qui crie ?\n\nSans doute Sheb Wooley, un acteur et chanteur, mais ce n’est pas certain.\n\nAttention : une fois qu’on le connaît, on l’entend partout.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><circle cx=\"92\" cy=\"100\" r=\"50\" fill=\"#e9b98c\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"76\" cy=\"84\" r=\"7\" fill=\"#14213d\" /><circle cx=\"110\" cy=\"84\" r=\"7\" fill=\"#14213d\" /><ellipse cx=\"94\" cy=\"120\" rx=\"15\" ry=\"20\" fill=\"#14213d\"/><path d=\"M162 72q18 28 0 56M184 56q30 44 0 88M206 40q42 60 0 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le même cri a servi dans plus de 400 films",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "damier-dominos",
@@ -946,6 +1060,44 @@
   "wow": 9
  },
  {
+  "id": "dix-jours-disparus",
+  "aTrier": true,
+  "cree": 1798216111000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"320\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">Octobre 1582</text><rect x=\"26\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1</text><rect x=\"114\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">2</text><rect x=\"202\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">3</text><rect x=\"290\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">4</text><rect x=\"378\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">5</text><rect x=\"466\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">6</text><rect x=\"554\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">7</text><rect x=\"26\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">8</text><rect x=\"114\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">9</text><rect x=\"202\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">10</text><rect x=\"290\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">11</text><rect x=\"378\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">12</text><rect x=\"466\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">13</text><rect x=\"554\" y=\"170\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">14</text><rect x=\"26\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">15</text><rect x=\"114\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">16</text><rect x=\"202\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">17</text><rect x=\"290\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">18</text><rect x=\"378\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">19</text><rect x=\"466\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">20</text><rect x=\"554\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">21</text></svg>",
+    "texte": "Un mois d’octobre ordinaire."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"320\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">Octobre 1582</text><rect x=\"26\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1</text><rect x=\"114\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">2</text><rect x=\"202\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">3</text><rect x=\"290\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">4</text><rect x=\"378\" y=\"80\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">5</text><path d=\"M402 104l24 24M426 104l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"466\" y=\"80\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">6</text><path d=\"M490 104l24 24M514 104l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"554\" y=\"80\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">7</text><path d=\"M578 104l24 24M602 104l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"26\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">8</text><path d=\"M50 194l24 24M74 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"114\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">9</text><path d=\"M138 194l24 24M162 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"202\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">10</text><path d=\"M226 194l24 24M250 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"290\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">11</text><path d=\"M314 194l24 24M338 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"378\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">12</text><path d=\"M402 194l24 24M426 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"466\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">13</text><path d=\"M490 194l24 24M514 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"554\" y=\"170\" width=\"72\" height=\"72\" fill=\"#f3c3bb\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">14</text><path d=\"M578 194l24 24M602 194l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"26\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">15</text><rect x=\"114\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">16</text><rect x=\"202\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">17</text><rect x=\"290\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">18</text><rect x=\"378\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">19</text><rect x=\"466\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">20</text><rect x=\"554\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">21</text></svg>",
+    "texte": "Le pape supprime dix jours, du 5 au 14."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"320\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">Octobre 1582</text><rect x=\"26\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1</text><rect x=\"114\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">2</text><rect x=\"202\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">3</text><rect x=\"290\" y=\"80\" width=\"72\" height=\"72\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">4</text><rect x=\"26\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"62\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">15</text><rect x=\"114\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"150\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">16</text><rect x=\"202\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"238\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">17</text><rect x=\"290\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"326\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">18</text><rect x=\"378\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"414\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">19</text><rect x=\"466\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"502\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">20</text><rect x=\"554\" y=\"260\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"6\"/><text x=\"590\" y=\"308\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">21</text></svg>",
+    "texte": "Après le 4, on passe directement au 15."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
+   },
+   {
+    "titre": "Sur Wikipédia en français",
+    "url": "https://fr.wikipedia.org/wiki/Passage_du_calendrier_julien_au_calendrier_gr%C3%A9gorien"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Les gens se sont couchés le 4 et se sont réveillés le 15.",
+  "texte": "L’ancien calendrier, celui de Jules César, prenait un peu de retard sur le Soleil : environ un jour tous les 128 ans. Au 16e siècle, le décalage atteignait dix jours.\n\nLe pape Grégoire XIII décide de les supprimer. En Italie, en Espagne et au Portugal, le jeudi 4 octobre 1582 est suivi du vendredi 15 octobre. Rien ne s’est donc passé dans ces pays entre le 5 et le 14.\n\n## Chacun son tour\n\n- La France saute du 9 au 20 décembre 1582.\n- La Grande-Bretagne attend 1752, et doit retirer onze jours.\n- La Russie s’y met en 1918, avec treize jours. La révolution d’Octobre y a eu lieu en novembre, selon notre calendrier.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><rect x=\"45\" y=\"36\" width=\"160\" height=\"136\" fill=\"#fffdfb\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"45\" y=\"36\" width=\"160\" height=\"32\" fill=\"#14213d\" /><rect x=\"76\" y=\"22\" width=\"10\" height=\"28\" fill=\"#ffd166\" /><rect x=\"164\" y=\"22\" width=\"10\" height=\"28\" fill=\"#ffd166\" /><rect x=\"60\" y=\"80\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"87\" y=\"80\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"114\" y=\"80\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"141\" y=\"80\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"168\" y=\"80\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"60\" y=\"108\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"87\" y=\"108\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"114\" y=\"108\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"141\" y=\"108\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"168\" y=\"108\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"60\" y=\"136\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"87\" y=\"136\" width=\"20\" height=\"20\" fill=\"#fffdfb\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"114\" y=\"136\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"141\" y=\"136\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/><rect x=\"168\" y=\"136\" width=\"20\" height=\"20\" fill=\"#c9d3ee\" stroke=\"#c9d3ee\" stroke-width=\"2\"/></svg>",
+  "titre": "Le 5 octobre 1582 n’a jamais existé à Rome",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "dix-sept-chameaux",
   "aTrier": true,
   "cree": 1798214909000,
@@ -996,6 +1148,36 @@
   "wow": 8
  },
  {
+  "id": "drapeaux-jumeaux",
+  "aTrier": true,
+  "cree": 1798216106000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"70\" y=\"110\" width=\"220\" height=\"65\" fill=\"#24409e\" /><rect x=\"70\" y=\"175\" width=\"220\" height=\"65\" fill=\"#cf1126\" /><rect x=\"70\" y=\"110\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"350\" y=\"110\" width=\"220\" height=\"65\" fill=\"#24409e\" /><rect x=\"350\" y=\"175\" width=\"220\" height=\"65\" fill=\"#cf1126\" /><rect x=\"350\" y=\"110\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"180\" y=\"290\" text-anchor=\"middle\" font-weight=\"700\">Haïti</text><text x=\"460\" y=\"290\" text-anchor=\"middle\" font-weight=\"700\">Liechtenstein</text></svg>",
+    "texte": "1936 : voici le drapeau d’Haïti, et celui du Liechtenstein."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"70\" y=\"110\" width=\"220\" height=\"65\" fill=\"#24409e\" /><rect x=\"70\" y=\"175\" width=\"220\" height=\"65\" fill=\"#cf1126\" /><rect x=\"70\" y=\"110\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"350\" y=\"110\" width=\"220\" height=\"65\" fill=\"#24409e\" /><rect x=\"350\" y=\"175\" width=\"220\" height=\"65\" fill=\"#cf1126\" /><path d=\"M386 158h52l8-28-18 12-16-20-16 20-18-12z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"350\" y=\"110\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"180\" y=\"290\" text-anchor=\"middle\" font-weight=\"700\">Haïti</text><text x=\"460\" y=\"290\" text-anchor=\"middle\" font-weight=\"700\">Liechtenstein</text></svg>",
+    "texte": "1937 : le Liechtenstein ajoute une couronne."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Haïti et le Liechtenstein, à Berlin, en 1936.",
+  "texte": "Les délégations arrivent aux Jeux de 1936 avec leur drapeau. Celui du Liechtenstein est bleu en haut et rouge en bas. Celui d’Haïti aussi.\n\nPersonne ne s’en était rendu compte. Il faut dire que les deux pays n’avaient pas souvent l’occasion de se croiser.\n\nL’année suivante, le Liechtenstein ajoute une couronne dorée sur le sien, ce qui rappelle aussi qu’il est une principauté.\n\n## Ça arrive encore\n\nLes drapeaux du Tchad et de la Roumanie sont presque impossibles à distinguer.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><rect x=\"24\" y=\"40\" width=\"8\" height=\"140\" fill=\"#14213d\" /><rect x=\"32\" y=\"44\" width=\"82\" height=\"28\" fill=\"#24409e\" /><rect x=\"32\" y=\"72\" width=\"82\" height=\"28\" fill=\"#cf1126\" /><rect x=\"136\" y=\"40\" width=\"8\" height=\"140\" fill=\"#14213d\" /><rect x=\"144\" y=\"44\" width=\"82\" height=\"28\" fill=\"#24409e\" /><rect x=\"144\" y=\"72\" width=\"82\" height=\"28\" fill=\"#cf1126\" /></svg>",
+  "titre": "Deux pays ont découvert aux Jeux olympiques qu’ils avaient le même drapeau",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "echiquier-grains",
   "aTrier": true,
   "cree": 1798068008000,
@@ -1014,6 +1196,26 @@
   "titre": "Du riz doublé sur 64 cases coûterait 950 ans de récoltes mondiales",
   "visuels": [],
   "wow": 9
+ },
+ {
+  "id": "esperluette-lettre",
+  "aTrier": true,
+  "cree": 1798216118000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Ampersand"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "C’est aussi un mot latin entier, écrit très vite.",
+  "texte": "Le « & » est un dessin, celui des lettres E et T du mot latin « et », attachées par des scribes pressés. Il existe depuis près de 2 000 ans. Dans certaines écritures, on distingue encore le E et le t.\n\nAu 19e siècle, des écoliers anglophones l’apprenaient à la fin de l’alphabet, après Z. Pour éviter de dire « X, Y, Z et et », ils récitaient « and per se and », c’est-à-dire « et, tout seul, et ». Marmonné par des générations d’enfants, cela a donné son nom anglais : ampersand.\n\nEn français, il porte un nom tout aussi charmant : l’esperluette.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><rect x=\"40\" y=\"22\" width=\"170\" height=\"156\" fill=\"#fffdfb\" rx=\"14\"/><path d=\"M176 152L94 74c-16-18-4-40 20-40s32 26 10 42l-26 16c-34 22-18 60 16 60 32 0 50-24 58-52\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le signe & a été la 27e lettre de l’alphabet anglais",
+  "visuels": [],
+  "wow": 8
  },
  {
   "id": "etoile-neutrons",
@@ -1195,6 +1397,26 @@
   "wow": 9
  },
  {
+  "id": "gene-sonic",
+  "aTrier": true,
+  "cree": 1798216113000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Sonic_hedgehog_protein"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "C’est son nom officiel dans les revues scientifiques.",
+  "texte": "Chez l’embryon, un gène aide à décider où placer les choses : combien de doigts, dans quel ordre, et comment organiser le cerveau. Il appartient à une famille appelée « hedgehog », hérisson en anglais, parce que des larves de mouche privées de ce gène se couvrent de petites pointes.\n\nDeux de ces gènes portent le nom de vrais hérissons. Pour le troisième, au début des années 1990, le chercheur Robert Riddle choisit Sonic, d’après une publicité pour le jeu vidéo rapportée par sa femme.\n\n## La suite logique\n\nUne molécule capable de bloquer ce gène a été baptisée robotnikinine, comme le docteur Robotnik, l’ennemi de Sonic.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><path d=\"M70 20C120 70 30 130 80 180\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 20C168 70 78 130 128 180\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 130c0-34 24-52 50-46l30-6-14 18 20 8-18 10c4 20-10 34-30 34h-38z\" fill=\"#8a5a2b\"/><circle cx=\"168\" cy=\"124\" r=\"4\" fill=\"#14213d\" /><circle cx=\"150\" cy=\"132\" r=\"6\" fill=\"#14213d\" /><path d=\"M178 90l-10-20M194 84l-4-22M210 88l4-22\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un gène essentiel à notre corps s’appelle Sonic le hérisson",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "ghoti",
   "aTrier": true,
   "cree": 1798068053000,
@@ -1301,6 +1523,40 @@
   "theme": "Histoire",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><circle cx=\"125\" cy=\"98\" r=\"64\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"7\"/><path d=\"M125 98V52A46 46 0 1 1 90 128z\" fill=\"#ffd166\"/><path d=\"M125 98V50M125 98l-35 30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"98\" r=\"7\" fill=\"#14213d\" /></svg>",
   "titre": "La guerre la plus courte de l’histoire a duré 38 minutes",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "guerre-du-whisky",
+  "aTrier": true,
+  "cree": 1798216109000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#bfe3f5\"/><path d=\"M60 330c60-110 200-130 270-126s210 30 260 126z\" fill=\"#8a97a8\"/><rect x=\"210\" y=\"90\" width=\"8\" height=\"130\" fill=\"#14213d\" /><rect x=\"218\" y=\"92\" width=\"96\" height=\"60\" fill=\"#ffffff\" /><rect x=\"218\" y=\"92\" width=\"24\" height=\"60\" fill=\"#c4342d\" /><rect x=\"290\" y=\"92\" width=\"24\" height=\"60\" fill=\"#c4342d\" /><circle cx=\"266\" cy=\"122\" r=\"12\" fill=\"#c4342d\" /><g transform=\"translate(380 214)\"><path d=\"M-16 0v-50h8v-22h16v22h8v50z\" fill=\"#d9762b\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"320\" y=\"378\" text-anchor=\"middle\" font-weight=\"700\">Whisky canadien</text></svg>",
+    "texte": "1984 : les Canadiens plantent un drapeau et laissent du whisky."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#bfe3f5\"/><path d=\"M60 330c60-110 200-130 270-126s210 30 260 126z\" fill=\"#8a97a8\"/><rect x=\"210\" y=\"90\" width=\"8\" height=\"130\" fill=\"#14213d\" /><rect x=\"218\" y=\"92\" width=\"96\" height=\"60\" fill=\"#c4342d\" /><rect x=\"244\" y=\"92\" width=\"12\" height=\"60\" fill=\"#ffffff\" /><rect x=\"218\" y=\"116\" width=\"96\" height=\"12\" fill=\"#ffffff\" /><g transform=\"translate(380 214)\"><path d=\"M-16 0v-50h8v-22h16v22h8v50z\" fill=\"#cfe8f7\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"320\" y=\"378\" text-anchor=\"middle\" font-weight=\"700\">Schnaps danois</text></svg>",
+    "texte": "Les Danois les remplacent par leur drapeau et leur alcool."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#bfe3f5\"/><path d=\"M60 330c60-110 200-130 270-126s210 30 260 126z\" fill=\"#8a97a8\"/><path d=\"M325 204V330\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"12 11\"/><rect x=\"170\" y=\"110\" width=\"8\" height=\"130\" fill=\"#14213d\" /><rect x=\"178\" y=\"112\" width=\"80\" height=\"50\" fill=\"#ffffff\" /><rect x=\"178\" y=\"112\" width=\"20\" height=\"50\" fill=\"#c4342d\" /><rect x=\"238\" y=\"112\" width=\"20\" height=\"50\" fill=\"#c4342d\" /><circle cx=\"218\" cy=\"137\" r=\"10\" fill=\"#c4342d\" /><rect x=\"420\" y=\"110\" width=\"8\" height=\"130\" fill=\"#14213d\" /><rect x=\"428\" y=\"112\" width=\"80\" height=\"50\" fill=\"#c4342d\" /><rect x=\"450\" y=\"112\" width=\"10\" height=\"50\" fill=\"#ffffff\" /><rect x=\"428\" y=\"132\" width=\"80\" height=\"10\" fill=\"#ffffff\" /><text x=\"320\" y=\"378\" text-anchor=\"middle\" font-weight=\"700\">Une frontière de plus</text></svg>",
+    "texte": "2022 : on partage l’île. Tout le monde peut trinquer."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Whisky_War"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "L’enjeu : un caillou désert de 1,3 kilomètre carré.",
+  "texte": "L’île Hans se trouve entre le Canada et le Groenland. Personne n’y vit, rien n’y pousse, et les deux pays la voulaient.\n\nEn 1984, des soldats canadiens y plantent leur drapeau et laissent une bouteille de whisky. Un ministre danois vient alors mettre le sien, avec une bouteille d’alcool danois et un mot : « Bienvenue sur l’île danoise. » Et cela continue pendant des années, chacun remplaçant le drapeau et la bouteille de l’autre.\n\n## La paix\n\nEn 2022, les deux pays s’entendent : l’île est coupée en deux. Le Canada et le Danemark ont ainsi gagné une frontière terrestre commune.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><path d=\"M10 170c20-50 70-64 116-60s90 20 114 60z\" fill=\"#8a97a8\"/><rect x=\"60\" y=\"40\" width=\"6\" height=\"84\" fill=\"#14213d\" /><rect x=\"66\" y=\"42\" width=\"46\" height=\"30\" fill=\"#ffffff\" /><rect x=\"66\" y=\"42\" width=\"12\" height=\"30\" fill=\"#c4342d\" /><rect x=\"100\" y=\"42\" width=\"12\" height=\"30\" fill=\"#c4342d\" /><circle cx=\"89\" cy=\"57\" r=\"6\" fill=\"#c4342d\" /><rect x=\"180\" y=\"46\" width=\"6\" height=\"84\" fill=\"#14213d\" /><rect x=\"186\" y=\"48\" width=\"46\" height=\"30\" fill=\"#c4342d\" /><rect x=\"198\" y=\"48\" width=\"6\" height=\"30\" fill=\"#ffffff\" /><rect x=\"186\" y=\"60\" width=\"46\" height=\"6\" fill=\"#ffffff\" /><path d=\"M116 138v-32h6V88h10v18h6v32z\" fill=\"#d9762b\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"119\" y=\"116\" width=\"16\" height=\"12\" fill=\"#fffdfb\" /></svg>",
+  "titre": "Le Canada et le Danemark se sont fait la guerre à coups de bouteilles",
   "visuels": [],
   "wow": 9
  },
@@ -1521,6 +1777,26 @@
   "wow": 9
  },
  {
+  "id": "jus-de-tomate-avion",
+  "aTrier": true,
+  "cree": 1798216101000,
+  "liens": [
+   {
+    "titre": "L’étude, par l’université Cornell (en anglais)",
+    "url": "https://cals.cornell.edu/news/new-research-shows-why-planes-savory-tomato-favored-flavor"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "À tester sur ton prochain vol.",
+  "texte": "La compagnie Lufthansa a remarqué que ses passagers buvaient presque autant de jus de tomate que de bière. Au sol, beaucoup n’en commandent jamais.\n\nÀ l’université Cornell, des chercheurs ont fait goûter des boissons à des volontaires, au calme puis dans un vacarme de 85 décibels, celui d’une cabine d’avion. Avec le bruit, le sucré paraît plus faible. L’umami, le goût savoureux de la tomate, du parmesan ou du bouillon, paraît nettement plus fort.\n\n## L’autre explication\n\nUne étude commandée par Lufthansa met aussi en cause la pression de la cabine. Les deux effets peuvent s’ajouter.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><rect x=\"24\" y=\"24\" width=\"74\" height=\"104\" fill=\"#cfe8f7\" rx=\"34\" stroke=\"#ffffff\" stroke-width=\"8\"/><path d=\"M40 96c4-16 18-16 24-8 8-8 20-2 18 8z\" fill=\"#fff\"/><path d=\"M130 66h74l-10 110h-54z\" fill=\"#fff\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 92h66l-7 80h-52z\" fill=\"#c4342d\"/><path d=\"M176 88l18-60\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 176h210\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le jus de tomate est meilleur en avion, et c’est la faute du bruit",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "kaprekar-6174",
   "aTrier": true,
   "cree": 1798068011000,
@@ -1664,6 +1940,26 @@
   "wow": 8
  },
  {
+  "id": "lune-qui-s-eloigne",
+  "aTrier": true,
+  "cree": 1798216115000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Lunar_distance"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "À peu près à la vitesse où poussent tes ongles.",
+  "texte": "Les astronautes des missions Apollo ont laissé des réflecteurs sur la Lune. Depuis la Terre, on tire un laser dessus et on chronomètre l’aller-retour de la lumière. On connaît ainsi la distance au millimètre près, ou presque.\n\nVerdict : elle augmente de 3,8 centimètres par an. La Lune provoque les marées, et les marées, en retour, la poussent doucement vers l’extérieur. Elles ralentissent aussi la Terre, et nos jours s’allongent très lentement.\n\n## Faut-il s’inquiéter ?\n\nEn 80 ans de vie, elle s’éloigne de 3 mètres. Elle est à 384 400 kilomètres. Tu as le temps de lui dire au revoir.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"48\" cy=\"150\" r=\"60\" fill=\"#49a6e0\" /><path d=\"M20 130c20-20 44-8 38 12s-20 16-24 30-20-6-14-42z\" fill=\"#5fb878\"/><circle cx=\"188\" cy=\"62\" r=\"27\" fill=\"#e8e3d3\" /><circle cx=\"180\" cy=\"54\" r=\"5\" fill=\"#c9c2ab\" /><circle cx=\"196\" cy=\"70\" r=\"4\" fill=\"#c9c2ab\" /><path d=\"M100 118l48-32\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"10 9\"/><path d=\"M218 40l16-12m-14 0h14v14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "La Lune s’éloigne de nous de 3,8 centimètres par an",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "mammouths-pyramides",
   "aTrier": true,
   "cree": 1798068023000,
@@ -1690,6 +1986,26 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"78\" y=\"142\" width=\"112\" height=\"16\" fill=\"#ff7657\" /><path d=\"M78 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"78\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">vers −2560</text><text x=\"78\" y=\"74\" text-anchor=\"start\">Grande pyramide</text><text x=\"78\" y=\"98\" text-anchor=\"start\">de Khéops</text><path d=\"M190 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"190\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"190\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">vers −2000</text><text x=\"190\" y=\"240\" text-anchor=\"middle\">Derniers</text><text x=\"190\" y=\"264\" text-anchor=\"middle\">mammouths</text><path d=\"M584 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"584\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"584\" y=\"48\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">−30</text><text x=\"584\" y=\"74\" text-anchor=\"end\">Mort de</text><text x=\"584\" y=\"98\" text-anchor=\"end\">Cléopâtre</text></svg>"
    }
   ],
+  "wow": 10
+ },
+ {
+  "id": "manchot-general",
+  "aTrier": true,
+  "cree": 1798216103000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Nils_Olav"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il vit au zoo d’Édimbourg, et il passe les troupes en revue.",
+  "texte": "Nils Olav est un manchot royal du zoo d’Édimbourg, adopté par la Garde royale de Norvège. En 1972, il devient caporal suppléant, tout en bas de l’échelle. Puis il monte : sergent, colonel, et même chevalier en 2008.\n\nLe 21 août 2023, il est promu général de division.\n\n## Le secret de sa longévité\n\nIl y en a eu trois. Quand un Nils Olav meurt, un autre manchot reprend son nom, son grade et sa carrière. C’est sans doute le seul général au monde payé en poisson.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><ellipse cx=\"125\" cy=\"122\" rx=\"48\" ry=\"70\" fill=\"#14213d\"/><ellipse cx=\"125\" cy=\"134\" rx=\"32\" ry=\"54\" fill=\"#fffdfb\"/><circle cx=\"125\" cy=\"56\" r=\"30\" fill=\"#14213d\" /><circle cx=\"114\" cy=\"52\" r=\"4\" fill=\"#ffffff\" /><circle cx=\"136\" cy=\"52\" r=\"4\" fill=\"#ffffff\" /><path d=\"M117 62h16l-8 14z\" fill=\"#e2711d\"/><path d=\"M98 74q-8 14 2 22M152 74q8 14-2 22\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 34h66l-8-18h-50z\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"26\" r=\"5\" fill=\"#ffd166\" /><circle cx=\"104\" cy=\"112\" r=\"5\" fill=\"#ffd166\" /><circle cx=\"118\" cy=\"112\" r=\"5\" fill=\"#c4342d\" /><circle cx=\"132\" cy=\"112\" r=\"5\" fill=\"#ffd166\" /><path d=\"M80 104l-20 40M170 104l20 40\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 194h16M130 194h16\" fill=\"none\" stroke=\"#e2711d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un manchot est général de l’armée norvégienne",
+  "visuels": [],
   "wow": 10
  },
  {
@@ -2246,6 +2562,26 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 285\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"285\" fill=\"#fff\"/><path d=\"M40 150H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"50\" y=\"48\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">1790</text><text x=\"50\" y=\"74\" text-anchor=\"start\">Naissance</text><text x=\"50\" y=\"98\" text-anchor=\"start\">du grand-père</text><path d=\"M195 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"194.766\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"194.766\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1853</text><text x=\"194.766\" y=\"240\" text-anchor=\"middle\">Naissance</text><text x=\"194.766\" y=\"264\" text-anchor=\"middle\">du père</text><path d=\"M367 108V150\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"367.106\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"367.106\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1928</text><text x=\"367.106\" y=\"74\" text-anchor=\"middle\">Naissance</text><text x=\"367.106\" y=\"98\" text-anchor=\"middle\">du petit-fils</text><path d=\"M590 150V192\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"590\" cy=\"150\" r=\"9\" fill=\"#c4342d\" /><text x=\"590\" y=\"214\" text-anchor=\"end\" font-weight=\"700\" font-size=\"24\">2025</text><text x=\"590\" y=\"240\" text-anchor=\"end\">Mort du</text><text x=\"590\" y=\"264\" text-anchor=\"end\">petit-fils</text></svg>"
    }
   ],
+  "wow": 9
+ },
+ {
+  "id": "pi-par-la-loi",
+  "aTrier": true,
+  "cree": 1798216116000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Indiana_pi_bill"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Les députés de l’Indiana ont voté oui, à l’unanimité.",
+  "texte": "En 1897, un médecin amateur de mathématiques pense avoir résolu un problème impossible, la quadrature du cercle. Il propose à l’Indiana d’utiliser sa découverte gratuitement, à condition d’en faire une loi.\n\nLe texte revient à dire que pi vaut 3,2, au lieu de 3,14159… La Chambre des représentants l’adopte sans une seule voix contre.\n\n## Sauvé de justesse\n\nUn professeur de mathématiques, C. A. Waldo, se trouvait au parlement par hasard et a prévenu les sénateurs. La presse s’est moquée, et le Sénat a repoussé le texte pour toujours. L’un d’eux a fait remarquer qu’un parlement n’avait pas le pouvoir de définir une vérité mathématique.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7d1f1b\"/><path d=\"M20 72L125 24l105 48z\" fill=\"#fffdfb\"/><rect x=\"24\" y=\"76\" width=\"202\" height=\"10\" fill=\"#fffdfb\" /><rect x=\"36\" y=\"90\" width=\"18\" height=\"74\" fill=\"#fffdfb\" /><rect x=\"72\" y=\"90\" width=\"18\" height=\"74\" fill=\"#fffdfb\" /><rect x=\"160\" y=\"90\" width=\"18\" height=\"74\" fill=\"#fffdfb\" /><rect x=\"196\" y=\"90\" width=\"18\" height=\"74\" fill=\"#fffdfb\" /><rect x=\"20\" y=\"168\" width=\"210\" height=\"14\" fill=\"#fffdfb\" /><path d=\"M100 108h52M114 108v44M138 108v36q0 8 10 8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un État américain a failli fixer le nombre pi par une loi",
+  "visuels": [],
   "wow": 9
  },
  {
@@ -2907,6 +3243,126 @@
   "wow": 8
  },
  {
+  "id": "singes-shakespeare",
+  "aTrier": true,
+  "cree": 1798216117000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Infinite_monkey_theorem"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Ils ont surtout écrit la lettre S.",
+  "texte": "D’après une idée célèbre, un singe qui taperait au hasard pendant un temps infini finirait par écrire tout Shakespeare. En théorie, c’est vrai.\n\nEn 2002, une équipe de l’université de Plymouth essaie pour de bon. Elle installe un clavier dans l’enclos de six macaques, au zoo de Paignton, en Angleterre, pendant près de deux mois.\n\n## Le résultat\n\nCinq pages, presque entièrement remplies de S. Le mâle dominant a frappé le clavier avec une pierre, et les autres s’en sont servis comme toilettes.\n\nIl faut dire que l’infini leur aurait demandé un peu plus de temps.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><circle cx=\"70\" cy=\"64\" r=\"17\" fill=\"#8a5a2b\" /><circle cx=\"180\" cy=\"64\" r=\"17\" fill=\"#8a5a2b\" /><circle cx=\"125\" cy=\"66\" r=\"48\" fill=\"#8a5a2b\" /><ellipse cx=\"125\" cy=\"78\" rx=\"34\" ry=\"30\" fill=\"#e9b98c\"/><circle cx=\"112\" cy=\"68\" r=\"5\" fill=\"#14213d\" /><circle cx=\"138\" cy=\"68\" r=\"5\" fill=\"#14213d\" /><path d=\"M110 90q15 12 30 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"38\" y=\"130\" width=\"174\" height=\"50\" fill=\"#c9d3ee\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"48\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"64\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"80\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"96\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"112\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"128\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"144\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"160\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"176\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"192\" y=\"138\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"48\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"64\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ff7657\" /><rect x=\"80\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"96\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"112\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"128\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"144\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"160\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"176\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"192\" y=\"151\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"48\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"64\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"80\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"96\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"112\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"128\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"144\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"160\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"176\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /><rect x=\"192\" y=\"164\" width=\"12\" height=\"9\" fill=\"#ffffff\" /></svg>",
+  "titre": "On a donné un clavier à des singes pour vérifier s’ils écriraient Shakespeare",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "soldat-onoda",
+  "aTrier": true,
+  "cree": 1798216114000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Hiroo_Onoda"
+   }
+  ],
+  "nul": 4,
+  "origine": "Vu sur un site",
+  "resume": "Personne n’avait réussi à le convaincre qu’elle était finie.",
+  "texte": "Hiroo Onoda, officier japonais, est envoyé sur l’île de Lubang, aux Philippines, avec l’ordre de ne jamais se rendre. Quand la guerre se termine, en 1945, il pense que les tracts qui l’annoncent sont un piège. Il se cache dans la jungle pendant près de 29 ans.\n\nEn février 1974, un jeune aventurier, Norio Suzuki, le retrouve. Onoda refuse encore : il lui faut un ordre. On fait donc venir son ancien commandant, qui le relève officiellement de ses fonctions. Il se rend le 10 mars 1974.\n\n## L’envers de l’histoire\n\nPendant toutes ces années, il a continué à se battre, et des habitants de l’île y ont perdu la vie. Pour eux, l’histoire n’a rien d’amusant.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1c5c33\"/><path d=\"M40 200C30 140 60 90 40 56\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 56q-34-12-46 14M40 56q34-12 46 14M40 56q-8-30-32-26M40 56q8-30 32-26\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 200C200 140 230 90 210 46\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 46q-34-12-46 14M210 46q34-12 46 14M210 46q-8-30-32-26M210 46q8-30 32-26\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(125 166) scale(1.8)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#4c5b2f\"/></g><path d=\"M94 84h62M98 82c0-34 54-34 54 0z\" fill=\"#8a7a3a\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un soldat a continué la Seconde Guerre mondiale jusqu’en 1974",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "sommet-plus-loin",
+  "aTrier": true,
+  "cree": 1798216108000,
+  "enigme": "Quelle montagne a le sommet le plus éloigné du centre de la Terre ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(-80 0)\"><ellipse cx=\"320\" cy=\"200\" rx=\"150\" ry=\"150\" fill=\"#49a6e0\"/><path d=\"M170 200H470\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 9\"/></g><text x=\"240\" y=\"385\" text-anchor=\"middle\" font-weight=\"700\"></text></svg>",
+    "texte": "Voici la Terre. Le trait marque l’équateur."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(-80 0)\"><ellipse cx=\"320\" cy=\"200\" rx=\"185\" ry=\"150\" fill=\"#49a6e0\"/><path d=\"M135 200H505\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 9\"/></g><text x=\"240\" y=\"385\" text-anchor=\"middle\" font-weight=\"700\">Plus large que haute</text></svg>",
+    "texte": "La Terre est renflée à l’équateur. Le dessin exagère beaucoup."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(-80 0)\"><ellipse cx=\"320\" cy=\"200\" rx=\"185\" ry=\"150\" fill=\"#49a6e0\"/><path d=\"M135 200H505\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 9\"/><path d=\"M483 212l34-12-34-12z\" fill=\"#5a2d0c\"/><path d=\"M452 104l24-12-10 28z\" fill=\"#5a2d0c\"/></g><text x=\"240\" y=\"385\" text-anchor=\"middle\" font-weight=\"700\"></text><text x=\"446\" y=\"208\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">Chimborazo</text><text x=\"406\" y=\"88\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">Everest</text></svg>",
+    "texte": "L’Everest est plus au nord, le Chimborazo est presque sur l’équateur."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(-80 0)\"><ellipse cx=\"320\" cy=\"200\" rx=\"185\" ry=\"150\" fill=\"#49a6e0\"/><path d=\"M135 200H505\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 9\"/><path d=\"M483 212l34-12-34-12z\" fill=\"#5a2d0c\"/><path d=\"M452 104l24-12-10 28z\" fill=\"#5a2d0c\"/><path d=\"M320 200H514\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M320 200L472 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"320\" cy=\"200\" r=\"8\" fill=\"#14213d\" /></g><text x=\"240\" y=\"385\" text-anchor=\"middle\" font-weight=\"700\">6 384,4 km contre 6 382,3 km</text><text x=\"446\" y=\"208\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">Chimborazo</text><text x=\"406\" y=\"88\" text-anchor=\"start\" font-weight=\"700\" font-size=\"24\">Everest</text></svg>",
+    "texte": "Depuis le centre, le Chimborazo gagne de 2 kilomètres."
+   }
+  ],
+  "indices": [
+   "Ce n’est pas l’Everest.",
+   "La Terre n’est pas parfaitement ronde : elle est un peu aplatie aux pôles et renflée à l’équateur."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Chimborazo"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Le Chimborazo, un volcan d’Équateur. Il dépasse l’Everest d’environ 2 kilomètres, si on mesure depuis le centre de la Terre.",
+  "resume": "On pense tous au même. C’est un autre.",
+  "texte": "L’Everest est la plus haute montagne au-dessus du niveau de la mer : 8 849 mètres, contre 6 263 pour le Chimborazo.\n\nMais la Terre tourne, et cela la fait gonfler à l’équateur. Le niveau de la mer y est donc lui-même plus loin du centre. Le Chimborazo est posé presque pile sur cette bosse, à un degré de l’équateur.\n\nRésultat, son sommet se trouve à 6 384,4 kilomètres du centre, contre 6 382,3 pour celui de l’Everest.\n\nC’est donc aussi l’un des endroits du sol les plus proches des étoiles.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><path d=\"M0 180l70-120 40 60 40-76 100 136v20H0z\" fill=\"#8fa3b5\"/><path d=\"M70 60l-22 38 20-8 12 14 10-14zM150 44l-24 44 22-10 14 16 14-22z\" fill=\"#ffffff\"/><path d=\"M150 44V16l26 9-26 9\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’énigme du sommet le plus éloigné du centre de la Terre",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "suede-change-de-cote",
+  "aTrier": true,
+  "cree": 1798216110000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#8fcf8f\" /><rect x=\"200\" y=\"0\" width=\"240\" height=\"400\" fill=\"#4a5568\" /><rect x=\"315\" y=\"10\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"90\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"170\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"250\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"330\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"226\" y=\"192\" width=\"68\" height=\"116\" fill=\"#ff7657\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"236\" y=\"216\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"346\" y=\"72\" width=\"68\" height=\"116\" fill=\"#2a4fc9\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"356\" y=\"138\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"150\" y=\"344\" width=\"340\" height=\"44\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"8\"/><text x=\"320\" y=\"375\" text-anchor=\"middle\" font-weight=\"700\">4 h 49</text></svg>",
+    "texte": "Avant 5 heures : tout le monde roule à gauche."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#8fcf8f\" /><rect x=\"200\" y=\"0\" width=\"240\" height=\"400\" fill=\"#4a5568\" /><rect x=\"315\" y=\"10\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"90\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"170\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"250\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"330\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"226\" y=\"192\" width=\"68\" height=\"116\" fill=\"#ff7657\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"236\" y=\"216\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"346\" y=\"72\" width=\"68\" height=\"116\" fill=\"#2a4fc9\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"356\" y=\"138\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"150\" y=\"344\" width=\"340\" height=\"44\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"8\"/><text x=\"320\" y=\"375\" text-anchor=\"middle\" font-weight=\"700\">Stop !</text></svg>",
+    "texte": "À 4 h 50, on s’arrête, puis on change de côté, très lentement."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#8fcf8f\" /><rect x=\"200\" y=\"0\" width=\"240\" height=\"400\" fill=\"#4a5568\" /><rect x=\"315\" y=\"10\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"90\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"170\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"250\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"315\" y=\"330\" width=\"10\" height=\"40\" fill=\"#ffffff\" /><rect x=\"346\" y=\"192\" width=\"68\" height=\"116\" fill=\"#ff7657\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"356\" y=\"216\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"226\" y=\"72\" width=\"68\" height=\"116\" fill=\"#2a4fc9\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"236\" y=\"138\" width=\"48\" height=\"26\" fill=\"#cfe8f7\" rx=\"5\"/><rect x=\"150\" y=\"344\" width=\"340\" height=\"44\" fill=\"#ffffff\" stroke=\"#14213d\" stroke-width=\"3\" rx=\"8\"/><text x=\"320\" y=\"375\" text-anchor=\"middle\" font-weight=\"700\">5 h 00</text></svg>",
+    "texte": "À 5 heures, on repart à droite. Pour toujours."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Dagen_H"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le 3 septembre 1967, à 5 heures du matin précises.",
+  "texte": "Les Suédois roulaient à gauche, alors que leurs voisins roulaient à droite. En 1955, on leur demande leur avis : 83 % veulent rester à gauche. Le gouvernement change quand même, douze ans plus tard.\n\nLe jour venu, les rares véhicules autorisés s’arrêtent à 4 h 50, passent lentement de l’autre côté, attendent, et repartent à 5 heures.\n\n## Une campagne très sérieuse\n\nLe logo du « jour H » était imprimé sur des briques de lait et même sur des sous-vêtements. Une chanson invitait à tenir sa droite.\n\nEt les accidents ? Le lundi suivant, il y en a eu plutôt moins que d’habitude. Tout le monde faisait très attention. Deux ans plus tard, on était revenu au niveau d’avant.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a5568\"/><rect x=\"120\" y=\"6\" width=\"10\" height=\"30\" fill=\"#ffffff\" /><rect x=\"120\" y=\"54\" width=\"10\" height=\"30\" fill=\"#ffffff\" /><rect x=\"120\" y=\"102\" width=\"10\" height=\"30\" fill=\"#ffffff\" /><rect x=\"120\" y=\"150\" width=\"10\" height=\"30\" fill=\"#ffffff\" /><rect x=\"120\" y=\"198\" width=\"10\" height=\"30\" fill=\"#ffffff\" /><path d=\"M70 170V110C70 70 180 90 180 40V26M160 46l20-22 20 22\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 170V130M50 30v40\" fill=\"none\" stroke=\"#8a97a8\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "En une nuit, toute la Suède a changé de côté de la route",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "tour-eiffel-vendue",
   "aTrier": true,
   "cree": 1798068024000,
@@ -2979,6 +3435,26 @@
   "titre": "L’énigme des trois interrupteurs",
   "visuels": [],
   "wow": 8
+ },
+ {
+  "id": "vol-53-secondes",
+  "aTrier": true,
+  "cree": 1798216100000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Loganair_Westray_to_Papa_Westray_route"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le temps de boucler sa ceinture, et il faut la détacher.",
+  "texte": "Au nord de l’Écosse, la compagnie Loganair relie deux petites îles, Westray et Papa Westray. La distance est de 2,7 kilomètres, moins que la longueur de certaines pistes d’aéroport.\n\nL’horaire prévoit une minute et demie. Avec un bon vent, on est plus près d’une minute. Le record appartient au pilote Stuart Linklater : 53 secondes.\n\n## Pourquoi un avion ?\n\nPour les habitants, c’est un vrai transport en commun, utilisé pour l’école, le médecin et les visites. La ligne existe depuis 1967.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><ellipse cx=\"48\" cy=\"172\" rx=\"58\" ry=\"22\" fill=\"#5fb878\"/><ellipse cx=\"208\" cy=\"172\" rx=\"56\" ry=\"22\" fill=\"#5fb878\"/><path d=\"M56 146q70-90 140 0\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"9 10\"/><g transform=\"translate(125 86)\"><path d=\"M-60 0c0-10 20-14 40-14h70l22-26h14l-8 34c-6 12-30 14-50 14h-48c-24 0-40-2-40-8z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 2l34 38h18L36 2z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-20\" cy=\"-5\" r=\"3\" fill=\"#14213d\" /><circle cx=\"-7\" cy=\"-5\" r=\"3\" fill=\"#14213d\" /><circle cx=\"6\" cy=\"-5\" r=\"3\" fill=\"#14213d\" /><circle cx=\"19\" cy=\"-5\" r=\"3\" fill=\"#14213d\" /><circle cx=\"32\" cy=\"-5\" r=\"3\" fill=\"#14213d\" /></g></svg>",
+  "titre": "Le vol de ligne le plus court du monde a déjà duré 53 secondes",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "wombat-cubes",
