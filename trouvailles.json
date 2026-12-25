@@ -1,5 +1,25 @@
 [
  {
+  "id": "alphabet-12-lettres",
+  "aTrier": true,
+  "cree": 1798240518000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Rotokas_language"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Imagine le Scrabble.",
+  "texte": "Le rotokas est parlé par un peu plus de 4 000 personnes, sur l’île de Bougainville, en Papouasie-Nouvelle-Guinée. Son alphabet est l’un des plus courts du monde.\n\nLe voici en entier : A, E, G, I, K, O, P, R, S, T, U, V.\n\nC’est tout. Pour les voyelles longues, on double simplement la lettre.\n\n## Essaie\n\nAvec ces douze lettres, on peut écrire en français : tigre, poire, soupe, voiture… mais pas voiture de luxe. Et ni « bonjour », ni « merci ».\n\n## À l’autre bout\n\nNotre alphabet a 26 lettres, sans compter les accents. Quand on ajoute é, è, ê, ç et les autres, écrire en français demande une quarantaine de signes. Le rotokas nous regarde avec pitié.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><rect x=\"29\" y=\"26\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"50\" y=\"57\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">A</text><rect x=\"79\" y=\"26\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"100\" y=\"57\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">E</text><rect x=\"129\" y=\"26\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"150\" y=\"57\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">G</text><rect x=\"179\" y=\"26\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"200\" y=\"57\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">I</text><rect x=\"29\" y=\"78\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"50\" y=\"109\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">K</text><rect x=\"79\" y=\"78\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"100\" y=\"109\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">O</text><rect x=\"129\" y=\"78\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"150\" y=\"109\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">P</text><rect x=\"179\" y=\"78\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"200\" y=\"109\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">R</text><rect x=\"29\" y=\"130\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"50\" y=\"161\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">S</text><rect x=\"79\" y=\"130\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"100\" y=\"161\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">T</text><rect x=\"129\" y=\"130\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"150\" y=\"161\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">U</text><rect x=\"179\" y=\"130\" width=\"42\" height=\"42\" fill=\"#f3e3bd\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"200\" y=\"161\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">V</text></svg>",
+  "titre": "Cette langue se débrouille avec douze lettres",
+  "visuels": [],
+  "wow": 8
+ },
+ {
   "id": "ampoule-1901",
   "aTrier": true,
   "cree": 1798068050000,
@@ -351,6 +371,40 @@
   "wow": 9
  },
  {
+  "id": "banksy-dechiquete",
+  "aTrier": true,
+  "cree": 1798240523000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"196\" y=\"40\" width=\"248\" height=\"190\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"212\" y=\"56\" width=\"216\" height=\"158\" fill=\"#fffdfb\" /><clipPath id=\"k0\"><rect x=\"212\" y=\"56\" width=\"216\" height=\"158\"/></clipPath><g clip-path=\"url(#k0)\"><g transform=\"translate(300 150) scale(1.3)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><path d=\"M316 130Q350 110 372 92\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M372 92c-22-14-14-36 0-22c14-14 22 8 0 22z\" fill=\"#c4342d\"/></g><text x=\"320\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">Adjugé !</text></svg>",
+    "texte": "Le tableau est vendu un peu plus d’un million de livres."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"196\" y=\"40\" width=\"248\" height=\"190\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"212\" y=\"56\" width=\"216\" height=\"158\" fill=\"#fffdfb\" /><clipPath id=\"k80\"><rect x=\"212\" y=\"56\" width=\"216\" height=\"158\"/></clipPath><g clip-path=\"url(#k80)\"><g transform=\"translate(300 230) scale(1.3)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><path d=\"M316 210Q350 190 372 172\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M372 172c-22-14-14-36 0-22c14-14 22 8 0 22z\" fill=\"#c4342d\"/></g><rect x=\"214\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"232\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"250\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"268\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"286\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"304\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"322\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"340\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"358\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"376\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"394\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"412\" y=\"232\" width=\"13\" height=\"80\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><text x=\"320\" y=\"372\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">Bzzzzzz…</text></svg>",
+    "texte": "Aussitôt, il glisse dans une déchiqueteuse cachée dans le cadre."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"40\" y=\"96\" text-anchor=\"start\" font-weight=\"700\">2018, intact</text><rect x=\"40\" y=\"110\" width=\"24\" height=\"56\" fill=\"#2a4fc9\" /><text x=\"76\" y=\"149\" text-anchor=\"start\" font-weight=\"700\" font-size=\"28\">1 million £</text><text x=\"40\" y=\"226\" text-anchor=\"start\" font-weight=\"700\">2021, déchiqueté</text><rect x=\"40\" y=\"240\" width=\"380\" height=\"56\" fill=\"#c4342d\" /><text x=\"432\" y=\"279\" text-anchor=\"start\" font-weight=\"700\" font-size=\"28\">18,6 millions £</text></svg>",
+    "texte": "Trois ans plus tard, il se revend dix-huit fois plus cher."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Love_is_in_the_Bin"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Une déchiqueteuse était cachée dans le cadre.",
+  "texte": "Le 5 octobre 2018, chez Sotheby’s à Londres, La Fille au ballon de Banksy est vendue 1 042 000 livres. Le marteau tombe. Une alarme sonne, et la toile se met à descendre à travers le bas du cadre, découpée en lanières.\n\nL’artiste y avait caché une déchiqueteuse. Elle s’est arrêtée à mi-chemin. Selon Banksy, c’était une panne : pendant les répétitions, tout marchait.\n\n## Et l’acheteuse ?\n\nElle a gardé l’œuvre, au même prix. Bonne idée. Rebaptisée « L’amour est dans la poubelle », elle s’est revendue en octobre 2021 pour 18 582 000 livres.\n\nUn tableau à moitié détruit valait donc près de dix-huit fois plus que le même en bon état.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><rect x=\"55\" y=\"16\" width=\"140\" height=\"104\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"67\" y=\"28\" width=\"116\" height=\"80\" fill=\"#fffdfb\" /><path d=\"M125 92c-34-22-22-54 0-34c22-20 34 12 0 34z\" fill=\"#c4342d\"/><rect x=\"68\" y=\"122\" width=\"8\" height=\"40\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"80\" y=\"122\" width=\"8\" height=\"47\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"92\" y=\"122\" width=\"8\" height=\"54\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"104\" y=\"122\" width=\"8\" height=\"61\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"116\" y=\"122\" width=\"8\" height=\"46\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"128\" y=\"122\" width=\"8\" height=\"53\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"140\" y=\"122\" width=\"8\" height=\"60\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"152\" y=\"122\" width=\"8\" height=\"45\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"164\" y=\"122\" width=\"8\" height=\"52\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><rect x=\"176\" y=\"122\" width=\"8\" height=\"59\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/></svg>",
+  "titre": "Vendu un million, le tableau s’est aussitôt détruit, et a pris de la valeur",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "batte-balle",
   "aTrier": true,
   "cree": 1798068006000,
@@ -582,6 +636,26 @@
   "titre": "Le mystère du café et du lait",
   "visuels": [],
   "wow": 8
+ },
+ {
+  "id": "canards-en-mer",
+  "aTrier": true,
+  "cree": 1798240511000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Des canards, des tortues, des castors et des grenouilles.",
+  "texte": "Le 10 janvier 1992, en pleine tempête dans le Pacifique, un cargo perd des conteneurs. L’un d’eux s’ouvre et libère 28 800 jouets de bain : canards jaunes, castors rouges, tortues bleues et grenouilles vertes.\n\nDix mois plus tard, les premiers arrivent en Alaska.\n\nDeux océanographes, Curtis Ebbesmeyer et James Ingraham, comprennent l’intérêt de l’accident. D’habitude, on lâche quelques centaines de bouteilles pour suivre les courants. Là, des milliers de flotteurs identiques partent du même point, le même jour. Ils demandent aux promeneurs de signaler leurs trouvailles et améliorent leurs modèles.\n\n## Le tour du monde\n\nOn en a retrouvé à Hawaï, puis dans l’État de Washington. Certains ont été pris dans les glaces de l’Arctique. En 2007, on en guettait encore sur les plages britanniques, quinze ans après le départ.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><g transform=\"translate(116 92) scale(1.3)\"><path d=\"M-46 4C-50 40 46 44 54 4C40 10 24 4 14-4C-10 8-30 10-46 4z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"-22\" r=\"24\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"-28\" r=\"4.5\" fill=\"#14213d\" /><path d=\"M44-22l22 2-20 10z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M0 140q16-14 32 0t32 0 32 0 32 0 32 0 32 0 32 0 32 0V200H0z\" fill=\"#1f5f8f\" stroke=\"#fffdfb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(40 160) scale(0.4)\"><path d=\"M-46 4C-50 40 46 44 54 4C40 10 24 4 14-4C-10 8-30 10-46 4z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"-22\" r=\"24\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"-28\" r=\"4.5\" fill=\"#14213d\" /><path d=\"M44-22l22 2-20 10z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(205 168) scale(0.45)\"><path d=\"M-46 4C-50 40 46 44 54 4C40 10 24 4 14-4C-10 8-30 10-46 4z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"-22\" r=\"24\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"-28\" r=\"4.5\" fill=\"#14213d\" /><path d=\"M44-22l22 2-20 10z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "28 800 jouets de bain sont tombés à la mer, et la science a dit merci",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "carre-manquant",
@@ -1396,6 +1470,60 @@
   "wow": 9
  },
  {
+  "id": "dernier-sovietique",
+  "aTrier": true,
+  "cree": 1798240505000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M320 60C360 110 360 190 350 260H290C280 190 280 110 320 60z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M290 230l-30 50h30zM350 230l30 50h-30z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300 268l20 70 20-70z\" fill=\"#ffd166\" stroke=\"#e2711d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"320\" cy=\"150\" r=\"16\" fill=\"#2a4fc9\" /><text x=\"40\" y=\"60\" text-anchor=\"start\" font-weight=\"700\" font-size=\"32\">Mai 1991</text><text x=\"40\" y=\"370\" text-anchor=\"start\" font-weight=\"700\">Union soviétique</text></svg>",
+    "texte": "Mai 1991 : il décolle d’Union soviétique."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"320\" cy=\"620\" r=\"340\" fill=\"#2f7fd0\" /><g transform=\"translate(320 150)\"><rect x=\"-30\" y=\"-18\" width=\"60\" height=\"36\" fill=\"#fffdfb\" /><rect x=\"-120\" y=\"-20\" width=\"80\" height=\"40\" fill=\"#2a4fc9\" stroke=\"#ffffff\" stroke-width=\"4\"/><rect x=\"40\" y=\"-20\" width=\"80\" height=\"40\" fill=\"#2a4fc9\" stroke=\"#ffffff\" stroke-width=\"4\"/><path d=\"M-40 0h10M30 0h10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"40\" y=\"60\" text-anchor=\"start\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"32\">Décembre 1991</text><text x=\"320\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"28\">l’URSS n’existe plus</text></svg>",
+    "texte": "Décembre 1991 : le pays disparaît pendant qu’il est là-haut."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"320\" width=\"640\" height=\"80\" fill=\"#e6d3a0\" /><path d=\"M200 130C200 40 440 40 440 130z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 130L300 260M320 130V260M440 130L340 260\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M284 320C284 270 294 256 320 256S356 270 356 320z\" fill=\"#8a93a8\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"40\" y=\"60\" text-anchor=\"start\" font-weight=\"700\" font-size=\"32\">Mars 1992</text><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">311 jours</text></svg>",
+    "texte": "Mars 1992 : il atterrit au Kazakhstan, avec 311 jours de vol."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Sergei_Krikalev"
+   }
+  ],
+  "nul": 6,
+  "origine": "Vu sur un site",
+  "resume": "Le cosmonaute Sergueï Krikaliov, 311 jours de voyage.",
+  "texte": "Le 19 mai 1991, Sergueï Krikaliov décolle pour la station Mir. Il est citoyen de l’Union soviétique, et il doit rester environ cinq mois.\n\nEn bas, tout s’effondre. Le 26 décembre 1991, l’URSS cesse d’exister. La base de lancement se trouve maintenant dans un autre pays, le Kazakhstan. L’argent manque, et son retour est repoussé.\n\nIl redescend enfin le 25 mars 1992, après 311 jours, deux fois plus que prévu. Il était parti soviétique, il revient russe.\n\n## Un voyageur du temps\n\nAu total, il a passé 803 jours dans l’espace. À cause de la vitesse, le temps y passe un tout petit peu moins vite. Il est donc plus jeune d’environ 0,02 seconde que s’il était resté chez lui. Cela ne se voit pas.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0d1730\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"125\" cy=\"250\" r=\"110\" fill=\"#2f7fd0\" /><path d=\"M70 172q30-20 60 0t50 6\" fill=\"none\" stroke=\"#5fb878\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(125 84)\"><rect x=\"-20\" y=\"-12\" width=\"40\" height=\"24\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"-84\" y=\"-14\" width=\"54\" height=\"28\" fill=\"#2a4fc9\" stroke=\"#ffffff\" stroke-width=\"3\"/><rect x=\"30\" y=\"-14\" width=\"54\" height=\"28\" fill=\"#2a4fc9\" stroke=\"#ffffff\" stroke-width=\"3\"/><path d=\"M-30 0h10M20 0h10M-57-14v28M57-14v28\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-20\" r=\"10\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/></g></svg>",
+  "titre": "Parti d’URSS, il est resté si longtemps dans l’espace que son pays a disparu",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "dessin-efface",
+  "aTrier": true,
+  "cree": 1798240519000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Erased_de_Kooning_Drawing"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Le grand maître avait dit oui.",
+  "texte": "En 1953, le jeune artiste Robert Rauschenberg se demande si l’on peut créer une œuvre en effaçant. Effacer un de ses propres dessins ? Trop facile. Il lui faut le dessin d’un artiste reconnu.\n\nIl va donc frapper à la porte de Willem de Kooning, une star de l’époque. De Kooning n’aime pas trop l’idée, mais il la comprend. Il choisit exprès un dessin difficile à effacer, chargé de traits épais.\n\nRauschenberg met plus d’un mois et use toutes sortes de gommes. Il reste une feuille presque blanche, avec quelques traces.\n\n## Et maintenant ?\n\nElle est encadrée au musée d’art moderne de San Francisco, avec son titre : Dessin de De Kooning effacé. On vient de loin pour ne presque rien voir.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><rect x=\"40\" y=\"24\" width=\"130\" height=\"152\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"54\" y=\"38\" width=\"102\" height=\"124\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M66 60C90 50 120 66 140 56M64 84q30 20 50-6\" fill=\"none\" stroke=\"#dfe0e6\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 120q24-20 44 4t34-10M70 142q30-14 66 2\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(176 120) rotate(-40)\"><rect x=\"-34\" y=\"-16\" width=\"68\" height=\"32\" fill=\"#ffb3a0\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-34\" y=\"-16\" width=\"28\" height=\"32\" fill=\"#2a4fc9\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"4\"/></g></svg>",
+  "titre": "Il a passé un mois à effacer le dessin d’un autre, et c’est devenu une œuvre",
+  "visuels": [],
+  "wow": 8
+ },
+ {
   "id": "deux-bombes",
   "aTrier": true,
   "cree": 1798068027000,
@@ -1696,6 +1824,26 @@
   "wow": 10
  },
  {
+  "id": "disque-de-voyager",
+  "aTrier": true,
+  "cree": 1798240500000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Au cas où quelqu’un le trouverait.",
+  "texte": "En 1977, les deux sondes Voyager quittent la Terre avec chacune un disque de cuivre doré. C’est une carte de visite pour d’éventuels extraterrestres, avec un mode d’emploi gravé dessus.\n\nDedans, il y a 116 images, des salutations en 55 langues, le vent, le tonnerre, des rires, des chants de baleines. Et de la musique : Bach, Mozart, des chants du monde entier, et Johnny B. Goode de Chuck Berry, qui a fait débat à l’époque.\n\n## Une minute de pensées\n\nAnn Druyan, qui travaillait sur le disque, a fait enregistrer son activité cérébrale pendant une heure. Compressée, elle tient en une minute. Elle a raconté qu’elle pensait, entre autres, à l’amour.\n\n## Prochain arrêt\n\nDans 40 000 ans environ, Voyager 1 passera à moins de deux années-lumière d’une étoile. Pas pressé.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><g transform=\"translate(125 100) scale(1.05)\"><circle cx=\"0\" cy=\"0\" r=\"70\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"0\" r=\"58\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"0\" r=\"47\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"0\" r=\"36\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#14213d\" /></g></svg>",
+  "titre": "Un disque d’or avec du rock et des baleines voyage au-delà du Système solaire",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "dix-jours-disparus",
   "aTrier": true,
   "cree": 1798216111000,
@@ -1784,6 +1932,40 @@
   "wow": 8
  },
  {
+  "id": "dord-mot-fantome",
+  "aTrier": true,
+  "cree": 1798240515000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"110\" y=\"110\" width=\"420\" height=\"150\" fill=\"#fffdfb\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"320\" y=\"202\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"54\">D or d</text><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">La vraie fiche</text></svg>",
+    "texte": "1931 : la fiche du chimiste. « D ou d » est l’abréviation de densité."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"110\" y=\"110\" width=\"420\" height=\"150\" fill=\"#ffd166\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"320\" y=\"202\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"54\">Dord</text><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">La fiche mal lue</text></svg>",
+    "texte": "On oublie les espaces : les trois morceaux se collent."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"70\" y=\"90\" width=\"500\" height=\"220\" fill=\"#fffdfb\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"100\" y=\"150\" text-anchor=\"start\" font-weight=\"700\" font-size=\"44\">dord</text><text x=\"100\" y=\"205\" text-anchor=\"start\" font-size=\"30\">nom. Physique et chimie :</text><text x=\"100\" y=\"250\" text-anchor=\"start\" font-size=\"30\">densité.</text><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Dictionnaire de 1934, page 771</text></svg>",
+    "texte": "1934 : le mot a droit à sa ligne dans le dictionnaire."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Dord"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "« Dord » : nom, densité.",
+  "texte": "En 1931, le chimiste du dictionnaire Webster envoie une petite fiche : « D or d », c’est-à-dire « D ou d », abréviation de densité. Mais les lettres sont tapées avec des espaces, et quelqu’un croit lire un seul mot : dord.\n\nOn lui trouve une nature, un nom, et même une prononciation. Il est imprimé dans l’édition de 1934, page 771.\n\nLe 28 février 1939, un rédacteur remarque que ce mot n’a aucune origine connue. On enquête, on trouve l’erreur. Il faudra attendre 1947 pour qu’il disparaisse tout à fait des tirages.\n\n## Un petit regret\n\nPlus tard, un responsable du dictionnaire a écrit que c’était presque dommage : pourquoi dord ne voudrait-il pas dire densité ?",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><path d=\"M125 60C100 44 60 44 34 54V160C60 150 100 150 125 166C150 150 190 150 216 160V54C190 44 150 44 125 60z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 60V164\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 76H106M50 94H106M50 112H96\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 92C160 66 196 66 196 92V126L187 118L178 126L169 118L160 126z\" fill=\"#c9d3ee\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"92\" r=\"3.5\" fill=\"#14213d\" /><circle cx=\"185\" cy=\"92\" r=\"3.5\" fill=\"#14213d\" /></svg>",
+  "titre": "Un mot qui n’existe pas a vécu treize ans dans le dictionnaire",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "drapeaux-jumeaux",
   "aTrier": true,
   "cree": 1798216106000,
@@ -1814,6 +1996,36 @@
   "wow": 9
  },
  {
+  "id": "eau-chaude-gele",
+  "aTrier": true,
+  "cree": 1798240508000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M130 120H250L238 290H142z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 170H244L236 284H144z\" fill=\"#ff7657\"/><text x=\"190\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">100 °C</text><path d=\"M390 120H510L498 290H402z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M396 170H504L496 284H404z\" fill=\"#7fc3ff\"/><text x=\"450\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">35 °C</text><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Lequel gèlera en premier ?</text></svg>",
+    "texte": "Deux verres d’eau, un chaud et un froid, dans le même congélateur."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M130 120H250L238 290H142z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 170H244L236 284H144z\" fill=\"#cfe8f7\"/><text x=\"190\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">glace ?</text><path d=\"M390 120H510L498 290H402z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M396 170H504L496 284H404z\" fill=\"#7fc3ff\"/><text x=\"450\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">encore liquide ?</text><path d=\"M150 200l30 30 24-40 24 50\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Parfois…</text></svg>",
+    "texte": "Parfois, c’est le chaud. Personne ne sait dire à coup sûr quand ni pourquoi."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Mpemba_effect"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Un élève a posé la question. Les physiciens se disputent encore.",
+  "texte": "En 1963, en Tanzanie, Erasto Mpemba prépare de la glace en cours de cuisine. Pressé, il met son mélange encore chaud au congélateur. Surprise : il gèle avant celui des autres.\n\nPlus tard, un physicien, Denis Osborne, vient parler dans son lycée. Mpemba lui demande pourquoi l’eau à 100 °C gèle avant l’eau à 35 °C. On se moque de lui. Mais le physicien fait l’essai et obtient le même résultat. Ils publient ensemble un article en 1969.\n\n## Alors, vrai ou faux ?\n\nOn ne sait pas bien. Certaines expériences y arrivent, d’autres non. En 2016, une étude soigneuse n’a trouvé aucune preuve solide. En 2020, une autre a observé un effet du même genre dans un système différent.\n\nTout dépend du récipient, de l’eau, du congélateur, et même de ce que l’on appelle « geler ». Tu peux essayer chez toi, et te disputer aussi.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1f5f8f\"/><g transform=\"translate(-8 8)\"><path d=\"M34 60H112L104 160H42z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M39 92H107L102 154H44z\" fill=\"#ff7657\"/><path d=\"M58 48q-8-10 0-20M86 48q-8-10 0-20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(104 8)\"><path d=\"M34 60H112L104 160H42z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M39 92H107L102 154H44z\" fill=\"#7fc3ff\"/><g transform=\"translate(73 34)\"><g transform='rotate(0)'><path d=\"M0-18V18M-6-12l6 6 6-6M-6 12l6-6 6 6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform='rotate(60)'><path d=\"M0-18V18M-6-12l6 6 6-6M-6 12l6-6 6 6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform='rotate(120)'><path d=\"M0-18V18M-6-12l6 6 6-6M-6 12l6-6 6 6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g></g></svg>",
+  "titre": "L’eau chaude gèle-t-elle plus vite que l’eau froide ?",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "echiquier-grains",
   "aTrier": true,
   "cree": 1798068008000,
@@ -1830,6 +2042,48 @@
   "theme": "Mathématiques",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7b4a21\"/><rect x=\"53\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"28\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"28\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"46\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"46\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"64\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"64\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"82\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"82\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"100\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"100\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"118\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"118\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"53\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"71\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"89\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"107\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"125\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"143\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"161\" y=\"136\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"179\" y=\"136\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"53\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"71\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"89\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"107\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"125\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"143\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><rect x=\"161\" y=\"154\" width=\"18\" height=\"18\" fill=\"#14213d\" /><rect x=\"179\" y=\"154\" width=\"18\" height=\"18\" fill=\"#f3e3c3\" /><circle cx=\"62\" cy=\"37\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"77\" cy=\"34\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"83\" cy=\"40\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"95\" cy=\"35\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"101\" cy=\"41\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"94\" cy=\"43\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"102\" cy=\"33\" r=\"3\" fill=\"#ffffff\" /></svg>",
   "titre": "Du riz doublé sur 64 cases coûterait 950 ans de récoltes mondiales",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "ecrire-comme-un-boeuf",
+  "aTrier": true,
+  "cree": 1798240512000,
+  "enigme": "Dans la Grèce antique, on gravait parfois les textes d’une drôle de façon. Voici une phrase en français écrite de la même manière. Que dit-elle ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"50\" y=\"70\" width=\"540\" height=\"250\" fill=\"#e6d3a0\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"80\" y=\"132\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">ON ÉCRIVAIT COMME</text><g transform=\"translate(640 0) scale(-1 1)\"><text x=\"80\" y=\"208\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">UN BŒUF LABOURE</text></g><text x=\"80\" y=\"284\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">EN FAISANT DEMI-TOUR</text><text x=\"320\" y=\"45\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Que dit cette pierre ?</text></svg>",
+    "texte": "Lis cette inscription."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"50\" y=\"70\" width=\"540\" height=\"250\" fill=\"#e6d3a0\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"80\" y=\"132\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">ON ÉCRIVAIT COMME</text><path d=\"M80 148L540 148M526 140L540 148L526 156\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(640 0) scale(-1 1)\"><text x=\"80\" y=\"208\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">UN BŒUF LABOURE</text></g><path d=\"M540 224L80 224M94 232L80 224L94 216\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"284\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">EN FAISANT DEMI-TOUR</text><path d=\"M80 300L540 300M526 292L540 300L526 308\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"45\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Le trajet de l’œil</text></svg>",
+    "texte": "On lit en faisant demi-tour au bout de chaque ligne."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"50\" y=\"70\" width=\"540\" height=\"250\" fill=\"#e6d3a0\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"80\" y=\"132\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">ON ÉCRIVAIT COMME</text><text x=\"80\" y=\"208\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">UN BŒUF LABOURE</text><text x=\"80\" y=\"284\" text-anchor=\"start\" font-weight=\"700\" font-size=\"38\">EN FAISANT DEMI-TOUR</text><text x=\"320\" y=\"45\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Comme dans un livre</text></svg>",
+    "texte": "La même phrase, remise à l’endroit."
+   }
+  ],
+  "indices": [
+   "Commence en haut à gauche, comme d’habitude.",
+   "Arrivé au bout de la première ligne, ne reviens pas à gauche."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Boustrophedon"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "« On écrivait comme un bœuf laboure, en faisant demi-tour. »",
+  "resume": "Arriveras-tu à lire la phrase entière ?",
+  "texte": "Une ligne va de gauche à droite, la suivante de droite à gauche, avec les lettres retournées comme dans un miroir. L’œil n’a jamais besoin de revenir au début.\n\nCette façon d’écrire s’appelle le boustrophédon. En grec, cela veut dire à peu près « comme le bœuf tourne », car le bœuf qui laboure fait demi-tour au bout du champ. On la trouve sur de très vieilles inscriptions grecques et étrusques.\n\n## Encore plus tordu\n\nSur l’île de Pâques, l’écriture rongorongo change aussi de sens, mais une ligne sur deux est à l’envers. Il faut tourner la tablette à chaque ligne. Personne n’a encore réussi à la déchiffrer.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#a8835a\"/><rect x=\"40\" y=\"30\" width=\"170\" height=\"140\" fill=\"#e6d3a0\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M66 62l7 20 7-20\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 62v20h12\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 62h12v20h-12z\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M132 62l7 20 7-20\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M154 62v20h12\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 96h12v20h-12z\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 96l7 20 7-20\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 96v20h12\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M132 96h12v20h-12z\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M154 96l7 20 7-20\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 130v20h12\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 130h12v20h-12z\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 130l7 20 7-20\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M132 130v20h12\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M154 130h12v20h-12z\" fill=\"none\" stroke=\"#6b4a22\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une vieille pierre et une ligne qui refuse de se lire",
   "visuels": [],
   "wow": 9
  },
@@ -2373,6 +2627,26 @@
   "wow": 7
  },
  {
+  "id": "grenouille-volante",
+  "aTrier": true,
+  "cree": 1798240507000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Andre_Geim"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Et son hamster a signé un article scientifique.",
+  "texte": "Le physicien Andre Geim aime les expériences bizarres. Avec un aimant extrêmement puissant, il a fait flotter une grenouille vivante dans les airs. L’eau de son corps est très faiblement repoussée par les aimants. Il suffit d’un aimant assez fort. La grenouille est repartie en pleine forme.\n\nEn 2000, cela lui vaut un prix Ig Nobel, qui récompense les recherches qui font rire, puis réfléchir.\n\nDix ans plus tard, en 2010, il reçoit le vrai prix Nobel de physique avec Konstantin Novoselov, pour leurs travaux sur le graphène, un matériau d’un seul atome d’épaisseur.\n\n## Le hamster\n\nEn 2001, un de ses articles est cosigné par un certain H.A.M.S. ter Tisha. C’était son hamster.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><g transform=\"translate(125 70)\"><ellipse cx=\"0\" cy=\"10\" rx=\"40\" ry=\"26\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"-18\" cy=\"-16\" r=\"12\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"18\" cy=\"-16\" r=\"12\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"-18\" cy=\"-17\" r=\"5\" fill=\"#14213d\" /><circle cx=\"18\" cy=\"-17\" r=\"5\" fill=\"#14213d\" /><path d=\"M-20 10q20 14 40 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-34 24l-24 18h-14M34 24l24 18h14M-38 2l-24-14M38 2l24-14\" fill=\"none\" stroke=\"#3f9a5a\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M70 190V150C70 118 180 118 180 150V190H152V154C152 144 98 144 98 154V190z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"176\" width=\"28\" height=\"16\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"152\" y=\"176\" width=\"28\" height=\"16\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/></svg>",
+  "titre": "Il a fait flotter une grenouille, puis il a gagné le prix Nobel",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "guerre-38-minutes",
   "aTrier": true,
   "cree": 1798068015000,
@@ -2761,6 +3035,26 @@
   "wow": 9
  },
  {
+  "id": "joyeux-anniversaire-payant",
+  "aTrier": true,
+  "cree": 1798240522000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "C’est pour cela que les films chantaient autre chose.",
+  "texte": "Tout le monde chante cette chanson, mais une entreprise affirmait en posséder les paroles. En public, au cinéma ou à la télévision, il fallait payer. En 2008, elle rapportait environ 5 000 dollars par jour.\n\nBeaucoup de films et de restaurants inventaient donc leur propre chanson d’anniversaire pour éviter la facture.\n\n## La fin du gâteau\n\nEn 2013, la réalisatrice Jennifer Nelson, à qui on a demandé 1 500 dollars pour un documentaire sur la chanson, porte l’affaire en justice. Son équipe retrouve un vieux recueil de 1922 où la chanson figure déjà.\n\nLe 22 septembre 2015, un juge conclut que l’entreprise n’avait jamais eu les droits sur les paroles. Elle a accepté de rembourser 14 millions de dollars.\n\nTu peux donc chanter tranquille.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><g transform=\"translate(125 116) scale(1.3)\"><rect x=\"-60\" y=\"0\" width=\"120\" height=\"56\" fill=\"#f2a6b0\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M-60 14q15 18 30 0t30 0 30 0 30 0V8q0-8-8-8H-52q-8 0-8 8z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-36\" y=\"-34\" width=\"8\" height=\"34\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-32-54q12 14 0 18q-12-4 0-18z\" fill=\"#ffd166\" stroke=\"#e2711d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-4\" y=\"-34\" width=\"8\" height=\"34\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M0-54q12 14 0 18q-12-4 0-18z\" fill=\"#ffd166\" stroke=\"#e2711d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"28\" y=\"-34\" width=\"8\" height=\"34\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M32-54q12 14 0 18q-12-4 0-18z\" fill=\"#ffd166\" stroke=\"#e2711d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Jusqu’en 2015, il fallait payer pour chanter « Happy Birthday » dans un film",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "jus-de-tomate-avion",
   "aTrier": true,
   "cree": 1798216101000,
@@ -2819,6 +3113,52 @@
   "titre": "Aux Canaries, on peut tenir une conversation en sifflant",
   "visuels": [],
   "wow": 9
+ },
+ {
+  "id": "le-faussaire",
+  "aTrier": true,
+  "cree": 1798240521000,
+  "enigme": "En 1945, on arrête le peintre néerlandais Han van Meegeren. On l’accuse d’avoir vendu un tableau de Vermeer, un trésor national, au nazi Hermann Göring. C’est de la collaboration, et il risque très gros. Il se défend : « Ce Vermeer est un faux, c’est moi qui l’ai peint. » Personne ne le croit, le tableau a l’air trop authentique. Comment peut-il le prouver ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"210\" y=\"70\" width=\"220\" height=\"200\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"224\" y=\"84\" width=\"192\" height=\"172\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><g transform=\"translate(320 190) scale(1.6)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2f4f8f\"/></g><path d=\"M296 128C296 104 344 104 344 128z\" fill=\"#ffd166\"/><text x=\"320\" y=\"45\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Un vrai Vermeer ?</text><text x=\"320\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">échangé contre 137 tableaux</text></svg>",
+    "texte": "Un tableau est retrouvé dans une mine de sel, avec le butin de Göring."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(170 250) scale(2.4)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><rect x=\"270\" y=\"60\" width=\"330\" height=\"110\" fill=\"#fffdfb\" rx=\"16\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"435\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">« C’est moi</text><text x=\"435\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">qui l’ai peint ! »</text><g transform=\"translate(480 290) scale(1.8)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/></g><text x=\"560\" y=\"260\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ff7657\" font-size=\"60\">?</text></svg>",
+    "texte": "Le peintre affirme que c’est un faux. On ne le croit pas."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M250 340L320 80L390 340M320 80V340\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"100\" width=\"180\" height=\"170\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M262 220q30-60 60-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(140 270) scale(2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><path d=\"M176 252L262 214\" fill=\"none\" stroke=\"#e9b98c\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(520 280) scale(1.8)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><g transform=\"translate(590 280) scale(1.8)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Juillet 1945</text></svg>",
+    "texte": "On lui donne une toile, des pinceaux et des gardiens."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"210\" y=\"70\" width=\"220\" height=\"200\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"224\" y=\"84\" width=\"192\" height=\"172\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><g transform=\"translate(290 200) scale(1.3)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2f4f8f\"/></g><g transform=\"translate(350 200) scale(1.3)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#e2711d\"/></g><g transform=\"translate(110 270) scale(2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><g transform=\"translate(530 280) scale(1.8)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><path d=\"M516 170l10 12 20-26\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"45\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Décembre 1945</text><text x=\"320\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Coupable, et soulagé</text></svg>",
+    "texte": "Six mois plus tard, un nouveau « Vermeer » est né. Il disait vrai."
+   }
+  ],
+  "indices": [
+   "Aucun papier, aucun témoin. Il ne lui reste que son talent.",
+   "Que ferait un cuisinier accusé de mentir sur sa recette ?"
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Han_van_Meegeren"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Il peint un autre faux Vermeer, sous les yeux des enquêteurs.",
+  "resume": "Sinon, il risquait bien pire.",
+  "texte": "De juillet à décembre 1945, sous surveillance, il peint une nouvelle toile dans le style de Vermeer, Jésus parmi les docteurs. Les enquêteurs doivent l’admettre : il en est capable.\n\nOn abandonne l’accusation de collaboration. Il est jugé pour faux et condamné à un an de prison, en novembre 1947. Il meurt d’une crise cardiaque en décembre, avant de purger sa peine.\n\n## L’échange du siècle\n\nEn échange de son faux, Göring avait donné 137 tableaux volés. Aux yeux d’une partie du public, l’accusé est donc devenu l’homme qui avait roulé un nazi.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7a2f3a\"/><rect x=\"50\" y=\"20\" width=\"110\" height=\"130\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"64\" y=\"34\" width=\"82\" height=\"102\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><g transform=\"translate(105 106) scale(1.2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2f4f8f\"/></g><path d=\"M86 62C86 40 124 40 124 62z\" fill=\"#ffd166\"/><path d=\"M150 176L206 88\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M206 88l14-34-28 22z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"218\" y=\"176\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"50\">?</text></svg>",
+  "titre": "Le faussaire qui devait prouver qu’il était coupable",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "licorne-ecosse",
@@ -3065,6 +3405,26 @@
   "wow": 10
  },
  {
+  "id": "manuscrit-voynich",
+  "aTrier": true,
+  "cree": 1798240517000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Même les briseurs de codes de la guerre ont abandonné.",
+  "texte": "Le manuscrit de Voynich date du début du 15e siècle : la peau dont il est fait a été datée entre 1404 et 1438. On y voit des plantes qui n’existent pas, des cartes du ciel, des femmes dans des bassins verts reliés par des tuyaux. Tout autour court une écriture élégante, dans un alphabet inconnu.\n\nLes meilleurs déchiffreurs du 20e siècle ont essayé. Rien. Presque chaque année, quelqu’un annonce avoir trouvé la solution. Aucune n’a convaincu les autres.\n\n## Les hypothèses\n\nUn code, une langue rare, une langue inventée, ou un canular du Moyen Âge pour impressionner un acheteur fortuné. On ne sait pas.\n\nLe livre est à l’université Yale, qui l’a mis en ligne en entier. Si tu as une idée, n’hésite pas.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f5a3a\"/><path d=\"M125 50C100 34 60 34 26 44V166C60 156 100 156 125 172C150 156 190 156 224 166V44C190 34 150 34 125 50z\" fill=\"#ead9b0\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 50V170\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 146C70 120 82 100 74 76\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"74\" cy=\"70\" r=\"13\" fill=\"#2a4fc9\" /><circle cx=\"74\" cy=\"70\" r=\"5\" fill=\"#ffd166\" /><ellipse cx=\"56\" cy=\"108\" rx=\"15\" ry=\"8\" fill=\"#5fb878\" /><ellipse cx=\"96\" cy=\"118\" rx=\"15\" ry=\"8\" fill=\"#5fb878\" /><path d=\"M140 70q6-14 12 0t-4 10\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157 70q6-14 12 0t-4 10\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 70q6-14 12 0t-4 10\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 70q10 2 6-10t-8 8\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 94v-12q8-6 10 4\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157 94q10 2 6-10t-8 8\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 94q10 2 6-10t-8 8\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 94q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 118v-12q8-6 10 4\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157 118q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 118q6-14 12 0t-4 10\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 118q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 142v-12q8-6 10 4\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157 142l6-12 6 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 142l6-12 6 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 142q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M140 166q10 2 6-10t-8 8\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M157 166q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 166l6-12 6 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 166q0-16 10-10t-2 12\" fill=\"none\" stroke=\"#6b3f1c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Ce livre de 240 pages est écrit dans une langue que personne ne sait lire",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "marathon-1904",
   "aTrier": true,
   "cree": 1798068025000,
@@ -3171,6 +3531,26 @@
   "wow": 10
  },
  {
+  "id": "micro-ondes-chocolat",
+  "aTrier": true,
+  "cree": 1798240506000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Le premier modèle était plus grand que toi.",
+  "texte": "En 1945, Percy Spencer travaille sur des radars militaires chez Raytheon. La légende raconte qu’en passant près d’un appareil en marche, il sent quelque chose de mou dans sa poche : sa barre chocolatée a fondu.\n\nD’autres avaient déjà remarqué cet effet, mais lui se demande pourquoi. Il essaie avec du maïs : premier pop-corn au micro-ondes de l’histoire. Il essaie avec un œuf : il explose au visage d’un collègue.\n\nRaytheon dépose un brevet le 8 octobre 1945.\n\n## Pas vraiment de poche\n\nLe premier four, en 1947, mesurait près de 1,80 mètre et pesait environ 340 kilos. Il coûtait 5 000 dollars.\n\nL’histoire de la friandise est très jolie, mais aucun document de l’époque ne la confirme.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><rect x=\"34\" y=\"50\" width=\"182\" height=\"104\" fill=\"#fffdfb\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"48\" y=\"64\" width=\"112\" height=\"76\" fill=\"#39415a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"188\" cy=\"80\" r=\"10\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/><circle cx=\"188\" cy=\"110\" r=\"10\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M76 88h56v22c0 12-8 6-10 16-3 8-10 6-10-4s-12-6-14 0-12 4-12-6-10-4-10-12z\" fill=\"#6b3f1c\"/><path d=\"M94 88v18M113 88v18\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le micro-ondes est né d’un radar, et peut-être d’une friandise fondue",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "mike-sans-tete",
   "aTrier": true,
   "cree": 1798068037000,
@@ -3189,6 +3569,52 @@
   "titre": "Un poulet a vécu dix-huit mois sans tête",
   "visuels": [],
   "wow": 10
+ },
+ {
+  "id": "monopoly-contre-les-riches",
+  "aTrier": true,
+  "cree": 1798240524000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/The_Landlord%27s_Game"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le message s’est un peu perdu en route.",
+  "texte": "En 1904, l’Américaine Lizzie Magie fait breveter un jeu de société, The Landlord’s Game, le jeu du propriétaire. Son but est politique : montrer comment les loyers enrichissent quelques-uns et ruinent tous les autres.\n\nLe jeu circule, on le copie, on le modifie. Dans les années 1930, un certain Charles Darrow vend une version à l’éditeur Parker Brothers en prétendant l’avoir inventée. Elle s’appelle Monopoly.\n\nEn 1935, l’éditeur rachète aussi le brevet de Lizzie Magie, pour 500 dollars.\n\n## Ironie du sort\n\nUn jeu écrit contre les monopoles s’est donc retrouvé entre les mains d’un seul propriétaire, qui a fait fortune. Comme démonstration, c’est assez réussi.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#5fb878\"/><rect x=\"40\" y=\"20\" width=\"170\" height=\"160\" fill=\"#dff2e4\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"40\" y=\"20\" width=\"34\" height=\"30\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"40\" y=\"150\" width=\"34\" height=\"30\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"74\" y=\"20\" width=\"34\" height=\"30\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"74\" y=\"150\" width=\"34\" height=\"30\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"108\" y=\"20\" width=\"34\" height=\"30\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"108\" y=\"150\" width=\"34\" height=\"30\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"142\" y=\"20\" width=\"34\" height=\"30\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"142\" y=\"150\" width=\"34\" height=\"30\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"176\" y=\"20\" width=\"34\" height=\"30\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"176\" y=\"150\" width=\"34\" height=\"30\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"3\"/><g transform=\"translate(100 112)\"><path d=\"M-22 20V-4L0-24L22-4V20z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(154 112)\"><rect x=\"-14\" y=\"-32\" width=\"28\" height=\"30\" fill=\"#14213d\" /><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" fill=\"#14213d\" /></g></svg>",
+  "titre": "Le Monopoly a été inventé pour dénoncer les propriétaires",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "monsieur-poubelle",
+  "aTrier": true,
+  "cree": 1798240516000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(120 200) scale(1.3)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#5fb878\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M-12 0c-20 30 40 40 24 0-6-14-18-14-24 0z\" fill=\"#fffdfb\"/></g><g transform=\"translate(320 200) scale(1.3)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#7fc3ff\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#7fc3ff\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-18\" y=\"-14\" width=\"36\" height=\"46\" fill=\"#fffdfb\" /><path d=\"M-10 0h20M-10 12h20\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(520 200) scale(1.3)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#ffd166\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M-8-18h16v14l8 10v28h-32v-28l8-10z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"120\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">ce qui pourrit</text><text x=\"320\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">papier, chiffons</text><text x=\"520\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">verre, huîtres</text><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Paris, années 1880</text></svg>",
+    "texte": "Les trois récipients prévus par le préfet Poubelle."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Poubelle"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Il était préfet de la Seine.",
+  "texte": "Eugène Poubelle devient préfet de la Seine en octobre 1883. À l’époque, les Parisiens jettent leurs ordures dans la rue. Il oblige les propriétaires d’immeubles à fournir des récipients avec couvercle.\n\nLes propriétaires râlent, les chiffonniers aussi, qui vivaient de ce que l’on jetait. Les journaux se vengent en donnant son nom à la boîte à ordures. Il y est resté.\n\n## Trois bacs, déjà\n\nLe plus étonnant est que son règlement prévoyait trois récipients :\n\n- un pour ce qui pourrit ;\n- un pour le papier et les chiffons ;\n- un pour le verre, la vaisselle et les coquilles d’huîtres.\n\nLe tri sélectif a donc été inventé avec un siècle d’avance, coquilles d’huîtres comprises.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#dfe3ea\"/><g transform=\"translate(48 112) scale(0.78)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#2f8a4e\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(125 112) scale(0.78)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#2a4fc9\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(202 112) scale(0.78)\"><path d=\"M-40-40H40L32 60H-32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-46\" y=\"-54\" width=\"92\" height=\"16\" fill=\"#e2711d\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/></g></svg>",
+  "titre": "Monsieur Poubelle existait vraiment, et il avait déjà inventé le tri",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "monty-hall",
@@ -3252,6 +3678,46 @@
    }
   ],
   "wow": 10
+ },
+ {
+  "id": "mot-ok",
+  "aTrier": true,
+  "cree": 1798240514000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/OK"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le mot le plus compris du monde est une plaisanterie de 1839.",
+  "texte": "Vers 1838, la mode à Boston est aux abréviations rigolotes de mots mal écrits. « All correct », tout est bon, devient « oll korrect ». Donc O.K.\n\nLa première trace imprimée se trouve dans le Boston Morning Post du 23 mars 1839.\n\nD’autres abréviations du même genre ont disparu en quelques mois. OK a eu de la chance : en 1840, le président Van Buren, né à Kinderhook, était surnommé Old Kinderhook. Ses partisans ont repris les initiales pour leur campagne.\n\nIl a perdu l’élection. Le mot, lui, a gagné la planète.\n\n## L’enquête\n\nPendant longtemps, on a proposé toutes sortes d’origines. C’est le linguiste Allen Walker Read qui a retrouvé la trace dans les vieux journaux, en 1963 et 1964.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><circle cx=\"125\" cy=\"100\" r=\"74\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"70\">OK</text></svg>",
+  "titre": "« OK » vient d’une blague de journalistes avec une faute d’orthographe",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "mot-robot",
+  "aTrier": true,
+  "cree": 1798240513000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/R.U.R."
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Et il veut dire travail forcé.",
+  "texte": "En 1920, l’écrivain tchèque Karel Čapek écrit une pièce, R.U.R., où une usine fabrique des ouvriers artificiels. Il ne sait pas comment les appeler. Son frère Josef, peintre, lui propose « robot ».\n\nEn tchèque, « robota » désigne la corvée, le travail forcé que les paysans devaient à leur seigneur.\n\nLa pièce est jouée en 1921, fait le tour du monde, et le mot avec.\n\n## Spoiler centenaire\n\nDans la pièce, les robots en ont assez de travailler pour les humains et se révoltent. La toute première histoire de robots était donc déjà une histoire de révolte des robots.",
+  "theme": "Langues et mots",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><rect x=\"80\" y=\"56\" width=\"90\" height=\"70\" fill=\"#9aa5bd\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"5\"/><circle cx=\"106\" cy=\"86\" r=\"10\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"144\" cy=\"86\" r=\"10\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M106 110h38M118 104v12M132 104v12\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 56V34\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"28\" r=\"8\" fill=\"#c4342d\" /><rect x=\"70\" y=\"134\" width=\"110\" height=\"60\" fill=\"#7a86a0\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M0 0H250V20Q230 34 210 20T170 20T130 20T90 20T50 20T10 20L0 14z\" fill=\"#c4342d\"/></svg>",
+  "titre": "Le mot « robot » a été inventé pour une pièce de théâtre",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "mouche-trains",
@@ -3569,6 +4035,26 @@
   "wow": 9
  },
  {
+  "id": "nuage-de-rhum",
+  "aTrier": true,
+  "cree": 1798240501000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Sagittarius_B2"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le plus grand bar du coin est à 26 000 années-lumière.",
+  "texte": "Sagittarius B2 est un nuage de gaz et de poussière géant, près du centre de notre galaxie. Il est large de 150 années-lumière et pèse environ trois millions de fois le Soleil.\n\nEn l’étudiant, les astronomes y ont trouvé de l’éthanol, l’alcool que l’on boit. Ils y ont aussi repéré du formiate d’éthyle, une molécule qui participe au goût de la framboise et qui rappelle l’odeur du rhum.\n\n## Peut-on trinquer ?\n\nNon. Le nuage contient aussi beaucoup de molécules toxiques, dont du méthanol. Et les molécules y sont très éparpillées : rien à voir avec un vrai nuage de vapeur.\n\nLa vraie nouvelle est plus belle : des molécules compliquées, liées à la chimie de la vie, se forment toutes seules dans l’espace.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a1748\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><ellipse cx=\"90\" cy=\"90\" rx=\"70\" ry=\"34\" fill=\"#c02f83\" fill-opacity=\".55\"/><ellipse cx=\"150\" cy=\"70\" rx=\"70\" ry=\"36\" fill=\"#7a5ad0\" fill-opacity=\".6\"/><ellipse cx=\"130\" cy=\"112\" rx=\"80\" ry=\"30\" fill=\"#ff7657\" fill-opacity=\".5\"/><path d=\"M92 60h66l-26 40v44h22v8h-58v-8h22v-44z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M104 72h42l-20 28z\" fill=\"#c4342d\"/></svg>",
+  "titre": "Au centre de la galaxie, un nuage contient de l’alcool et un parfum de framboise",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "objet-qui-se-releve",
   "aTrier": true,
   "cree": 1798238303000,
@@ -3645,6 +4131,26 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">À la même échelle</text><path d=\"M30 200L36 197L290 180L310 180L564 197L570 200z\" fill=\"#e8845a\"/><path d=\"M590 200l8-8 8 8z\" fill=\"#14213d\"/><text x=\"300\" y=\"165\" text-anchor=\"middle\">Olympus Mons, 648 km de large</text><text x=\"612\" y=\"184\" text-anchor=\"end\">Everest</text><path d=\"M20 200H620\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"30\" y=\"232\" text-anchor=\"start\">Sa vraie forme : presque une crêpe.</text></svg>"
    }
   ],
+  "wow": 9
+ },
+ {
+  "id": "orage-eternel",
+  "aTrier": true,
+  "cree": 1798240509000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning"
+   }
+  ],
+  "nul": 6,
+  "origine": "Vu sur un site",
+  "resume": "Jusqu’à quarante éclairs par minute.",
+  "texte": "Au Venezuela, là où le fleuve Catatumbo se jette dans le lac Maracaibo, l’orage éclate de 140 à 160 nuits par an. Il dure environ neuf heures et peut produire de 16 à 40 éclairs par minute.\n\nL’air chaud et humide du lac est coincé entre des montagnes, et le mélange explose à la tombée de la nuit.\n\n## La panne\n\nAu début de l’année 2010, plus rien pendant des semaines. Les habitants se sont inquiétés : l’orage était-il mort ? C’était sans doute à cause d’une grande sécheresse. Il est revenu au printemps.\n\nOn le voit de si loin qu’il aurait servi de phare aux marins.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1a2348\"/><ellipse cx=\"80\" cy=\"46\" rx=\"66\" ry=\"28\" fill=\"#5a6580\" /><ellipse cx=\"160\" cy=\"40\" rx=\"76\" ry=\"32\" fill=\"#4a5472\" /><path d=\"M96 66L70 112H92L76 158M170 64L150 104H172L152 158\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"160\" width=\"250\" height=\"40\" fill=\"#24507a\" /><path d=\"M60 176h50M140 184h50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Un orage revient presque une nuit sur deux au même endroit depuis des siècles",
+  "visuels": [],
   "wow": 9
  },
  {
@@ -3810,6 +4316,56 @@
    }
   ],
   "wow": 9
+ },
+ {
+  "id": "pate-a-nettoyer",
+  "aTrier": true,
+  "cree": 1798240525000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#f3e3bd\" /><path d=\"M40 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M120 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M280 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M360 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M440 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M520 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M600 0V400\" fill=\"none\" stroke=\"#e0c890\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"340\" y=\"0\" width=\"300\" height=\"400\" fill=\"#5a5a62\" fill-opacity=\".55\"/><circle cx=\"330\" cy=\"190\" r=\"60\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M410 190L480 190M466 182L480 190L466 198\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">propre, puis plein de suie</text></svg>",
+    "texte": "Années 1930 : on roule la pâte sur le papier peint pour enlever la suie."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(150 210) scale(1.5)\"><rect x=\"-34\" y=\"-26\" width=\"68\" height=\"64\" fill=\"#ffd166\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-38\" y=\"-42\" width=\"76\" height=\"18\" fill=\"#fffdfb\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/></g><g transform=\"translate(490 210) scale(1.5)\"><rect x=\"-34\" y=\"-26\" width=\"68\" height=\"64\" fill=\"#c4342d\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-38\" y=\"-42\" width=\"76\" height=\"18\" fill=\"#fffdfb\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/></g><g transform=\"translate(320 240) scale(1.9)\"><path d=\"M-30 26C-44 0-20-30 4-26C34-30 42 4 28 26z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-8\" cy=\"-4\" r=\"4\" fill=\"#14213d\" /><circle cx=\"10\" cy=\"-4\" r=\"4\" fill=\"#14213d\" /><path d=\"M-10 8q10 10 20 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">La même pâte, en couleurs</text></svg>",
+    "texte": "Années 1950 : une institutrice en fait un jouet."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Play-Doh"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Il a suffi de changer d’avis sur la question.",
+  "texte": "Dans les années 1930, on se chauffe au charbon, et la suie noircit les murs. L’Américain Noah McVicker fabrique donc une pâte molle que l’on roule sur le papier peint pour le nettoyer.\n\nAprès la guerre, on passe au gaz, et les papiers peints deviennent lavables. Plus personne n’a besoin de cette pâte. L’entreprise va mal.\n\nKay Zufall, une institutrice de la famille, a remarqué que ses élèves adorent la modeler. Elle convainc les fabricants d’en faire un jouet, et trouve même le nom, avec son mari : Play-Doh.\n\nVers 1956, le produit de nettoyage entre dans les écoles, en couleurs. Il n’a plus jamais nettoyé quoi que ce soit, bien au contraire.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><g transform=\"translate(62 112) scale(0.95)\"><rect x=\"-34\" y=\"-26\" width=\"68\" height=\"64\" fill=\"#ffd166\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-38\" y=\"-42\" width=\"76\" height=\"18\" fill=\"#fffdfb\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/></g><g transform=\"translate(188 112) scale(0.95)\"><rect x=\"-34\" y=\"-26\" width=\"68\" height=\"64\" fill=\"#c4342d\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-38\" y=\"-42\" width=\"76\" height=\"18\" fill=\"#fffdfb\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"4\"/></g><g transform=\"translate(125 132)\"><path d=\"M-30 26C-44 0-20-30 4-26C34-30 42 4 28 26z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-8\" cy=\"-4\" r=\"4\" fill=\"#14213d\" /><circle cx=\"10\" cy=\"-4\" r=\"4\" fill=\"#14213d\" /><path d=\"M-10 8q10 10 20 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "La pâte à modeler Play-Doh servait à nettoyer le papier peint",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "peintre-ane",
+  "aTrier": true,
+  "cree": 1798240520000,
+  "liens": [
+   {
+    "titre": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Et_le_soleil_s%27endormit_sur_l%27Adriatique"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "L’artiste s’appelait Lolo et travaillait pour des carottes.",
+  "texte": "En 1910, au Salon des indépendants, à Paris, on accroche une toile intitulée « Et le soleil s’endormit sur l’Adriatique ». Elle est signée Joachim-Raphaël Boronali, un peintre italien inconnu.\n\nLe vrai peintre est un âne. L’écrivain Roland Dorgelès, qui voulait se moquer de l’art moderne, a attaché un pinceau à la queue de Lolo, l’âne du patron du cabaret Le Lapin agile, à Montmartre.\n\nBoronali est l’anagramme d’Aliboron, le nom traditionnel de l’âne dans les fables.\n\n## La morale\n\nLe tableau s’est vendu 20 louis d’or, et Dorgelès a donné l’argent à un orphelinat d’artistes. On peut encore voir la toile à Milly-la-Forêt, dans l’Essonne. Elle est plutôt jolie.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><rect x=\"128\" y=\"30\" width=\"106\" height=\"90\" fill=\"#c98f35\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"142\" y=\"44\" width=\"78\" height=\"62\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"145\" y=\"47\" width=\"72\" height=\"28\" fill=\"#e2711d\" /><rect x=\"145\" y=\"75\" width=\"72\" height=\"28\" fill=\"#2a4fc9\" /><circle cx=\"182\" cy=\"72\" r=\"10\" fill=\"#ffd166\" /><g transform=\"translate(70 104) scale(1.05)\"><path d=\"M-30 60C-36 20-30-10-14-26L-26-78L-8-72L2-34H14L30-72L46-74L32-24C44-8 46 30 38 54C30 72-22 76-30 60z\" fill=\"#8a93a8\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"4\" cy=\"54\" rx=\"30\" ry=\"20\" fill=\"#d5dbe6\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"-8\" cy=\"2\" r=\"5\" fill=\"#14213d\" /><circle cx=\"26\" cy=\"2\" r=\"5\" fill=\"#14213d\" /><circle cx=\"-6\" cy=\"52\" r=\"3.5\" fill=\"#14213d\" /><circle cx=\"14\" cy=\"52\" r=\"3.5\" fill=\"#14213d\" /></g></svg>",
+  "titre": "Le tableau exposé à Paris avait été peint par la queue d’un âne",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "petit-fils-president",
@@ -4119,6 +4675,26 @@
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 270\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"20\" fill=\"#14213d\"><rect width=\"640\" height=\"270\" fill=\"#fff\"/><text x=\"30\" y=\"38\" text-anchor=\"start\" font-weight=\"700\">Épaisseur de la feuille</text><text x=\"30\" y=\"84\" text-anchor=\"start\">10 plis</text><text x=\"230\" y=\"84\" text-anchor=\"start\" font-weight=\"700\">10 cm</text><text x=\"420\" y=\"84\" text-anchor=\"start\">une main</text><text x=\"30\" y=\"126\" text-anchor=\"start\">20 plis</text><text x=\"230\" y=\"126\" text-anchor=\"start\" font-weight=\"700\">105 m</text><text x=\"420\" y=\"126\" text-anchor=\"start\">un immeuble</text><text x=\"30\" y=\"168\" text-anchor=\"start\">26 plis</text><text x=\"230\" y=\"168\" text-anchor=\"start\" font-weight=\"700\">6,7 km</text><text x=\"420\" y=\"168\" text-anchor=\"start\">une montagne</text><text x=\"30\" y=\"210\" text-anchor=\"start\">30 plis</text><text x=\"230\" y=\"210\" text-anchor=\"start\" font-weight=\"700\">107 km</text><text x=\"420\" y=\"210\" text-anchor=\"start\">l’espace</text><text x=\"30\" y=\"252\" text-anchor=\"start\">42 plis</text><text x=\"230\" y=\"252\" text-anchor=\"start\" font-weight=\"700\">439 805 km</text><text x=\"420\" y=\"252\" text-anchor=\"start\">après la Lune</text></svg>"
    }
   ],
+  "wow": 10
+ },
+ {
+  "id": "pluie-de-verre",
+  "aTrier": true,
+  "cree": 1798240503000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/HD_189733_b"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "De loin, elle ressemble à un océan.",
+  "texte": "HD 189733 b est à 64,5 années-lumière d’ici. Vue de loin, elle est d’un bleu profond magnifique. On a envie d’y aller.\n\nMauvaise idée. Ce bleu ne vient pas d’un océan, mais de la façon dont son atmosphère disperse la lumière. Il y fait environ 900 °C. Les vents atteignent 8 700 kilomètres par heure, sept fois la vitesse du son sur Terre.\n\nEt il y pleut. Pas de l’eau : du verre fondu. Avec un vent pareil, les gouttes ne tombent pas, elles filent sur le côté.\n\n## Comment sait-on tout cela ?\n\nOn ne voit pas la surface. On étudie la lumière de l’étoile quand la planète passe devant ou derrière. Le reste est déduit par calcul, donc ce bulletin météo peut encore changer.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0d1730\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"125\" cy=\"104\" r=\"68\" fill=\"#1f56c9\" /><path d=\"M62 82Q125 66 188 82M57 104Q125 92 193 104M62 128Q125 118 188 128\" fill=\"none\" stroke=\"#5f95ff\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 66l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M120 60l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 92l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 112l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 136l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 150l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 118l26-6\" fill=\"none\" stroke=\"#dff2fb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Sur cette jolie planète bleue, il pleut du verre, à l’horizontale",
+  "visuels": [],
   "wow": 10
  },
  {
@@ -4931,6 +5507,36 @@
   "wow": 8
  },
  {
+  "id": "signal-wow",
+  "aTrier": true,
+  "cree": 1798240502000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"80\" y=\"20\" width=\"480\" height=\"360\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"184\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"406\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"221\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">6</text><text x=\"295\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"110\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"184\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"258\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">E</text><text x=\"295\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"332\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"480\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"184\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"221\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">Q</text><text x=\"295\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"332\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"406\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"480\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"147\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"258\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">U</text><text x=\"295\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"332\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"517\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"221\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">J</text><text x=\"406\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"517\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"147\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"258\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">5</text><text x=\"295\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"369\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"443\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"480\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"221\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"295\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"332\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"406\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text></svg>",
+    "texte": "La feuille imprimée : du bruit, et une colonne étrange."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"80\" y=\"20\" width=\"480\" height=\"360\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"184\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"406\" y=\"60\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"221\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"98\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">6</text><text x=\"295\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"98\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"110\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"184\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"258\" y=\"136\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">E</text><text x=\"295\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"332\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"480\" y=\"136\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"184\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"221\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"174\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">Q</text><text x=\"295\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"332\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"369\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"406\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"480\" y=\"174\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"147\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"258\" y=\"212\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">U</text><text x=\"295\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"332\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"517\" y=\"212\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"221\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"258\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">J</text><text x=\"406\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"443\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"517\" y=\"250\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"147\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"258\" y=\"288\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"24\">5</text><text x=\"295\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"288\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"110\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"369\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"406\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"443\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">2</text><text x=\"480\" y=\"326\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"221\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"295\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><text x=\"332\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">3</text><text x=\"406\" y=\"364\" text-anchor=\"middle\" fill=\"#14213d\" font-size=\"24\">1</text><rect x=\"238\" y=\"70\" width=\"40\" height=\"232\" fill=\"none\" rx=\"18\" stroke=\"#c4342d\" stroke-width=\"5\"/><rect x=\"288\" y=\"166\" width=\"206\" height=\"66\" fill=\"#fffdfb\" /><text x=\"300\" y=\"220\" text-anchor=\"start\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"70\">Wow!</text></svg>",
+    "texte": "6EQUJ5 : le signal grimpe, puis retombe. Dans la marge, un mot."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Wow!_signal"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Jamais réentendu, jamais expliqué.",
+  "texte": "Le 15 août 1977, le radiotélescope Big Ear, dans l’Ohio, écoute le ciel. Quelques jours plus tard, Jerry Ehman relit les pages imprimées par l’ordinateur. Au milieu de petits chiffres sans intérêt, une colonne attire son œil : 6EQUJ5. Il l’entoure en rouge et écrit « Wow! » dans la marge.\n\nCe n’est pas un message. Ces caractères indiquent la puissance du signal, seconde après seconde : il monte, puis redescend, exactement comme si quelque chose passait devant l’antenne. Il a duré 72 secondes, soit tout le temps pendant lequel l’appareil pouvait voir ce point du ciel.\n\n## Et depuis ?\n\nRien. On a écouté au même endroit, encore et encore. On a proposé des débris, des comètes, un rare phénomène naturel. Aucune explication n’est confirmée.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#24407a\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><path d=\"M60 150C40 100 80 50 140 56z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 102l40-14\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"140\" cy=\"87\" r=\"7\" fill=\"#ff7657\" /><path d=\"M84 146l-16 44h60l-20-50z\" fill=\"#8a93a8\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 60q14 8 12 26M178 44q24 14 20 48M196 28q34 20 28 70\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "72 secondes de signal venues de l’espace, et une annotation : « Wow! »",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "singes-shakespeare",
   "aTrier": true,
   "cree": 1798216117000,
@@ -5099,6 +5705,26 @@
   "titre": "Le taxi le plus célèbre des mathématiques porte le numéro 1729",
   "visuels": [],
   "wow": 8
+ },
+ {
+  "id": "tombe-pringles",
+  "aTrier": true,
+  "cree": 1798240526000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Fredric_J._Baur"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "En partie seulement. Goût original.",
+  "texte": "Fredric Baur était chimiste. Il a mis au point le tube en carton qui empêche les chips de se casser, et il en était très fier. Il a demandé que ses cendres y soient placées.\n\nÀ sa mort, en 2008, ses enfants tiennent parole. Son fils a raconté qu’ils avaient acheté la boîte en chemin, et qu’ils avaient discuté du goût à choisir.\n\nIls ont pris l’original.\n\nUne partie de ses cendres repose donc dans une boîte de Pringles, dans sa tombe de l’Ohio, à côté d’une urne plus classique.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f5a3a\"/><rect x=\"0\" y=\"160\" width=\"250\" height=\"40\" fill=\"#1f3f28\" /><path d=\"M44 164V84C44 44 124 44 124 84V164z\" fill=\"#9aa5bd\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 86H98M84 72V112\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"152\" y=\"64\" width=\"56\" height=\"100\" fill=\"#c4342d\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><ellipse cx=\"180\" cy=\"64\" rx=\"28\" ry=\"9\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><ellipse cx=\"180\" cy=\"116\" rx=\"20\" ry=\"13\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></svg>",
+  "titre": "L’inventeur de la boîte Pringles y a été enterré",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "tour-eiffel-vendue",
@@ -5383,6 +6009,32 @@
   "wow": 8
  },
  {
+  "id": "trou-de-kola",
+  "aTrier": true,
+  "cree": 1798240510000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"60\" fill=\"#8fc7e8\" /><rect x=\"0\" y=\"60\" width=\"640\" height=\"340\" fill=\"#8a5a2b\" /><rect x=\"312\" y=\"60\" width=\"16\" height=\"300\" fill=\"#0d1220\" /><path d=\"M340 68H370\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"382\" y=\"77.085\" text-anchor=\"start\" font-weight=\"700\" fill=\"#ffffff\">tour Eiffel : 330 m</text><path d=\"M340 277H370\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"382\" y=\"285.825\" text-anchor=\"start\" font-weight=\"700\" fill=\"#ffffff\">Everest : 8 849 m</text><path d=\"M340 360H370\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"382\" y=\"369.419\" text-anchor=\"start\" font-weight=\"700\" fill=\"#ffffff\">fond : 12 262 m</text><text x=\"40\" y=\"200\" text-anchor=\"start\" font-weight=\"700\" fill=\"#ffffff\">23 cm</text><text x=\"40\" y=\"230\" text-anchor=\"start\" fill=\"#ffffff\">de large</text><path d=\"M140 196L300 196M286 188L300 196L286 204\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Le trou de Kola à l’échelle, en profondeur."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Douze kilomètres de profondeur, et un simple couvercle rouillé.",
+  "texte": "En 1970, dans le grand nord russe, les Soviétiques commencent à creuser. Sans chercher de pétrole : juste pour voir. En 1989, le forage de Kola atteint 12 262 mètres. L’Everest y disparaîtrait.\n\nLe trou ne mesure que 23 centimètres de large.\n\n## Pourquoi s’arrêter ?\n\nÀ cette profondeur, il faisait 180 °C, bien plus que prévu. La roche se comportait presque comme de la pâte et refermait le trou. Puis l’argent a manqué, et le chantier s’est arrêté dans les années 1990.\n\n## À quel point est-ce profond ?\n\nÀ peine un tiers de l’épaisseur de la croûte à cet endroit. Par rapport au centre de la Terre, c’est 0,2 % du chemin. Si la Terre était une pomme, on aurait à peine entamé la peau.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8a5a2b\"/><rect x=\"0\" y=\"0\" width=\"250\" height=\"50\" fill=\"#8fc7e8\" /><rect x=\"0\" y=\"90\" width=\"250\" height=\"40\" fill=\"#7a4a20\" /><rect x=\"0\" y=\"150\" width=\"250\" height=\"50\" fill=\"#c4502f\" /><rect x=\"118\" y=\"50\" width=\"14\" height=\"140\" fill=\"#0d1220\" /><path d=\"M96 50L125 6L154 50\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 34H144\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"125\" cy=\"192\" rx=\"20\" ry=\"10\" fill=\"#ffd166\" /></svg>",
+  "titre": "Le trou le plus profond du monde est plus étroit qu’une assiette",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "une-boule-en-deux",
   "aTrier": true,
   "cree": 1798238300000,
@@ -5483,6 +6135,26 @@
   "theme": "Humanité",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2914a\"/><circle cx=\"206\" cy=\"34\" r=\"22\" fill=\"#ffd166\" /><path d=\"M0 200V92Q70 54 125 78T250 82V200z\" fill=\"#a8541f\"/><rect x=\"56\" y=\"112\" width=\"138\" height=\"60\" fill=\"#f3d9a8\" rx=\"18\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"72\" y=\"142\" width=\"44\" height=\"18\" fill=\"#2a4fc9\" rx=\"4\"/><rect x=\"72\" y=\"130\" width=\"14\" height=\"14\" fill=\"#fffdfb\" /><path d=\"M160 172v-34h22v34z\" fill=\"#8a5a2b\"/><circle cx=\"138\" cy=\"126\" r=\"7\" fill=\"#ffd166\" /><path d=\"M125 78V40\" fill=\"none\" stroke=\"#8a93a8\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "titre": "Une ville où l’on creuse sa maison et où l’on joue au golf la nuit",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "voiture-dans-l-espace",
+  "aTrier": true,
+  "cree": 1798240504000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Elon_Musk%27s_Tesla_Roadster"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "On l’a même prise pour un astéroïde.",
+  "texte": "Le 6 février 2018, SpaceX teste sa grosse fusée Falcon Heavy. Pour un premier essai, on met d’habitude un bloc de béton. Elon Musk choisit sa propre Tesla rouge.\n\nAu volant, un mannequin en combinaison spatiale : Starman. L’autoradio était réglé pour jouer Space Oddity de David Bowie en boucle. Dans le vide, personne ne l’entend.\n\nLa voiture suit une orbite allongée qui va plus loin que celle de Mars. En octobre 2020, elle est passée à 8 millions de kilomètres de la planète.\n\n## La méprise\n\nDébut 2025, un astronome amateur repère un nouvel objet dans d’anciennes images. On l’enregistre comme astéroïde sous le nom de 2018 CN41. Dix-huit heures plus tard, on se rend compte que c’est la voiture, et on efface le nom.",
+  "theme": "Espace",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"214\" cy=\"60\" r=\"26\" fill=\"#ff7657\" /><circle cx=\"206\" cy=\"54\" r=\"6\" fill=\"#c9502f\" /><circle cx=\"222\" cy=\"68\" r=\"4\" fill=\"#c9502f\" /><g transform=\"translate(108 112) rotate(-10) scale(0.95)\"><path d=\"M-90 14C-92-4-70-12-44-14L-14-34H20L44-14C70-12 92-4 90 14L82 22H-82z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-12-16L-4-28H14L30-14z\" fill=\"#bfe3f5\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-52\" cy=\"20\" r=\"16\" fill=\"#14213d\" /><circle cx=\"52\" cy=\"20\" r=\"16\" fill=\"#14213d\" /><circle cx=\"-52\" cy=\"20\" r=\"6\" fill=\"#9aa5bd\" /><circle cx=\"52\" cy=\"20\" r=\"6\" fill=\"#9aa5bd\" /><circle cx=\"8\" cy=\"-36\" r=\"13\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M4-38h12\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Une voiture décapotable tourne autour du Soleil, avec un mannequin au volant",
   "visuels": [],
   "wow": 9
  },
