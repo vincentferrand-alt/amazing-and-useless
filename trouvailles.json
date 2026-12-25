@@ -285,6 +285,32 @@
   "wow": 9
  },
  {
+  "id": "baleine-52-hertz",
+  "aTrier": true,
+  "cree": 1798239414000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M210 110q100.0 54 200.0 0q100.0 -54 200.0 0\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"20\" y=\"118\" text-anchor=\"start\" font-size=\"24\">rorqual, 20 Hz</text><path d=\"M210 210q50.0 54 100.0 0q50.0 -54 100.0 0q50.0 54 100.0 0q50.0 -54 100.0 0\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"20\" y=\"218\" text-anchor=\"start\" font-size=\"24\">bleue, 39 Hz</text><path d=\"M210 310q40.0 54 80.0 0q40.0 -54 80.0 0q40.0 54 80.0 0q40.0 -54 80.0 0q40.0 54 80.0 0\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"20\" y=\"318\" text-anchor=\"start\" font-size=\"24\">elle, 52 Hz</text><text x=\"320\" y=\"40\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Trois chants, à la même échelle</text></svg>",
+    "texte": "Plus la courbe est serrée, plus le son est aigu."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/52-hertz_whale"
+   }
+  ],
+  "nul": 5,
+  "origine": "Vu sur un site",
+  "resume": "On l’entend depuis 1989. Personne ne l’a jamais vue avec certitude.",
+  "texte": "En 1989, des micros sous-marins captent un chant étrange dans le Pacifique. Il ressemble à celui d’une baleine, mais à 52 hertz. Les baleines bleues chantent entre 10 et 39 hertz, les rorquals communs vers 20.\n\nOn l’a surnommée la baleine la plus seule du monde. On l’a suivie à l’oreille année après année, grâce aux micros que la marine américaine utilisait pour écouter les sous-marins.\n\n## Vraiment seule ?\n\nPeut-être pas. Les autres baleines peuvent sans doute l’entendre. Elle pourrait être le petit d’une baleine bleue et d’un rorqual. Depuis 2010, on a même repéré un deuxième chant du même genre, ailleurs.\n\nAvec le temps, sa voix est devenue un peu plus grave, autour de 50 hertz. Elle mue.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#12305a\"/><g transform=\"translate(134 118) scale(0.85)\"><path d=\"M-90 0C-80-50 40-56 84-10C70 30-50 44-90 0z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-86-4C-110-10-124-34-132-26C-128-10-130 6-136 18C-120 20-104 10-88 6z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84-8C50 8 0 14-30 26\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"-14\" r=\"4\" fill=\"#ffffff\" /></g><path d=\"M176 60v-24l22-6v24\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"60\" r=\"8\" fill=\"#ffd166\" /><circle cx=\"192\" cy=\"54\" r=\"8\" fill=\"#ffd166\" /><path d=\"M212 84v-22l16-4v22\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"207\" cy=\"84\" r=\"6\" fill=\"#ffd166\" /><circle cx=\"223\" cy=\"80\" r=\"6\" fill=\"#ffd166\" /></svg>",
+  "titre": "La baleine qui chante trop haut pour les autres",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "banane-radioactive",
   "aTrier": true,
   "cree": 1798068048000,
@@ -365,6 +391,40 @@
   "titre": "L’énigme de la batte et de la balle",
   "visuels": [],
   "wow": 7
+ },
+ {
+  "id": "bir-tawil",
+  "aTrier": true,
+  "cree": 1798239402000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#f3e3bd\" /><rect x=\"520\" y=\"0\" width=\"120\" height=\"400\" fill=\"#7fc3ff\" /><path d=\"M330 200L520 200V80L460 110z\" fill=\"#e6d3a0\"/><path d=\"M170 200H330L290 250H200z\" fill=\"#e6d3a0\"/><path d=\"M0 200H520\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 200H170L200 250H290L330 200L460 110L520 80\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"12 10\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Égypte</text><text x=\"100\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Soudan</text><text x=\"245\" y=\"235\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"40\">?</text><text x=\"440\" y=\"178\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">Halaïb</text><text x=\"578\" y=\"220\" text-anchor=\"middle\" font-size=\"24\">mer</text><text x=\"320\" y=\"372\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">Rouge : 1899. Vert : 1902.</text></svg>",
+    "texte": "Deux tracés de frontière : une ligne droite de 1899 et une ligne sinueuse de 1902."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#f3e3bd\" /><rect x=\"520\" y=\"0\" width=\"120\" height=\"400\" fill=\"#7fc3ff\" /><path d=\"M330 200L520 200V80L460 110z\" fill=\"#ff7657\"/><path d=\"M170 200H330L290 250H200z\" fill=\"#fffdfb\"/><path d=\"M0 200H520\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Égypte</text><text x=\"100\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Soudan</text><text x=\"245\" y=\"235\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"40\">?</text><text x=\"440\" y=\"178\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">Halaïb</text><text x=\"578\" y=\"220\" text-anchor=\"middle\" font-size=\"24\">mer</text><text x=\"320\" y=\"372\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">La version de l’Égypte</text></svg>",
+    "texte": "L’Égypte choisit la ligne droite. Halaïb est à elle, pas Bir Tawil."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"#f3e3bd\" /><rect x=\"520\" y=\"0\" width=\"120\" height=\"400\" fill=\"#7fc3ff\" /><path d=\"M330 200L520 200V80L460 110z\" fill=\"#5fb878\"/><path d=\"M170 200H330L290 250H200z\" fill=\"#fffdfb\"/><path d=\"M0 200H170L200 250H290L330 200L460 110L520 80\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Égypte</text><text x=\"100\" y=\"330\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"32\">Soudan</text><text x=\"245\" y=\"235\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"40\">?</text><text x=\"440\" y=\"178\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">Halaïb</text><text x=\"578\" y=\"220\" text-anchor=\"middle\" font-size=\"24\">mer</text><text x=\"320\" y=\"372\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">La version du Soudan</text></svg>",
+    "texte": "Le Soudan choisit la ligne sinueuse. Halaïb est à lui, pas Bir Tawil."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Bir_Tawil"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Deux voisins se le renvoient poliment.",
+  "texte": "D’habitude, les pays se battent pour des terres. Entre l’Égypte et le Soudan, il existe un territoire d’environ 2 060 kilomètres carrés que chacun attribue à l’autre : Bir Tawil. C’est vingt fois la surface de Paris.\n\n## Pourquoi ?\n\nÀ cause de deux lignes. En 1899, on trace une frontière toute droite. En 1902, on en dessine une autre, plus sinueuse. La première donne à l’Égypte une région bien plus intéressante au bord de la mer, le triangle de Halaïb. La seconde la donne au Soudan.\n\nChaque pays choisit la ligne qui lui donne Halaïb. Or, les deux lignes se croisent : celui qui prend Halaïb doit abandonner Bir Tawil. Réclamer les deux reviendrait à se contredire.\n\nRésultat : un morceau de sable et de rochers, sans mer et sans village permanent, qui n’appartient à personne.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e6b35a\"/><circle cx=\"200\" cy=\"44\" r=\"24\" fill=\"#ffffff\" /><path d=\"M0 200V130Q60 90 130 128T250 116V200z\" fill=\"#c98f35\"/><path d=\"M125 130V60\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"84\" y=\"48\" width=\"82\" height=\"40\" fill=\"#fffdfb\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"125\" y=\"78\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"32\">?</text></svg>",
+  "titre": "Le bout de désert dont aucun pays ne veut",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "bluetooth-viking",
@@ -772,6 +832,52 @@
   "wow": 9
  },
  {
+  "id": "cheval-qui-compte",
+  "aTrier": true,
+  "cree": 1798239416000,
+  "enigme": "À Berlin, vers 1904, un cheval nommé Hans répond à des calculs en tapant du sabot. Combien font 3 + 4 ? Sept coups. Son maître ne triche pas, et Hans réussit même quand quelqu’un d’autre pose la question. Mais il échoue presque toujours dans deux cas : s’il ne voit pas la personne, ou si la personne ne connaît pas la réponse. Comment fait-il ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#c9d3ee\" /><g transform=\"translate(170 250) scale(1.5)\"><path d=\"M-34 70C-40 20-30-20-10-44L-14-66L6-54C30-46 54-12 62 14C62 28 44 32 34 22C20 14 12 16 10 28C10 44 20 56 24 70z\" fill=\"#9a6636\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10-46C-34-26-42 10-40 60\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-18\" r=\"4.5\" fill=\"#14213d\" /></g><path d=\"M205 352v-18\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(480 280) scale(1.9)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">3 + 4 = ?</text><text x=\"170\" y=\"385\" text-anchor=\"middle\" font-size=\"24\">toc, toc, toc…</text></svg>",
+    "texte": "« 3 + 4 ? » Hans commence à taper."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#c9d3ee\" /><g transform=\"translate(170 250) scale(1.5)\"><path d=\"M-34 70C-40 20-30-20-10-44L-14-66L6-54C30-46 54-12 62 14C62 28 44 32 34 22C20 14 12 16 10 28C10 44 20 56 24 70z\" fill=\"#9a6636\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10-46C-34-26-42 10-40 60\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-18\" r=\"4.5\" fill=\"#14213d\" /></g><path d=\"M205 352v-18\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(480 280) scale(1.9)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><rect x=\"318\" y=\"90\" width=\"22\" height=\"270\" fill=\"#8a5a2b\" /><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">6 % de réussite</text><text x=\"170\" y=\"385\" text-anchor=\"middle\" font-size=\"24\">toc, toc… ?</text></svg>",
+    "texte": "Si une planche cache la personne, il se trompe presque toujours."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#c9d3ee\" /><g transform=\"translate(170 250) scale(1.5)\"><path d=\"M-34 70C-40 20-30-20-10-44L-14-66L6-54C30-46 54-12 62 14C62 28 44 32 34 22C20 14 12 16 10 28C10 44 20 56 24 70z\" fill=\"#9a6636\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10-46C-34-26-42 10-40 60\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-18\" r=\"4.5\" fill=\"#14213d\" /></g><path d=\"M205 352v-18\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(480 280) scale(1.9)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><path d=\"M430 180l-18-12M430 210h-22M530 180l18-12M530 210h22\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Elle attend…</text><text x=\"170\" y=\"385\" text-anchor=\"middle\" font-size=\"24\">4, 5, 6…</text></svg>",
+    "texte": "Pendant que Hans tape, la personne est tendue."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#c9d3ee\" /><g transform=\"translate(170 250) scale(1.5)\"><path d=\"M-34 70C-40 20-30-20-10-44L-14-66L6-54C30-46 54-12 62 14C62 28 44 32 34 22C20 14 12 16 10 28C10 44 20 56 24 70z\" fill=\"#9a6636\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10-46C-34-26-42 10-40 60\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-18\" r=\"4.5\" fill=\"#14213d\" /></g><path d=\"M205 352v-18\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(480 280) scale(1.9)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><path d=\"M430 200q-14-8 0-16M530 200q14-8 0-16\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M470 216q10 10 20 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Elle se relâche</text><text x=\"170\" y=\"385\" text-anchor=\"middle\" font-size=\"24\">… 7 !</text></svg>",
+    "texte": "Au septième coup, elle se détend. Hans s’arrête."
+   }
+  ],
+  "indices": [
+   "Le cheval ne connaît pas la réponse. Quelqu’un d’autre, si.",
+   "Que fait ton visage quand le cheval arrive au bon nombre ?"
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "reponse": "Il lit le corps de la personne : quand elle se détend, il s’arrête de taper.",
+  "resume": "Une commission de savants n’a trouvé aucune tricherie.",
+  "texte": "Hans ne savait pas compter. Il savait observer.\n\nLe psychologue Oskar Pfungst a tout compris. La personne qui attend le bon nombre se crispe un peu, sans s’en rendre compte. Au bon coup de sabot, elle se relâche. Hans voyait ce minuscule changement et arrêtait de taper.\n\nQuand il voyait une personne qui connaissait la réponse, il avait juste 89 fois sur 100. Quand il ne la voyait pas : 6 fois sur 100.\n\n## Même en le sachant\n\nPfungst a essayé de ne plus donner de signal. C’est très difficile. Depuis, on parle de « l’effet Hans le Malin », et les scientifiques font en sorte que la personne qui mène un test ne connaisse pas la bonne réponse.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ffd166\"/><g transform=\"translate(80 108) scale(1.1)\"><path d=\"M-34 70C-40 20-30-20-10-44L-14-66L6-54C30-46 54-12 62 14C62 28 44 32 34 22C20 14 12 16 10 28C10 44 20 56 24 70z\" fill=\"#9a6636\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-10-46C-34-26-42 10-40 60\" fill=\"none\" stroke=\"#4a2f1a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-18\" r=\"4.5\" fill=\"#14213d\" /></g><text x=\"196\" y=\"86\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"38\">3+4</text><text x=\"196\" y=\"130\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#c4342d\" font-size=\"38\">= ?</text></svg>",
+  "titre": "Hans, le cheval qui savait faire des additions",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "chute-10160-metres",
   "aTrier": true,
   "cree": 1798068029000,
@@ -792,6 +898,36 @@
   "theme": "Humanité",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><path d=\"M30 60a22 22 0 0 1 30-20 28 28 0 0 1 50 4 20 20 0 0 1 14 26H34z\" fill=\"#fff\"/><path d=\"M160 96a16 16 0 0 1 24-14 20 20 0 0 1 36 6 14 14 0 0 1 6 18h-62z\" fill=\"#fff\"/><circle cx=\"140\" cy=\"68\" r=\"11\" fill=\"#14213d\" /><path d=\"M138 80l-8 34M136 88l-26-12M136 88l24-16M130 114l-18 20M130 114l14 24\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 200l60-40 50 22 60-34 80 40v12z\" fill=\"#fff\"/><path d=\"M30 176l12-32 12 32z\" fill=\"#1c5c33\"/><path d=\"M184 176l12-32 12 32z\" fill=\"#1c5c33\"/><path d=\"M206 176l12-32 12 32z\" fill=\"#1c5c33\"/></svg>",
   "titre": "Elle est tombée de 10 160 mètres sans parachute, et elle a survécu",
+  "visuels": [],
+  "wow": 10
+ },
+ {
+  "id": "cigales-17-ans",
+  "aTrier": true,
+  "cree": 1798239408000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"320\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Cycle de 12 ans</text><path d=\"M40.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M49.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M67.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M77.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"77.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M86.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M95.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M105.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M114.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"114.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M123.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M133.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M151.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"151.6\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><circle cx=\"151.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><circle cx=\"151.6\" cy=\"170\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><circle cx=\"151.6\" cy=\"250\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><path d=\"M160.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M179.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M188.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"188.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M198.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M207.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M216.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M226.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"226\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M235.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M244.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M253.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M263.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"263.2\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><circle cx=\"263.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><circle cx=\"263.2\" cy=\"170\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><circle cx=\"263.2\" cy=\"250\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><path d=\"M272.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M281.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M291.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"300.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M309.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M319.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M328.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M337.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"337.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M346.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M356.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M365.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M374.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"374.8\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><circle cx=\"374.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><circle cx=\"374.8\" cy=\"170\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><circle cx=\"374.8\" cy=\"250\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><path d=\"M384.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M393.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M402.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M412.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"412\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M421.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M430.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M439.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M449.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"449.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M458.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M467.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M477.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M486.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"486.4\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><circle cx=\"486.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><circle cx=\"486.4\" cy=\"170\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><circle cx=\"486.4\" cy=\"250\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><path d=\"M495.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M505.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M514.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M523.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"523.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M532.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M542.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M551.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M560.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"560.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M570.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M579.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M588.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M598.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"598\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><circle cx=\"598\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><circle cx=\"598\" cy=\"170\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><circle cx=\"598\" cy=\"250\" r=\"20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"5\"/><path d=\"M40 210H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"110\" r=\"11\" fill=\"#ff7657\" /><text x=\"80\" y=\"119\" text-anchor=\"start\" font-size=\"24\">cigales : tous les 12 ans</text><circle cx=\"60\" cy=\"320\" r=\"11\" fill=\"#2f8a4e\" /><text x=\"80\" y=\"329\" text-anchor=\"start\" font-size=\"24\">prédateur : tous les 4 ans</text><text x=\"600\" y=\"375\" text-anchor=\"end\" font-size=\"24\">60 ans</text></svg>",
+    "texte": "Avec un cycle de 12 ans, un prédateur de 4 ans les croise à chaque sortie."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><text x=\"320\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Cycle de 17 ans</text><path d=\"M40.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M49.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M67.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M77.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"77.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M86.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M95.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M105.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M114.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"114.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M123.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M133.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M151.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"151.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M160.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M179.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M188.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"188.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M198.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"198.1\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><path d=\"M207.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M216.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M226.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"226\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M235.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M244.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M253.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M263.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"263.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M272.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M281.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M291.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M300.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"300.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M309.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M319.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M328.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M337.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"337.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M346.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M356.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"356.2\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><path d=\"M365.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M374.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"374.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M384.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M393.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M402.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M412.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"412\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M421.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M430.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M439.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M449.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"449.2\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M458.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M467.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M477.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M486.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"486.4\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M495.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M505.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M514.3 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"514.3\" cy=\"170\" r=\"11\" fill=\"#ff7657\" /><path d=\"M523.6 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"523.6\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M532.9 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M542.2 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M551.5 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M560.8 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"560.8\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M570.1 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M579.4 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M588.7 210v-12\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M598.0 210v-20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"598\" cy=\"250\" r=\"11\" fill=\"#2f8a4e\" /><path d=\"M40 210H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"110\" r=\"11\" fill=\"#ff7657\" /><text x=\"80\" y=\"119\" text-anchor=\"start\" font-size=\"24\">cigales : tous les 17 ans</text><circle cx=\"60\" cy=\"320\" r=\"11\" fill=\"#2f8a4e\" /><text x=\"80\" y=\"329\" text-anchor=\"start\" font-size=\"24\">prédateur : tous les 4 ans</text><text x=\"600\" y=\"375\" text-anchor=\"end\" font-size=\"24\">60 ans</text></svg>",
+    "texte": "Avec un cycle de 17 ans, il ne les croise presque jamais."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Periodical_cicadas"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Des insectes qui savent compter, et qui aiment les nombres premiers.",
+  "texte": "Aux États-Unis, certaines cigales vivent sous terre pendant 13 ou 17 ans, selon l’espèce. Puis elles sortent toutes ensemble, en quelques jours. On peut en compter plus de 300 par mètre carré. Elles chantent, se reproduisent et meurent, en quatre à six semaines.\n\n## Pourquoi 13 et 17 ?\n\nCe sont des nombres premiers : ils ne se divisent que par 1 et par eux-mêmes. Un prédateur qui revient tous les 2, 3 ou 4 ans tombe donc rarement sur elles. Avec un cycle de 12 ans, il les croiserait à chaque fois.\n\nUne autre idée est que ces cycles évitent les mélanges entre populations voisines. Ce sont deux hypothèses sérieuses, et personne n’a encore tranché.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f8a4e\"/><g transform=\"translate(125 92) scale(1.2)\"><ellipse cx=\"0\" cy=\"8\" rx=\"20\" ry=\"34\" fill=\"#14213d\" /><circle cx=\"0\" cy=\"-26\" r=\"17\" fill=\"#14213d\" /><circle cx=\"-14\" cy=\"-32\" r=\"7\" fill=\"#c4342d\" /><circle cx=\"14\" cy=\"-32\" r=\"7\" fill=\"#c4342d\" /><path d=\"M-12-8C-44 10-46 50-30 74C-14 50-8 20-4 0zM12-8C44 10 46 50 30 74C14 50 8 20 4 0z\" fill=\"#ffe2a8\" stroke=\"#e2711d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Des cigales passent 17 ans sous terre et sortent toutes le même jour, ou presque",
   "visuels": [],
   "wow": 10
  },
@@ -1034,6 +1170,26 @@
   "wow": 10
  },
  {
+  "id": "course-au-fromage",
+  "aTrier": true,
+  "cree": 1798239407000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Cooper%27s_Hill_Cheese-Rolling_and_Wake"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Le fromage gagne presque toujours.",
+  "texte": "À Cooper’s Hill, dans l’ouest de l’Angleterre, on lâche une roue de fromage de 3 à 4 kilos du haut d’une pente à 50 %. Une seconde plus tard, des dizaines de personnes se jettent à sa poursuite.\n\nEn principe, il faut attraper le fromage. En pratique, il est bien trop rapide. Le premier arrivé en bas gagne donc, debout ou en roulé-boulé. Le prix est le fromage.\n\n## Quelques exploits\n\n- Chris Anderson a gagné 23 fois.\n- En 2023, Delaney Irving a gagné la course des femmes en arrivant inconsciente. Elle l’a appris ensuite.\n- En 2013, par prudence, on avait mis un faux fromage en mousse. Quelqu’un l’a rattrapé. L’année suivante, le vrai est revenu.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8fc7e8\"/><path d=\"M0 30L250 170V200H0z\" fill=\"#2f8a4e\"/><g transform=\"translate(178 104)\"><circle cx=\"0\" cy=\"0\" r=\"26\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"12\" fill=\"#f0b840\" /><path d=\"M-26 0h52M0-26v52\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(84 58) rotate(50) scale(0.95)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/><path d=\"M-14-4l-22-18M14-4l22-14M-8 20l-20 14M8 20l20 10\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Chaque année, des gens dévalent une colline derrière un fromage",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "crevette-pistolet",
   "aTrier": true,
   "cree": 1798068038000,
@@ -1216,6 +1372,26 @@
   "theme": "Histoire",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7a5a9e\"/><rect x=\"20\" y=\"14\" width=\"96\" height=\"186\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"46\" y=\"34\" width=\"44\" height=\"54\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><g transform=\"translate(168 96) rotate(150) scale(1.2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/><path d=\"M-16 0l-22-20M16 0l22-20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M150 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "titre": "Ils sont tombés de 21 mètres, et l’un d’eux a été anobli « de la Haute-Chute »",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "dent-du-narval",
+  "aTrier": true,
+  "cree": 1798239412000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Narwhal"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Et on l’a longtemps vendue comme une corne de licorne.",
+  "texte": "Le narval vit dans les eaux glacées de l’Arctique. Sa « corne » est en fait une canine, celle de gauche, qui pousse tout droit en tournant sur elle-même. Elle peut atteindre trois mètres.\n\nCertains mâles en ont deux. Les femelles n’en ont presque jamais.\n\n## Une dent très sensible\n\nElle contient des millions de terminaisons nerveuses. Le narval pourrait s’en servir pour sentir la température et la composition de l’eau. Des drones l’ont aussi filmé en train d’assommer des poissons avec. Son vrai rôle est encore discuté, mais séduire les femelles arrive en tête.\n\n## Le bon filon\n\nEn Europe, on vendait ces dents comme des cornes de licorne, censées guérir et offertes aux rois. Quelqu’un, quelque part, savait très bien d’où elles venaient.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1f5f8f\"/><g transform=\"translate(110 112) scale(0.85)\"><path d=\"M-90 6C-70-34 30-40 62-6C70 4 66 16 52 22C10 40-50 36-90 6z\" fill=\"#9aa9c4\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-86 6L-116-16L-108 8L-118 28z\" fill=\"#9aa9c4\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"-2\" r=\"4\" fill=\"#14213d\" /><path d=\"M0 28l-8 22 24-18z\" fill=\"#9aa9c4\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M162 104L240 64\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 92l6 12M190 84l6 12M206 76l6 12M221 69l5 11\" fill=\"none\" stroke=\"#9aa9c4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"40\" r=\"4\" fill=\"#ffffff\" /><circle cx=\"56\" cy=\"24\" r=\"6\" fill=\"#ffffff\" /></svg>",
+  "titre": "La corne du narval est une dent qui lui traverse la lèvre",
   "visuels": [],
   "wow": 9
  },
@@ -1476,6 +1652,48 @@
   "titre": "Deux ronds orange, dont un seul paraît grand",
   "visuels": [],
   "wow": 7
+ },
+ {
+  "id": "dinosaure-et-nous",
+  "aTrier": true,
+  "cree": 1798239418000,
+  "enigme": "Tu as sûrement déjà vu un dessin où un T. rex attaque un stégosaure. Dans le temps, le T. rex est-il plus proche du stégosaure, ou plus proche de nous ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"310\" width=\"640\" height=\"90\" fill=\"#c9d9a0\" /><g transform=\"translate(170 250) scale(1.3)\"><path d=\"M-80 20C-60-36 20-50 60-6C76 0 92 4 96 12C90 20 70 20 58 18L52 48H36L32 26H-22L-28 48H-44L-48 22L-110 34z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-66 -8L-56 -38L-44 -6z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-42 -26L-32 -56L-20 -24z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16 -34L-6 -64L6 -32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 -32L20 -62L32 -30z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 -18L44 -48L56 -16z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"8\" r=\"3\" fill=\"#14213d\" /></g><g transform=\"translate(480 246) scale(1.35)\"><path d=\"M-90-10C-50-20-30-16 0-34L20-62C34-74 72-66 78-52L76-40L44-34L40-20C34 0 20 10 12 14L16 48H0L-8 20L-24 18L-26 48H-42L-40 10C-60 6-74 0-90-10z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"-56\" r=\"3.5\" fill=\"#14213d\" /><path d=\"M30-10l16 4M44-6l4 8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"320\" y=\"120\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ff7657\" font-size=\"80\">?</text></svg>",
+    "texte": "Ce combat célèbre n’a jamais pu avoir lieu. Mais de combien se sont-ils ratés ?"
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 230H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"230\" r=\"13\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"342\" cy=\"230\" r=\"13\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"585\" cy=\"230\" r=\"13\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\"/><g transform=\"translate(110 140) scale(0.8)\"><path d=\"M-80 20C-60-36 20-50 60-6C76 0 92 4 96 12C90 20 70 20 58 18L52 48H36L32 26H-22L-28 48H-44L-48 22L-110 34z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-66 -8L-56 -38L-44 -6z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-42 -26L-32 -56L-20 -24z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16 -34L-6 -64L6 -32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 -32L20 -62L32 -30z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 -18L44 -48L56 -16z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"8\" r=\"3\" fill=\"#14213d\" /></g><g transform=\"translate(350 140) scale(0.8)\"><path d=\"M-90-10C-50-20-30-16 0-34L20-62C34-74 72-66 78-52L76-40L44-34L40-20C34 0 20 10 12 14L16 48H0L-8 20L-24 18L-26 48H-42L-40 10C-60 6-74 0-90-10z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"-56\" r=\"3.5\" fill=\"#14213d\" /><path d=\"M30-10l16 4M44-6l4 8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(585 170) scale(1.1)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><text x=\"40\" y=\"275\" text-anchor=\"start\" font-size=\"24\">-145 millions</text><text x=\"342\" y=\"275\" text-anchor=\"middle\" font-size=\"24\">-69 à -66</text><text x=\"606\" y=\"275\" text-anchor=\"end\" font-size=\"24\">nous</text><path d=\"M66 310H336\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"200\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">76 millions d’années</text><path d=\"M348 310H584\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"466\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">66 millions</text></svg>",
+    "texte": "Sur une frise, l’écart saute aux yeux."
+   }
+  ],
+  "indices": [
+   "Les dinosaures ont vécu sur Terre bien plus longtemps que la plupart des gens ne l’imaginent.",
+   "Le T. rex a vécu juste avant la disparition des grands dinosaures, il y a 66 millions d’années."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+   },
+   {
+    "titre": "Le stégosaure (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Stegosaurus"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "reponse": "Plus proche de nous. Il y a 66 millions d’années entre lui et nous, et environ 76 entre le stégosaure et lui.",
+  "resume": "Une question de cours de récré, avec une vraie surprise.",
+  "texte": "Le stégosaure vivait il y a 155 à 145 millions d’années. Le tyrannosaure, il y a 69 à 66 millions d’années. Entre les deux, il y a au moins 76 millions d’années. Entre le T. rex et toi : 66.\n\nQuand le premier T. rex est né, le stégosaure était un fossile depuis longtemps. Ils ne se sont donc jamais battus, sauf dans les coffres à jouets.\n\n## Petit bonus\n\nLe stégosaure pesait plus de quatre tonnes, pour un cerveau d’environ 80 grammes.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><g transform=\"translate(112 72) scale(0.85)\"><path d=\"M-80 20C-60-36 20-50 60-6C76 0 92 4 96 12C90 20 70 20 58 18L52 48H36L32 26H-22L-28 48H-44L-48 22L-110 34z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-66 -8L-56 -38L-44 -6z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-42 -26L-32 -56L-20 -24z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16 -34L-6 -64L6 -32z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 -32L20 -62L32 -30z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 -18L44 -48L56 -16z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"8\" r=\"3\" fill=\"#14213d\" /></g><g transform=\"translate(124 150) scale(0.85)\"><path d=\"M-90-10C-50-20-30-16 0-34L20-62C34-74 72-66 78-52L76-40L44-34L40-20C34 0 20 10 12 14L16 48H0L-8 20L-24 18L-26 48H-42L-40 10C-60 6-74 0-90-10z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"-56\" r=\"3.5\" fill=\"#14213d\" /><path d=\"M30-10l16 4M44-6l4 8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Le T. rex, le stégosaure et nous : qui est le plus proche de qui ?",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "dix-jours-disparus",
@@ -1836,6 +2054,44 @@
   "wow": 9
  },
  {
+  "id": "foret-de-pando",
+  "aTrier": true,
+  "cree": 1798239417000,
+  "enigme": "Dans l’Utah, aux États-Unis, la forêt de Pando compte environ 47 000 troncs de peuplier faux-tremble sur 43 hectares. Combien d’arbres cela fait-il ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"240\" width=\"640\" height=\"160\" fill=\"#8a5a2b\" /><g transform=\"translate(50 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(118 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(186 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(254 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(322 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(390 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(458 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(526 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(594 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g></svg>",
+    "texte": "Une belle forêt dorée. Compte les arbres."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"240\" width=\"640\" height=\"160\" fill=\"#8a5a2b\" /><path d=\"M40 320C150 290 250 340 340 310S520 340 610 300\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 250Q54 290 60 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 250Q122 290 126 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186 250Q190 290 192 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M254 250Q258 290 258 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M322 250Q326 290 324 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M390 250Q394 290 390 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M458 250Q462 290 456 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M526 250Q530 290 522 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M594 250Q598 290 588 316\" fill=\"none\" stroke=\"#e6c08a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(50 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(118 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(186 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(254 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(322 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(390 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(458 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(526 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(594 250) scale(1.2)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><text x=\"320\" y=\"380\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"32\">Un seul arbre</text></svg>",
+    "texte": "Sous la terre, les mêmes racines relient tous les troncs."
+   }
+  ],
+  "indices": [
+   "Tous les troncs ont exactement les mêmes gènes.",
+   "Regarde sous la terre."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pando_(tree)"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "reponse": "Un seul. Tous les troncs sortent des mêmes racines.",
+  "resume": "47 000 troncs, et une drôle de réponse.",
+  "texte": "Sous la terre, tout est relié. Un seul arbre a poussé, il y a très longtemps, et ses racines ont fait surgir de nouveaux troncs, encore et encore. Chaque tronc vieillit et meurt, mais l’ensemble continue.\n\nPando pèse environ 6 000 tonnes, ce qui en fait l’un des êtres vivants les plus lourds du monde. En latin, son nom veut dire « je m’étends ».\n\n## Quel âge ?\n\nOn lit souvent 80 000 ans, mais ce chiffre est mal établi. Les estimations récentes vont plutôt de 9 000 à 16 000 ans. C’est déjà plus vieux que l’écriture.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><rect x=\"0\" y=\"160\" width=\"250\" height=\"40\" fill=\"#8a5a2b\" /><g transform=\"translate(28 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(67 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(106 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(145 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(184 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(223 166) scale(1.1)\"><rect x=\"-5\" y=\"-70\" width=\"10\" height=\"72\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"2\"/><ellipse cx=\"0\" cy=\"-84\" rx=\"24\" ry=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\"/></g></svg>",
+  "titre": "Combien d’arbres y a-t-il dans la forêt de Pando ?",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "fourmi-elastique",
   "aTrier": true,
   "cree": 1798237202000,
@@ -1880,6 +2136,40 @@
   "titre": "La fourmi qui marche sur un élastique sans fin",
   "visuels": [],
   "wow": 9
+ },
+ {
+  "id": "fourmis-zombies",
+  "aTrier": true,
+  "cree": 1798239409000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#8a5a2b\" /><rect x=\"60\" y=\"0\" width=\"60\" height=\"360\" fill=\"#a8741a\" /><g transform=\"translate(300 220) rotate(100) scale(2.4)\"><ellipse cx=\"-14\" cy=\"0\" rx=\"11\" ry=\"8\" fill=\"#14213d\" /><circle cx=\"2\" cy=\"0\" r=\"7\" fill=\"#14213d\" /><circle cx=\"15\" cy=\"-2\" r=\"8\" fill=\"#14213d\" /><path d=\"M-10 6l-5 11M0 6v12M8 5l6 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M280 90v60M310 70v70M340 90v60\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "La fourmi infectée tombe de son arbre."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"0\" y=\"360\" width=\"640\" height=\"40\" fill=\"#8a5a2b\" /><path d=\"M320 360V120\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(320 150) scale(1.4)\"><path d=\"M0 0C40-40 120-40 160 0C120 40 40 40 0 0z\" fill=\"#2f8a4e\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 0H154\" fill=\"none\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(300 260) rotate(-90) scale(2)\"><ellipse cx=\"-14\" cy=\"0\" rx=\"11\" ry=\"8\" fill=\"#14213d\" /><circle cx=\"2\" cy=\"0\" r=\"7\" fill=\"#14213d\" /><circle cx=\"15\" cy=\"-2\" r=\"8\" fill=\"#14213d\" /><path d=\"M-10 6l-5 11M0 6v12M8 5l6 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M160 360V156M146 176l14-20 14 20\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"40\" y=\"250\" text-anchor=\"start\" font-weight=\"700\">25 cm</text></svg>",
+    "texte": "Elle grimpe sur une plante, à environ 25 cm du sol."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(150 170) scale(2.2)\"><path d=\"M0 0C40-40 120-40 160 0C120 40 40 40 0 0z\" fill=\"#2f8a4e\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 0H154\" fill=\"none\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(300 206) rotate(180) scale(2.6)\"><ellipse cx=\"-14\" cy=\"0\" rx=\"11\" ry=\"8\" fill=\"#14213d\" /><circle cx=\"2\" cy=\"0\" r=\"7\" fill=\"#14213d\" /><circle cx=\"15\" cy=\"-2\" r=\"8\" fill=\"#14213d\" /><path d=\"M-10 6l-5 11M0 6v12M8 5l6 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M262 212C240 250 250 290 230 330\" fill=\"none\" stroke=\"#e2711d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"230\" cy=\"332\" r=\"14\" fill=\"#e2711d\" /></svg>",
+    "texte": "Elle mord la feuille et ne lâche plus. Le champignon pousse."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Il pilote leur dernière promenade.",
+  "texte": "L’Ophiocordyceps est un champignon des forêts tropicales. Quand il infecte une fourmi charpentière, il prend peu à peu le contrôle.\n\nLa fourmi est secouée de convulsions et tombe de son arbre. Puis elle grimpe sur une plante, s’arrête à environ 25 centimètres du sol, et mord une nervure de feuille de toutes ses forces. Ses muscles se détruisent : elle ne peut plus lâcher. Elle meurt là.\n\nLe champignon pousse alors à travers sa tête, et répand ses spores sur les fourmis qui passent.\n\n## Une précision d’horloger\n\nLa hauteur et l’orientation semblent choisies pour offrir au champignon la bonne humidité. En Thaïlande, des chercheurs ont observé que la morsure finale arrive autour de midi.\n\nCette histoire a inspiré le jeu et la série The Last of Us. Chez les humains, aucun risque.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><g transform=\"translate(30 120) scale(1.2)\"><path d=\"M0 0C40-40 120-40 160 0C120 40 40 40 0 0z\" fill=\"#2f8a4e\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 0H154\" fill=\"none\" stroke=\"#1f6b38\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(126 96) scale(2)\"><ellipse cx=\"-14\" cy=\"0\" rx=\"11\" ry=\"8\" fill=\"#14213d\" /><circle cx=\"2\" cy=\"0\" r=\"7\" fill=\"#14213d\" /><circle cx=\"15\" cy=\"-2\" r=\"8\" fill=\"#14213d\" /><path d=\"M-10 6l-5 11M0 6v12M8 5l6 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M150 88C150 60 164 50 160 26\" fill=\"none\" stroke=\"#e2711d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"24\" r=\"9\" fill=\"#e2711d\" /></svg>",
+  "titre": "Un champignon transforme des fourmis en zombies",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "frontiere-france",
@@ -2230,6 +2520,26 @@
   "wow": 10
  },
  {
+  "id": "hotel-1300-ans",
+  "aTrier": true,
+  "cree": 1798239403000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Nishiyama_Onsen_Keiunkan"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Il a accueilli des clients avant la naissance de Charlemagne.",
+  "texte": "Le Nishiyama Onsen Keiunkan se trouve dans les montagnes japonaises, près de sources d’eau chaude. Il a été fondé en 705 par Fujiwara no Mahito.\n\nPendant plus de 1 300 ans, la même famille l’a dirigé. Cinquante-deux générations se sont succédé, héritiers adoptés compris, jusqu’en 2017.\n\nEn 2011, le livre Guinness des records l’a reconnu comme le plus vieil hôtel du monde.\n\n## Pour se faire une idée\n\nQuand il ouvre, Charlemagne n’est pas né, la France n’existe pas encore, et il faudra attendre plus de 450 ans avant que l’on commence Notre-Dame de Paris. On peut toujours réserver une chambre.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7a9e8a\"/><path d=\"M0 150L70 50L130 130L190 40L250 140V200H0z\" fill=\"#5a7a6a\"/><path d=\"M44 104Q125 92 206 104L186 74H64z\" fill=\"#14213d\"/><rect x=\"70\" y=\"104\" width=\"110\" height=\"60\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M96 104v60M125 104v60M154 104v60M70 134h110\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"125\" cy=\"184\" rx=\"80\" ry=\"14\" fill=\"#7fc3ff\" /><path d=\"M76 176q-7-9 0-18t0-16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M174 176q-7-9 0-18t0-16\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Cet hôtel japonais est ouvert depuis l’an 705",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "hotel-hilbert",
   "aTrier": true,
   "cree": 1798068013000,
@@ -2275,6 +2585,26 @@
   "theme": "Humanité",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><ellipse cx=\"125\" cy=\"140\" rx=\"92\" ry=\"30\" fill=\"#5fb878\"/><path d=\"M20 178q14-10 28 0t28 0 28 0 28 0 28 0 28 0 28 0\" fill=\"none\" stroke=\"#cfe8f7\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 136V44\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M162 136V44\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"91\" y=\"46\" width=\"14\" height=\"34\" fill=\"#2a4fc9\" /><rect x=\"105\" y=\"46\" width=\"14\" height=\"34\" fill=\"#ffffff\" /><rect x=\"119\" y=\"46\" width=\"14\" height=\"34\" fill=\"#c4342d\" /><rect x=\"165\" y=\"46\" width=\"44\" height=\"9\" fill=\"#c4342d\" /><rect x=\"165\" y=\"55\" width=\"44\" height=\"16\" fill=\"#ffd166\" /><rect x=\"165\" y=\"71\" width=\"44\" height=\"9\" fill=\"#c4342d\" /></svg>",
   "titre": "Une île change de pays tous les six mois",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "ile-tristan",
+  "aTrier": true,
+  "cree": 1798239405000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
+   }
+  ],
+  "nul": 6,
+  "origine": "Vu sur un site",
+  "resume": "Pas d’aéroport, et sept noms de famille au départ.",
+  "texte": "Tristan da Cunha est perdue au milieu de l’Atlantique Sud. Il n’y a pas de piste d’atterrissage. Pour y aller, on prend un bateau au Cap, en Afrique du Sud, et on navigue environ six jours. Il y a moins d’une douzaine de passages par an.\n\nUn peu plus de 220 personnes y vivent, dans un seul village. Les fondateurs n’ont apporté que sept noms de famille : Glass, Green, Hagan, Lavarello, Repetto, Rogers et Swain. On les retrouve encore presque partout dans l’île.\n\n## Pour les curieux\n\nIl n’y a pas d’hôtel, on loge chez l’habitant. Il faut l’accord du conseil de l’île et un billet retour déjà payé. Avec ce rythme de bateaux, on comprend pourquoi.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1f3f6e\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><rect x=\"0\" y=\"120\" width=\"250\" height=\"80\" fill=\"#2f6fa8\" /><path d=\"M0 120q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 134L112 66L128 60L144 66L190 134z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M112 66L128 60L144 66L134 76L128 70L120 78z\" fill=\"#fffdfb\"/><rect x=\"84\" y=\"118\" width=\"14\" height=\"12\" fill=\"#ff7657\" /><rect x=\"104\" y=\"122\" width=\"14\" height=\"12\" fill=\"#ffd166\" /><rect x=\"150\" y=\"120\" width=\"14\" height=\"12\" fill=\"#ffffff\" /></svg>",
+  "titre": "L’île habitée la plus isolée du monde : six jours de bateau",
   "visuels": [],
   "wow": 9
  },
@@ -3273,6 +3603,26 @@
   "wow": 9
  },
  {
+  "id": "oiseau-lyre",
+  "aTrier": true,
+  "cree": 1798239410000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Lyrebird"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Le meilleur bruiteur du monde vit en Australie.",
+  "texte": "L’oiseau-lyre passe son temps à imiter. Il copie surtout les autres oiseaux, si bien que même eux peuvent s’y tromper. Mais on en a aussi enregistré qui reproduisaient des scies, des alarmes de voiture, des déclencheurs d’appareil photo, des pleurs de bébé et des voix humaines.\n\nLe mâle s’en sert pour impressionner les femelles, avec une queue immense en forme de lyre.\n\n## Un peu de prudence\n\nCes imitations de bruits humains existent, mais elles sont rares dans la nature. On en parle beaucoup parce que quelques vidéos ont fait le tour du monde. Et certains sons de son propre chant ressemblent déjà à des bruitages de jeu vidéo.\n\nLe conseil reste valable : cherche « lyrebird » dans une plateforme de vidéos, et écoute.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2f5a3a\"/><path d=\"M118 120C60 100 40 60 52 20C62 40 80 30 76 60C90 90 110 100 118 120zM118 120C100 70 120 40 146 16C146 40 164 46 146 70C134 90 126 104 118 120z\" fill=\"#e6d3a0\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 120Q84 60 76 18\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 120Q96 60 94 18\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 120Q108 60 112 18\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"142\" cy=\"132\" rx=\"34\" ry=\"22\" fill=\"#8a5a2b\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"174\" cy=\"108\" r=\"14\" fill=\"#8a5a2b\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"178\" cy=\"104\" r=\"3\" fill=\"#14213d\" /><path d=\"M187 106l16 4-15 5z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 154v26M150 154v26\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M212 92q10 14 0 32M224 82q18 24 0 52\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Cet oiseau imite les appareils photo, les alarmes et les scies",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "olympus-mons",
   "aTrier": true,
   "cree": 1798068045000,
@@ -3296,6 +3646,26 @@
    }
   ],
   "wow": 9
+ },
+ {
+  "id": "ornithorynque",
+  "aTrier": true,
+  "cree": 1798239413000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Platypus"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Franchement, qui pourrait leur en vouloir ?",
+  "texte": "En 1799, le savant britannique George Shaw reçoit une peau venue d’Australie. Un corps de loutre, un bec de canard, une queue de castor. Il pense à une blague et cherche les points de couture avec des ciseaux.\n\nL’animal était vrai. Et la suite est pire.\n\n- Il pond des œufs, mais c’est un mammifère.\n- Le mâle a un éperon venimeux aux pattes arrière.\n- Sous l’eau, il ferme les yeux et sent les courants électriques de ses proies avec son bec, grâce à 40 000 capteurs.\n- Il n’a pas de véritable estomac.\n- Il a dix chromosomes sexuels, quand nous en avons deux.\n- Sous une lampe à ultraviolets, son pelage brille en bleu-vert.\n\nIl a fallu attendre 1884 pour que tout le monde admette qu’il pondait vraiment.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7fb8a8\"/><ellipse cx=\"118\" cy=\"110\" rx=\"60\" ry=\"36\" fill=\"#7a5230\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M64 116C30 100 14 118 16 138C40 146 60 138 72 130z\" fill=\"#5a3a1f\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"96\" r=\"26\" fill=\"#7a5230\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M188 90C214 86 240 94 240 104C240 114 212 116 190 110z\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"178\" cy=\"88\" r=\"4\" fill=\"#ffffff\" /><path d=\"M94 140l-8 22h22l-6-22z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M146 140l-8 22h22l-6-22z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 76v68\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 9\"/></svg>",
+  "titre": "Quand on a découvert l’ornithorynque, on a cherché les coutures",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "ours-wojtek",
@@ -4150,6 +4520,26 @@
   "wow": 8
  },
  {
+  "id": "rat-medaille",
+  "aTrier": true,
+  "cree": 1798239411000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Magawa"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Une vraie médaille, à sa taille.",
+  "texte": "Magawa était un rat géant africain, né en Tanzanie en 2013. On l’a dressé à reconnaître l’odeur de l’explosif. Il est trop léger pour faire sauter une mine en marchant dessus, et il se moque de la ferraille qui trompe les détecteurs de métaux.\n\nAu Cambodge, entre 2016 et 2021, il a trouvé 71 mines et 38 autres engins explosifs, sur plus de 22 hectares. Des enfants peuvent de nouveau y jouer.\n\n## Un héros officiel\n\nEn septembre 2020, une association britannique lui a remis sa médaille d’or, qui récompense le courage des animaux. C’était le premier rat à la recevoir, après surtout des chiens.\n\nIl a pris sa retraite en 2021 et s’est éteint en janvier 2022, à huit ans. Une statue lui rend hommage au Cambodge.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><g transform=\"translate(118 120) scale(1.05)\"><ellipse cx=\"0\" cy=\"0\" rx=\"46\" ry=\"26\" fill=\"#a8835a\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M40-8C60-24 84-14 92 6C78 14 56 18 40 12z\" fill=\"#a8835a\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"-18\" r=\"13\" fill=\"#d9a98a\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"72\" cy=\"-4\" r=\"4\" fill=\"#14213d\" /><circle cx=\"92\" cy=\"5\" r=\"5\" fill=\"#14213d\" /><path d=\"M-44 6C-80 10-84-24-112-14\" fill=\"none\" stroke=\"#d9a98a\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 22v12M20 22v12\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M106 96l12 44 12-44\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"118\" cy=\"150\" r=\"17\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M118 140l3 7h7l-6 5 2 7-6-4-6 4 2-7-6-5h7z\" fill=\"#e2711d\"/></svg>",
+  "titre": "Magawa, le rat décoré pour avoir trouvé 71 mines",
+  "visuels": [],
+  "wow": 10
+ },
+ {
   "id": "reacteur-oklo",
   "aTrier": true,
   "cree": 1798068051000,
@@ -4455,6 +4845,26 @@
   "wow": 9
  },
  {
+  "id": "sealand",
+  "aTrier": true,
+  "cree": 1798239400000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Sealand"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Avec un prince, et même une tentative d’invasion.",
+  "texte": "Pendant la Seconde Guerre mondiale, les Britanniques construisent un fort sur deux gros piliers, au large de l’Angleterre. Puis ils l’abandonnent.\n\nLe 2 septembre 1967, un ancien major, Roy Bates, s’y installe et proclame la principauté de Sealand. Superficie : à peu près un terrain de basket, soit 0,0004 kilomètre carré.\n\n## Le coup d’État\n\nEn 1978, un homme d’affaires qui se dit Premier ministre de Sealand envoie des mercenaires en l’absence du prince. Ils prennent son fils Michael en otage. Michael se libère, reprend la plateforme et capture tout le monde. L’Allemagne doit envoyer un diplomate négocier la libération d’un prisonnier.\n\nSealand y voit une reconnaissance officielle. Aucun pays n’est d’accord. En attendant, on peut acheter en ligne un titre de lord ou de baronne.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8fc7e8\"/><g transform=\"translate(118 106)\"><rect x=\"-46\" y=\"0\" width=\"22\" height=\"70\" fill=\"#8a93a8\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"24\" y=\"0\" width=\"22\" height=\"70\" fill=\"#8a93a8\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-74\" y=\"-16\" width=\"148\" height=\"18\" fill=\"#5a6580\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-34\" y=\"-46\" width=\"60\" height=\"30\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M46-16v-60\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M46-76h44v30h-44z\" fill=\"#c4342d\"/><path d=\"M46-46L90-76v14L64-46z\" fill=\"#fffdfb\"/></g><rect x=\"0\" y=\"158\" width=\"250\" height=\"42\" fill=\"#2f6fa8\" /><path d=\"M0 158q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0q12-10 24 0t24 0\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une plateforme rouillée en pleine mer se prend pour un pays",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "sept-foudres",
   "aTrier": true,
   "cree": 1798068028000,
@@ -4639,6 +5049,26 @@
   "titre": "En une nuit, toute la Suède a changé de côté de la route",
   "visuels": [],
   "wow": 9
+ },
+ {
+  "id": "tardigrade",
+  "aTrier": true,
+  "cree": 1798239415000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Tardigrade"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Elle vit peut-être dans la mousse de ton mur.",
+  "texte": "Le tardigrade, ou ourson d’eau, a huit pattes et une démarche d’ours en peluche. Il vit partout, surtout dans la mousse et le lichen.\n\nQuand l’eau manque, il se recroqueville, sèche et met sa vie sur pause. Dans cet état, il supporte brièvement 149 °C, ou presque le froid absolu, et il peut tenir des années sans boire ni manger.\n\nEn 2007, on en a envoyé dans l’espace. Dix jours dans le vide : la plupart n’ont pas bronché. En revanche, les ultraviolets du Soleil en ont tué presque tous.\n\n## Il n’est pas immortel\n\nIl survit à l’extrême, mais il n’aime pas cela. Actif, il est plutôt fragile.\n\n## Et sur la Lune ?\n\nEn 2019, une sonde israélienne s’est écrasée sur la Lune avec des tardigrades desséchés à bord. On ne sait pas dans quel état.",
+  "theme": "Animaux",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><g transform=\"translate(122 106) scale(1.15)\"><path d=\"M-70 10C-74-40 60-54 78-6C84 24 50 36 0 36S-66 40-70 10z\" fill=\"#c9a3d9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-30-28C-34 0-30 20-26 34M10-34C8 0 10 20 14 34M44-30C46 0 46 20 48 30\" fill=\"none\" stroke=\"#8a5fa8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-52 30l-4 22h22l-2-22z\" fill=\"#c9a3d9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-54 54l-3 7M-45 54v7M-36 54l3 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-18 30l-4 22h22l-2-22z\" fill=\"#c9a3d9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 54l-3 7M-11 54v7M-2 54l3 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 30l-4 22h22l-2-22z\" fill=\"#c9a3d9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 54l-3 7M23 54v7M32 54l3 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M46 30l-4 22h22l-2-22z\" fill=\"#c9a3d9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 54l-3 7M53 54v7M62 54l3 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"74\" cy=\"2\" r=\"8\" fill=\"#8a5fa8\" stroke=\"#14213d\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"-14\" r=\"3.5\" fill=\"#14213d\" /></g></svg>",
+  "titre": "Une bestiole d’un demi-millimètre a survécu au vide de l’espace",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "taxi-1729",
@@ -4985,6 +5415,76 @@
   "titre": "Avec les maths, on peut découper une boule et en refaire deux identiques",
   "visuels": [],
   "wow": 10
+ },
+ {
+  "id": "viager-calment",
+  "aTrier": true,
+  "cree": 1798239406000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(190 240) scale(1.4)\"><circle cx=\"0\" cy=\"-44\" r=\"25\" fill=\"#e9b98c\" /><circle cx=\"0\" cy=\"-74\" r=\"11\" fill=\"#fffdfb\" /><path d=\"M-26-46C-28-82 28-82 26-46C14-60-14-60-26-46z\" fill=\"#fffdfb\"/><path d=\"M-36 40C-36-26 36-26 36 40z\" fill=\"#4a2f9e\"/></g><g transform=\"translate(450 240) scale(2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#14213d\"/></g><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">1965</text><text x=\"190\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">90 ans</text><text x=\"450\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">47 ans</text></svg>",
+    "texte": "1965 : elle a 90 ans, il en a 47. Il commence à payer."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(190 240) scale(1.4)\"><circle cx=\"0\" cy=\"-44\" r=\"25\" fill=\"#e9b98c\" /><circle cx=\"0\" cy=\"-74\" r=\"11\" fill=\"#fffdfb\" /><path d=\"M-26-46C-28-82 28-82 26-46C14-60-14-60-26-46z\" fill=\"#fffdfb\"/><path d=\"M-36 40C-36-26 36-26 36 40z\" fill=\"#4a2f9e\"/></g><path d=\"M400 296V200C400 150 500 150 500 200V296z\" fill=\"#9aa5bd\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">1995</text><text x=\"190\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">120 ans</text><text x=\"450\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">77 ans</text></svg>",
+    "texte": "Décembre 1995 : il meurt. Elle a 120 ans."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Jeanne_Calment"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Le pire calcul de l’histoire de l’immobilier.",
+  "texte": "En 1965, à Arles, le notaire André-François Raffray fait une affaire. Jeanne Calment a 90 ans et pas d’héritier. Il lui versera 2 500 francs par mois jusqu’à sa mort, puis l’appartement sera à lui.\n\nTrente ans plus tard, elle est toujours là. Raffray, lui, meurt le jour de Noël 1995. Il a payé plus de deux fois le prix de l’appartement, sans jamais y habiter. Sa famille doit continuer à payer.\n\nJeanne Calment aurait commenté : dans la vie, on fait parfois de mauvaises affaires.\n\n## Le record\n\nElle est morte en 1997, à 122 ans et 164 jours. C’est l’âge humain le plus élevé jamais vérifié. Enfant, elle disait avoir croisé Van Gogh, qu’elle trouvait désagréable. En 2018, une théorie a contesté son identité, mais la plupart des spécialistes la jugent faible.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c02f83\"/><g transform=\"translate(82 132)\"><circle cx=\"0\" cy=\"-44\" r=\"25\" fill=\"#e9b98c\" /><path d=\"M-26-46C-28-82 28-82 26-46C14-60-14-60-26-46z\" fill=\"#fffdfb\"/><circle cx=\"0\" cy=\"-74\" r=\"11\" fill=\"#fffdfb\" /><path d=\"M-36 40C-36-26 36-26 36 40z\" fill=\"#4a2f9e\"/><circle cx=\"-9\" cy=\"-44\" r=\"8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\"/><circle cx=\"10\" cy=\"-44\" r=\"8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\"/></g><g transform=\"translate(184 104) rotate(40)\"><circle cx=\"-14\" cy=\"0\" r=\"20\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"10\"/><path d=\"M6 0h42M34 0v16M46 0v12\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Il achète l’appartement d’une dame de 90 ans, et meurt avant elle",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "village-un-habitant",
+  "aTrier": true,
+  "cree": 1798239401000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Monowi,_Nebraska"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Elle s’est accordé à elle-même le droit de vendre de l’alcool.",
+  "texte": "Monowi, dans le Nebraska, est un village officiel avec un seul habitant : Elsie Eiler. Son mari Rudy est mort en 2004. Depuis, elle est à la fois maire, secrétaire, trésorière et bibliothécaire.\n\nElle tient aussi le bar du village. Pour avoir le droit de servir de l’alcool, elle doit demander une licence à la mairie. Elle se l’est donc accordée.\n\nLa bibliothèque compte environ 5 000 livres, en mémoire de Rudy.\n\n## Un mystérieux deuxième habitant\n\nEn 2020, le recensement a compté deux personnes à Monowi. Personne n’avait emménagé. L’administration modifie légèrement ses chiffres pour protéger la vie privée des gens. À Monowi, cela fait une population qui double.",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ffd166\"/><rect x=\"60\" y=\"86\" width=\"130\" height=\"86\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M46 88L125 34L204 88z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"112\" width=\"30\" height=\"34\" fill=\"#7fc3ff\" stroke=\"#14213d\" stroke-width=\"4\"/><g transform=\"translate(155 148)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><rect x=\"0\" y=\"170\" width=\"250\" height=\"30\" fill=\"#c98f35\" /><path d=\"M222 172v-60\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"204\" y=\"82\" width=\"38\" height=\"34\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"223\" y=\"109\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"28\">1</text></svg>",
+  "titre": "Dans ce village, la maire, la serveuse et tous les habitants sont une seule personne",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "ville-sous-terre",
+  "aTrier": true,
+  "cree": 1798239404000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Coober_Pedy"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Il fait trop chaud pour vivre dehors.",
+  "texte": "Coober Pedy est une ville minière du désert australien, connue pour ses opales. En été, il y fait souvent plus de 40 °C. Beaucoup d’habitants ont donc choisi de vivre sous terre, dans des maisons creusées dans la colline. La température y reste agréable toute l’année, sans climatisation.\n\nIl y a aussi des églises souterraines.\n\n## Et le golf ?\n\nOn y joue surtout la nuit, avec des balles lumineuses. Il n’y a pas un brin d’herbe. Chaque joueur se promène donc avec son petit carré de gazon artificiel, qu’il pose sous la balle.\n\n## Le nom de la ville\n\nIl viendrait de mots aborigènes que l’on traduit en général par « l’homme blanc dans un trou ».",
+  "theme": "Humanité",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2914a\"/><circle cx=\"206\" cy=\"34\" r=\"22\" fill=\"#ffd166\" /><path d=\"M0 200V92Q70 54 125 78T250 82V200z\" fill=\"#a8541f\"/><rect x=\"56\" y=\"112\" width=\"138\" height=\"60\" fill=\"#f3d9a8\" rx=\"18\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"72\" y=\"142\" width=\"44\" height=\"18\" fill=\"#2a4fc9\" rx=\"4\"/><rect x=\"72\" y=\"130\" width=\"14\" height=\"14\" fill=\"#fffdfb\" /><path d=\"M160 172v-34h22v34z\" fill=\"#8a5a2b\"/><circle cx=\"138\" cy=\"126\" r=\"7\" fill=\"#ffd166\" /><path d=\"M125 78V40\" fill=\"none\" stroke=\"#8a93a8\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une ville où l’on creuse sa maison et où l’on joue au golf la nuit",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "vol-53-secondes",
