@@ -20,6 +20,26 @@
   "wow": 9
  },
  {
+  "id": "annee-sans-ete",
+  "aTrier": true,
+  "cree": 1798238309000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Peut-être aussi le vélo.",
+  "texte": "En avril 1815, le volcan Tambora explose en Indonésie. Les cendres et les gaz voilent le ciel de la planète entière. L’année suivante, l’Europe vit l’été le plus froid jamais mesuré entre 1766 et 2000. Les récoltes pourrissent, le pain devient hors de prix, des émeutes éclatent.\n\n## Des vacances ratées\n\nAu bord du lac Léman, un groupe d’amis anglais reste enfermé par la pluie. Lord Byron propose un concours d’histoires de fantômes. Mary Shelley, 18 ans, invente celle du docteur Frankenstein. Un autre invité, Polidori, écrit l’un des premiers récits de vampires.\n\n## Et le vélo ?\n\nL’avoine manque, et nourrir un cheval coûte une fortune. Cela a peut-être poussé l’Allemand Karl Drais à imaginer un véhicule sans cheval : la draisienne, l’ancêtre du vélo. Ce lien n’est pas certain, mais il est joli.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#5a6580\"/><path d=\"M-10 200L90 70h50L250 200z\" fill=\"#14213d\"/><path d=\"M90 70h50l10 14-22-4-14 10-14-8z\" fill=\"#ff7657\"/><ellipse cx=\"110\" cy=\"46\" rx=\"60\" ry=\"24\" fill=\"#39415a\" /><ellipse cx=\"160\" cy=\"30\" rx=\"56\" ry=\"22\" fill=\"#39415a\" /><circle cx=\"210\" cy=\"120\" r=\"20\" fill=\"#ffd166\" fill-opacity=\".35\"/><path d=\"M20 120l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 136l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M88 120l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M122 136l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M156 120l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 136l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M224 120l-6 16\" fill=\"none\" stroke=\"#8fb4ff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’été 1816 n’a pas eu lieu, et il nous a donné Frankenstein",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "anniversaire-cheryl",
   "aTrier": true,
   "cree": 1798237201000,
@@ -403,6 +423,26 @@
   "theme": "Mathématiques",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><circle cx=\"125\" cy=\"108\" r=\"56\" fill=\"#d9a566\" /><path d=\"M181 108q14 17 29 7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M178 125q8 21 25 16\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 141q1 22 19 23\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 153q-6 21 11 28\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 161q-12 18 2 30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 164q-17 14 -7 29\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 161q-21 8 -16 25\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 153q-22 1 -23 19\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 141q-21 -6 -28 11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 125q-18 -12 -30 2\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M69 108q-14 -17 -29 -7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 91q-8 -21 -25 -16\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 75q-1 -22 -19 -23\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 63q6 -21 -11 -28\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 55q12 -18 -2 -30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 52q17 -14 7 -29\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 55q21 -8 16 -25\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 63q22 -1 23 -19\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 75q21 6 28 -11\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M178 91q18 12 30 -2\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"106\" cy=\"102\" r=\"6\" fill=\"#14213d\" /><circle cx=\"144\" cy=\"102\" r=\"6\" fill=\"#14213d\" /><path d=\"M106 126q19 14 38 0\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "titre": "Il y a toujours un endroit sur Terre où le vent ne souffle pas",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "brun-momie",
+  "aTrier": true,
+  "cree": 1798238316000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Mummy_brown"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Et certains l’ignoraient.",
+  "texte": "Pendant des siècles, on a vendu en Europe un pigment appelé « brun momie ». Une belle couleur chaude, un peu transparente. La recette était écrite dans le nom : des momies égyptiennes broyées.\n\n## Un enterrement au jardin\n\nBeaucoup d’artistes prenaient le nom pour une image. En 1881, le peintre anglais Edward Burne-Jones apprend la vérité. Il va chercher son tube et l’enterre dans son jardin, pour lui offrir une sépulture décente.\n\n## La fin du stock\n\nEn 1915, un marchand londonien disait qu’une seule momie suffisait à ses clients pour vingt ans. En 1964, un autre a expliqué au magazine Time que son stock de momies était épuisé.\n\nOn trouve encore des couleurs de ce nom, mais sans momie.",
+  "theme": "Arts",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8a5a2b\"/><g transform=\"translate(74 104)\"><path d=\"M-26-60h52v110l-26 20-26-20z\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 -40l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 -22l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 -4l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 14l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 32l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-24 50l48-8\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-50\" width=\"28\" height=\"14\" fill=\"#14213d\" /><circle cx=\"-6\" cy=\"-43\" r=\"3\" fill=\"#ffffff\" /><circle cx=\"6\" cy=\"-43\" r=\"3\" fill=\"#ffffff\" /></g><g transform=\"translate(172 104)\"><path d=\"M-24-50h48v96h-48z\" fill=\"#d5dbe6\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-68\" width=\"28\" height=\"18\" fill=\"#14213d\" /><rect x=\"-24\" y=\"-20\" width=\"48\" height=\"40\" fill=\"#6b3f1c\" /><path d=\"M-24 46l-6 12h60l-6-12z\" fill=\"#9aa5bd\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M108 104L140 104M126 96L140 104L126 112\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Des peintres ont utilisé une couleur faite avec de vraies momies",
   "visuels": [],
   "wow": 9
  },
@@ -1146,6 +1186,40 @@
   "wow": 10
  },
  {
+  "id": "defenestration-prague",
+  "aTrier": true,
+  "cree": 1798238315000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"60\" y=\"40\" width=\"220\" height=\"330\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"175\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"270\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"0\" y=\"366\" width=\"640\" height=\"34\" fill=\"#8fcf8f\" /><g transform=\"translate(170 130) scale(0.9)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#4a2f9e\"/></g><text x=\"620\" y=\"60\" text-anchor=\"end\" font-weight=\"700\" font-size=\"28\">Prague, 1618</text></svg>",
+    "texte": "La réunion se passe mal, au troisième étage."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"60\" y=\"40\" width=\"220\" height=\"330\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"175\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"270\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"0\" y=\"366\" width=\"640\" height=\"34\" fill=\"#8fcf8f\" /><g transform=\"translate(370 150) rotate(120)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#4a2f9e\"/></g><g transform=\"translate(430 230) rotate(60)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/></g><g transform=\"translate(350 290) rotate(200)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><text x=\"620\" y=\"60\" text-anchor=\"end\" font-weight=\"700\" font-size=\"28\">21 mètres</text></svg>",
+    "texte": "Trois hommes passent par la fenêtre."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"60\" y=\"40\" width=\"220\" height=\"330\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"175\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"130\" y=\"270\" width=\"80\" height=\"62\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"0\" y=\"366\" width=\"640\" height=\"34\" fill=\"#8fcf8f\" /><g transform=\"translate(370 346)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#4a2f9e\"/></g><g transform=\"translate(450 346)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/></g><g transform=\"translate(530 346)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#2a4fc9\"/></g><path d=\"M514 286l6-20 10 12 10-12 6 20z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"620\" y=\"60\" text-anchor=\"end\" font-weight=\"700\" font-size=\"28\">Vivants !</text></svg>",
+    "texte": "Tous les trois se relèvent. L’un d’eux devient baron de la Haute-Chute."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "La guerre de Trente Ans commence par une fenêtre.",
+  "texte": "Le 23 mai 1618, à Prague, des nobles protestants en colère jettent par la fenêtre du château deux représentants de l’empereur, puis leur secrétaire. La chute est d’environ 21 mètres.\n\nLes trois survivent.\n\n## Miracle ou fumier ?\n\nLes catholiques ont crié au miracle : des anges ou la Vierge les auraient rattrapés. Des protestants ont répondu plus tard qu’ils étaient tombés dans un tas de fumier. Cette version, la plus célèbre aujourd’hui, a sans doute été inventée après coup, pour se moquer.\n\n## La meilleure partie\n\nL’empereur a récompensé le secrétaire, Philip Fabricius, avec un titre de baron « von Hohenfall ». En allemand : de la Haute-Chute.\n\nL’affaire a mis le feu à l’Europe et déclenché la guerre de Trente Ans. À Prague, c’était déjà une habitude : on avait aussi jeté des gens par la fenêtre en 1419 et en 1483.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7a5a9e\"/><rect x=\"20\" y=\"14\" width=\"96\" height=\"186\" fill=\"#c9b08a\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"46\" y=\"34\" width=\"44\" height=\"54\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"4\"/><g transform=\"translate(168 96) rotate(150) scale(1.2)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#c4342d\"/><path d=\"M-16 0l-22-20M16 0l22-20\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M150 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194 40v-22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Ils sont tombés de 21 mètres, et l’un d’eux a été anobli « de la Haute-Chute »",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "deux-bombes",
   "aTrier": true,
   "cree": 1798068027000,
@@ -1690,6 +1764,78 @@
   "wow": 8
  },
  {
+  "id": "fax-telephone",
+  "aTrier": true,
+  "cree": 1798238319000,
+  "enigme": "Lequel a été inventé en premier : le fax, qui envoie une image par un fil, ou le téléphone, qui envoie la voix ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(180 210)\"><rect x=\"-80\" y=\"-20\" width=\"160\" height=\"90\" fill=\"#c9d3ee\" rx=\"10\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"66\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M-34-60H34M-34-42H20\" fill=\"none\" stroke=\"#9aa5bd\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"10\" cy=\"8\" r=\"6\" fill=\"#14213d\" /><circle cx=\"32\" cy=\"8\" r=\"6\" fill=\"#14213d\" /><circle cx=\"54\" cy=\"8\" r=\"6\" fill=\"#14213d\" /><circle cx=\"10\" cy=\"28\" r=\"6\" fill=\"#14213d\" /><circle cx=\"32\" cy=\"28\" r=\"6\" fill=\"#14213d\" /><circle cx=\"54\" cy=\"28\" r=\"6\" fill=\"#14213d\" /><circle cx=\"10\" cy=\"48\" r=\"6\" fill=\"#14213d\" /><circle cx=\"32\" cy=\"48\" r=\"6\" fill=\"#14213d\" /><circle cx=\"54\" cy=\"48\" r=\"6\" fill=\"#14213d\" /></g><g transform=\"translate(460 210)\"><path d=\"M-70 60C-70 10-30 0 0 0S70 10 70 60z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"32\" r=\"20\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M-74-14C-74-56 74-56 74-14l-30 4v-14h-88v14z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">Fax ou téléphone ?</text><text x=\"180\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">fax</text><text x=\"460\" y=\"340\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">téléphone</text></svg>",
+    "texte": "Lequel est le plus ancien ?"
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M60 220H590\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"55\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">L’ordre des inventions</text><circle cx=\"110\" cy=\"220\" r=\"16\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"110\" y=\"180\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">1843</text><text x=\"110\" y=\"275\" text-anchor=\"middle\" font-size=\"26\">fax</text><circle cx=\"370\" cy=\"220\" r=\"16\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"370\" y=\"180\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">1865</text><text x=\"370\" y=\"275\" text-anchor=\"middle\" font-size=\"26\">Paris-Lyon</text><circle cx=\"530\" cy=\"220\" r=\"16\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"530\" y=\"180\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"34\">1876</text><text x=\"530\" y=\"275\" text-anchor=\"middle\" font-size=\"26\">téléphone</text></svg>",
+    "texte": "Le fax gagne avec 33 ans d’avance."
+   }
+  ],
+  "indices": [
+   "Le résultat est contraire au bon sens.",
+   "Un service de fax fonctionnait entre Paris et Lyon sous Napoléon III."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Fax"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Le fax, breveté en 1843, soit 33 ans avant le téléphone.",
+  "resume": "Remets-les dans l’ordre, sans tricher.",
+  "texte": "Le 27 mai 1843, l’Écossais Alexander Bain dépose le brevet d’une machine qui copie une image à distance, par un fil électrique. Le téléphone, lui, date de 1876.\n\nL’Italien Giovanni Caselli améliore l’idée avec son pantélégraphe. En 1865, un service commercial relie Paris à Lyon. On pouvait donc s’envoyer sa signature ou un dessin, mais pas se dire bonjour.\n\n## Pendant ce temps, dans l’Ouest\n\nEn 1843, des convois de pionniers américains partaient encore en chariot vers l’Oregon. Un cow-boy bien équipé aurait pu, en théorie, recevoir un fax.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#e2711d\"/><g transform=\"translate(80 110)\"><rect x=\"-46\" y=\"-12\" width=\"92\" height=\"56\" fill=\"#fffdfb\" rx=\"8\" stroke=\"#14213d\" stroke-width=\"4\"/><rect x=\"-28\" y=\"-50\" width=\"56\" height=\"40\" fill=\"#dfe9ff\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"-16\" cy=\"6\" r=\"4\" fill=\"#14213d\" /><circle cx=\"0\" cy=\"6\" r=\"4\" fill=\"#14213d\" /><circle cx=\"16\" cy=\"6\" r=\"4\" fill=\"#14213d\" /><circle cx=\"-16\" cy=\"22\" r=\"4\" fill=\"#14213d\" /><circle cx=\"0\" cy=\"22\" r=\"4\" fill=\"#14213d\" /><circle cx=\"16\" cy=\"22\" r=\"4\" fill=\"#14213d\" /></g><g transform=\"translate(180 120)\"><path d=\"M-42 36C-42 6-18 0 0 0S42 6 42 36z\" fill=\"#14213d\"/><circle cx=\"0\" cy=\"20\" r=\"11\" fill=\"#e2711d\" /><path d=\"M-44-8C-44-34 44-34 44-8l-18 3v-9h-52v9z\" fill=\"#14213d\"/></g><text x=\"130\" y=\"56\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"44\">?</text></svg>",
+  "titre": "Le fax, le téléphone et la conquête de l’Ouest",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "femme-trois-paquebots",
+  "aTrier": true,
+  "cree": 1798238311000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(280 266) scale(1.6)\"><path d=\"M-90 0H90L74 40H-78z\" fill=\"#14213d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-60\" y=\"-20\" width=\"120\" height=\"20\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-46-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#2f6fa8\" /><g transform=\"translate(520 280)\"><path d=\"M-60 0H70L50 24H-40z\" fill=\"#7a86a0\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-10\" y=\"-20\" width=\"40\" height=\"20\" fill=\"#9aa5bd\" /></g><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1911 : Olympic</text></svg>",
+    "texte": "1911 : l’Olympic, percuté par un navire de guerre. Il rentre au port."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#24407a\"/><g transform=\"translate(260 268) rotate(6) scale(1.6)\"><path d=\"M-90 0H90L74 40H-78z\" fill=\"#14213d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-60\" y=\"-20\" width=\"120\" height=\"20\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-46-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M470 310L510 190L550 150L610 230L630 310z\" fill=\"#fffdfb\" stroke=\"#9ad0ee\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#2f6fa8\" /><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fffdfb\" font-size=\"30\">1912 : Titanic</text></svg>",
+    "texte": "1912 : le Titanic heurte un iceberg. Elle est dans le canot 16."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(320 290) rotate(14) scale(1.6)\"><path d=\"M-90 0H90L74 40H-78z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-60\" y=\"-20\" width=\"120\" height=\"20\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-46-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"300\" width=\"640\" height=\"100\" fill=\"#2f6fa8\" /><circle cx=\"540\" cy=\"340\" r=\"22\" fill=\"#14213d\" /><path d=\"M540 340L572 340\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L563 363\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L540 372\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L517 363\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L508 340\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L517 317\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L540 308\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M540 340L563 317\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1916 : Britannic</text></svg>",
+    "texte": "1916 : le Britannic touche une mine. Il coule en 55 minutes."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Violet_Jessop"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Trois paquebots jumeaux, trois catastrophes, une hôtesse.",
+  "texte": "Violet Jessop était hôtesse à bord, puis infirmière. Elle a eu un rapport compliqué avec les bateaux.\n\n- 1911 : elle est sur l’Olympic quand il est percuté par un navire de guerre. Il rentre au port.\n- 1912 : elle est sur le Titanic. Elle s’en sort dans le canot numéro 16.\n- 1916 : infirmière pendant la guerre, elle est sur le Britannic quand il touche une mine en mer Égée. Il coule en 55 minutes.\n\nPour le troisième, elle a dû sauter de son canot, attiré par les hélices, et s’est blessée à la tête.\n\nL’Olympic, le Titanic et le Britannic étaient trois paquebots presque identiques, construits par la même compagnie.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#1f3f6e\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><g transform=\"translate(125 104) rotate(-8)\"><path d=\"M-90 0H90L74 40H-78z\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-60\" y=\"-20\" width=\"120\" height=\"20\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-46-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44-20l-3-32h15l-2 32z\" fill=\"#e2711d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"136\" width=\"250\" height=\"70\" fill=\"#2f6fa8\" /><circle cx=\"204\" cy=\"140\" r=\"20\" fill=\"#fffdfb\" stroke=\"#c4342d\" stroke-width=\"9\"/></svg>",
+  "titre": "Elle a survécu au Titanic, à son frère et à sa sœur",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "fourmi-elastique",
   "aTrier": true,
   "cree": 1798237202000,
@@ -1917,6 +2063,26 @@
   "wow": 9
  },
  {
+  "id": "grande-puanteur",
+  "aTrier": true,
+  "cree": 1798238312000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Great_Stink"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Rien de tel que d’être soi-même incommodé.",
+  "texte": "À Londres, en 1858, tous les égouts se jettent dans la Tamise. L’été est très chaud, et l’odeur devient insupportable. On l’appelle la Grande Puanteur.\n\nLe Parlement est au bord du fleuve. On trempe ses rideaux dans du chlorure de chaux pour masquer l’odeur. Sans succès. On envisage de déménager le gouvernement à Oxford.\n\nEt soudain, la loi que l’on attendait depuis des années est votée. Elle passe le 2 août 1858.\n\n## Une œuvre géante, et cachée\n\nL’ingénieur Joseph Bazalgette construit ensuite un réseau d’égouts entre 1859 et 1875. Il a transformé la santé de la ville. Tout cela grâce à quelques rideaux qui sentaient mauvais.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#7a8f4a\"/><rect x=\"110\" y=\"40\" width=\"40\" height=\"130\" fill=\"#c9a35a\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M104 40L130 4L156 40z\" fill=\"#5a6b4a\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"66\" r=\"15\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M130 66v-9M130 66h7\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"160\" width=\"250\" height=\"40\" fill=\"#4a5a2a\" /><path d=\"M40 150q-14-16 0-32t0-32\" fill=\"none\" stroke=\"#c9e07a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 150q-14-16 0-32t0-32\" fill=\"none\" stroke=\"#c9e07a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M186 150q-14-16 0-32t0-32\" fill=\"none\" stroke=\"#c9e07a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M218 150q-14-16 0-32t0-32\" fill=\"none\" stroke=\"#c9e07a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’été où Londres sentait si mauvais que les députés ont enfin agi",
+  "visuels": [],
+  "wow": 7
+ },
+ {
   "id": "guerre-38-minutes",
   "aTrier": true,
   "cree": 1798068015000,
@@ -1933,6 +2099,50 @@
   "theme": "Histoire",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><circle cx=\"125\" cy=\"98\" r=\"64\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"7\"/><path d=\"M125 98V52A46 46 0 1 1 90 128z\" fill=\"#ffd166\"/><path d=\"M125 98V50M125 98l-35 30\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"98\" r=\"7\" fill=\"#14213d\" /></svg>",
   "titre": "La guerre la plus courte de l’histoire a duré 38 minutes",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "guerre-de-l-oreille",
+  "aTrier": true,
+  "cree": 1798238314000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Celle du capitaine Jenkins, coupée huit ans plus tôt.",
+  "texte": "En 1731, dans les Caraïbes, des garde-côtes espagnols fouillent le bateau du capitaine britannique Robert Jenkins, soupçonné de contrebande. L’un d’eux lui aurait coupé une oreille.\n\nL’histoire ressort des années plus tard. À Londres, des politiciens qui veulent la guerre contre l’Espagne exhibent Jenkins au Parlement. Le scandale est énorme.\n\nEn 1739, la guerre éclate. Elle finit par se fondre dans un conflit européen plus vaste et ne s’achève qu’en 1748.\n\n## Le vrai sujet\n\nC’était surtout le commerce avec l’Amérique. Mais « la guerre des Droits de Douane » se serait moins bien vendue. On l’appelle encore la guerre de l’Oreille de Jenkins.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#c4342d\"/><path d=\"M150 54C130 22 78 34 78 86C78 112 92 118 96 142C100 172 138 176 144 146C148 128 168 116 166 88C165 72 160 62 150 54z\" fill=\"#e9b98c\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M102 86C102 58 142 56 144 84C146 104 126 104 122 122C120 134 112 134 110 128\" fill=\"none\" stroke=\"#b5714a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une guerre de neuf ans porte le nom d’une oreille",
+  "visuels": [],
+  "wow": 8
+ },
+ {
+  "id": "guerre-du-cochon",
+  "aTrier": true,
+  "cree": 1798238308000,
+  "liens": [
+   {
+    "titre": "Le service des parcs américains (en anglais)",
+    "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+   },
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Bilan des combats : un mort, le cochon.",
+  "texte": "En 1859, l’île San Juan, entre le Canada et les États-Unis, est revendiquée par les Britanniques et par les Américains. Tout le monde cohabite, jusqu’au 15 juin.\n\nCe jour-là, le fermier américain Lyman Cutlar trouve un cochon dans son potager. Il l’abat. Le cochon appartenait à une compagnie britannique, qui menace de le faire arrêter.\n\nL’affaire s’emballe. Les Américains débarquent des soldats, les Britanniques envoient des navires. On se retrouve avec 461 Américains et 14 canons d’un côté, 2 140 Britanniques et cinq navires de guerre de l’autre.\n\n## La sagesse d’un amiral\n\nL’amiral britannique Baynes refuse de déclencher une guerre pour un cochon. Les deux camps restent sur l’île pendant plus de dix ans, sans un coup de feu.\n\nC’est finalement l’Allemagne qui tranche, en 1872 : l’île est américaine.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#5fb878\"/><g transform=\"translate(115 112) scale(1.35)\"><ellipse cx=\"0\" cy=\"0\" rx=\"52\" ry=\"34\" fill=\"#f2a6b0\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"-10\" r=\"24\" fill=\"#f2a6b0\" stroke=\"#14213d\" stroke-width=\"4\"/><ellipse cx=\"66\" cy=\"-6\" rx=\"9\" ry=\"12\" fill=\"#d97a88\" /><circle cx=\"48\" cy=\"-18\" r=\"4\" fill=\"#14213d\" /><path d=\"M34-30l-4-16 18 8z\" fill=\"#d97a88\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-34\" y=\"26\" width=\"11\" height=\"22\" fill=\"#d97a88\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"-14\" y=\"26\" width=\"11\" height=\"22\" fill=\"#d97a88\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"10\" y=\"26\" width=\"11\" height=\"22\" fill=\"#d97a88\" stroke=\"#14213d\" stroke-width=\"3\"/><rect x=\"28\" y=\"26\" width=\"11\" height=\"22\" fill=\"#d97a88\" stroke=\"#14213d\" stroke-width=\"3\"/><path d=\"M-52-4q-18-4-10-16\" fill=\"none\" stroke=\"#d97a88\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M20 190V60l40 10-40 14\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Deux empires ont failli se faire la guerre pour un cochon",
   "visuels": [],
   "wow": 9
  },
@@ -2326,6 +2536,40 @@
   "wow": 9
  },
  {
+  "id": "longueur-de-la-cote",
+  "aTrier": true,
+  "cree": 1798238304000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 241.2L42 242.7L44 244.7L46 247.1L48 249.6L50 251.8L52 253.4L54 254.3L56 254.3L58 253.2L60 251.2L62 248.3L64 244.7L66 240.7L68 236.5L70 232.5L72 229.1L74 226.6L76 225.3L78 225.3L80 226.9L82 230.0L84 234.7L86 240.7L88 247.8L90 255.8L92 264.1L94 272.6L96 280.7L98 288.1L100 294.6L102 299.8L104 303.7L106 306.2L108 307.3L110 307.1L112 306.0L114 304.0L116 301.6L118 299.1L120 296.7L122 294.7L124 293.4L126 292.7L128 292.9L130 293.9L132 295.4L134 297.3L136 299.4L138 301.3L140 302.7L142 303.2L144 302.6L146 300.7L148 297.3L150 292.3L152 285.9L154 278.0L156 269.0L158 259.1L160 248.6L162 238.1L164 227.8L166 218.1L168 209.4L170 201.9L172 195.8L174 191.2L176 188.1L178 186.4L180 185.8L182 186.2L184 187.2L186 188.5L188 189.7L190 190.7L192 191.0L194 190.6L196 189.4L198 187.3L200 184.4L202 180.9L204 177.1L206 173.2L208 169.4L210 166.3L212 163.9L214 162.6L216 162.6L218 163.9L220 166.5L222 170.4L224 175.3L226 181.0L228 187.1L230 193.4L232 199.3L234 204.6L236 208.9L238 211.9L240 213.5L242 213.5L244 211.8L246 208.7L248 204.3L250 198.8L252 192.5L254 185.8L256 179.1L258 172.7L260 166.8L262 161.8L264 157.7L266 154.7L268 152.6L270 151.4L272 151.0L274 150.9L276 151.1L278 151.1L280 150.6L282 149.5L284 147.5L286 144.4L288 140.4L290 135.3L292 129.4L294 122.8L296 116.0L298 109.1L300 102.7L302 97.1L304 92.5L306 89.3L308 87.8L310 87.9L312 89.8L314 93.4L316 98.6L318 105.0L320 112.3L322 120.3L324 128.5L326 136.6L328 144.2L330 151.0L332 157.0L334 161.8L336 165.6L338 168.4L340 170.4L342 171.7L344 172.7L346 173.6L348 174.8L350 176.4L352 178.8L354 182.1L356 186.4L358 191.7L360 197.9L362 204.7L364 212.0L366 219.4L368 226.6L370 233.2L372 238.8L374 243.3L376 246.3L378 247.8L380 247.6L382 245.9L384 242.7L386 238.3L388 233.1L390 227.2L392 221.2L394 215.5L396 210.3L398 205.9L400 202.7L402 200.7L404 200.1L406 200.7L408 202.5L410 205.2L412 208.6L414 212.4L416 216.3L418 219.9L420 223.1L422 225.5L424 227.1L426 227.7L428 227.5L430 226.6L432 225.2L434 223.5L436 221.8L438 220.6L440 220.1L442 220.5L444 222.2L446 225.2L448 229.8L450 235.7L452 242.9L454 251.2L456 260.3L458 269.9L460 279.5L462 288.8L464 297.4L466 305.0L468 311.2L470 316.0L472 319.2L474 320.8L476 321.0L478 319.8L480 317.6L482 314.7L484 311.4L486 308.1L488 304.9L490 302.3L492 300.3L494 299.0L496 298.6L498 298.8L500 299.6L502 300.8L504 302.0L506 302.9L508 303.2L510 302.7L512 301.1L514 298.2L516 293.9L518 288.2L520 281.2L522 273.2L524 264.3L526 254.8L528 245.3L530 235.9L532 227.2L534 219.5L536 213.0L538 207.9L540 204.4L542 202.6L544 202.2L546 203.1L548 205.2L550 208.1L552 211.4L554 214.8L556 217.9L558 220.6L560 222.5L562 223.5L564 223.4L566 222.5L568 220.7L570 218.2L572 215.3L574 212.3L576 209.5L578 207.2L580 205.6L582 205.0L584 205.5L586 207.1L588 209.7L590 213.3L592 217.7L594 222.4L596 227.2L598 231.8L600 235.7V400H40z\" fill=\"#8fcf8f\" stroke=\"#5a9a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40.0 241.2L167.5 211.5L282.0 149.5L373.5 242.3L478.0 319.8L539.5 205.2\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"241.234\" r=\"6\" fill=\"#14213d\" /><circle cx=\"167.5\" cy=\"211.464\" r=\"6\" fill=\"#14213d\" /><circle cx=\"282\" cy=\"149.495\" r=\"6\" fill=\"#14213d\" /><circle cx=\"373.5\" cy=\"242.31\" r=\"6\" fill=\"#14213d\" /><circle cx=\"478\" cy=\"319.815\" r=\"6\" fill=\"#14213d\" /><circle cx=\"539.5\" cy=\"205.163\" r=\"6\" fill=\"#14213d\" /><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">Longueur : 650</text></svg>",
+    "texte": "Avec une grande règle, on saute les baies."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 241.2L42 242.7L44 244.7L46 247.1L48 249.6L50 251.8L52 253.4L54 254.3L56 254.3L58 253.2L60 251.2L62 248.3L64 244.7L66 240.7L68 236.5L70 232.5L72 229.1L74 226.6L76 225.3L78 225.3L80 226.9L82 230.0L84 234.7L86 240.7L88 247.8L90 255.8L92 264.1L94 272.6L96 280.7L98 288.1L100 294.6L102 299.8L104 303.7L106 306.2L108 307.3L110 307.1L112 306.0L114 304.0L116 301.6L118 299.1L120 296.7L122 294.7L124 293.4L126 292.7L128 292.9L130 293.9L132 295.4L134 297.3L136 299.4L138 301.3L140 302.7L142 303.2L144 302.6L146 300.7L148 297.3L150 292.3L152 285.9L154 278.0L156 269.0L158 259.1L160 248.6L162 238.1L164 227.8L166 218.1L168 209.4L170 201.9L172 195.8L174 191.2L176 188.1L178 186.4L180 185.8L182 186.2L184 187.2L186 188.5L188 189.7L190 190.7L192 191.0L194 190.6L196 189.4L198 187.3L200 184.4L202 180.9L204 177.1L206 173.2L208 169.4L210 166.3L212 163.9L214 162.6L216 162.6L218 163.9L220 166.5L222 170.4L224 175.3L226 181.0L228 187.1L230 193.4L232 199.3L234 204.6L236 208.9L238 211.9L240 213.5L242 213.5L244 211.8L246 208.7L248 204.3L250 198.8L252 192.5L254 185.8L256 179.1L258 172.7L260 166.8L262 161.8L264 157.7L266 154.7L268 152.6L270 151.4L272 151.0L274 150.9L276 151.1L278 151.1L280 150.6L282 149.5L284 147.5L286 144.4L288 140.4L290 135.3L292 129.4L294 122.8L296 116.0L298 109.1L300 102.7L302 97.1L304 92.5L306 89.3L308 87.8L310 87.9L312 89.8L314 93.4L316 98.6L318 105.0L320 112.3L322 120.3L324 128.5L326 136.6L328 144.2L330 151.0L332 157.0L334 161.8L336 165.6L338 168.4L340 170.4L342 171.7L344 172.7L346 173.6L348 174.8L350 176.4L352 178.8L354 182.1L356 186.4L358 191.7L360 197.9L362 204.7L364 212.0L366 219.4L368 226.6L370 233.2L372 238.8L374 243.3L376 246.3L378 247.8L380 247.6L382 245.9L384 242.7L386 238.3L388 233.1L390 227.2L392 221.2L394 215.5L396 210.3L398 205.9L400 202.7L402 200.7L404 200.1L406 200.7L408 202.5L410 205.2L412 208.6L414 212.4L416 216.3L418 219.9L420 223.1L422 225.5L424 227.1L426 227.7L428 227.5L430 226.6L432 225.2L434 223.5L436 221.8L438 220.6L440 220.1L442 220.5L444 222.2L446 225.2L448 229.8L450 235.7L452 242.9L454 251.2L456 260.3L458 269.9L460 279.5L462 288.8L464 297.4L466 305.0L468 311.2L470 316.0L472 319.2L474 320.8L476 321.0L478 319.8L480 317.6L482 314.7L484 311.4L486 308.1L488 304.9L490 302.3L492 300.3L494 299.0L496 298.6L498 298.8L500 299.6L502 300.8L504 302.0L506 302.9L508 303.2L510 302.7L512 301.1L514 298.2L516 293.9L518 288.2L520 281.2L522 273.2L524 264.3L526 254.8L528 245.3L530 235.9L532 227.2L534 219.5L536 213.0L538 207.9L540 204.4L542 202.6L544 202.2L546 203.1L548 205.2L550 208.1L552 211.4L554 214.8L556 217.9L558 220.6L560 222.5L562 223.5L564 223.4L566 222.5L568 220.7L570 218.2L572 215.3L574 212.3L576 209.5L578 207.2L580 205.6L582 205.0L584 205.5L586 207.1L588 209.7L590 213.3L592 217.7L594 222.4L596 227.2L598 231.8L600 235.7V400H40z\" fill=\"#8fcf8f\" stroke=\"#5a9a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40.0 241.2L91.5 262.0L134.0 297.3L160.0 248.6L172.5 194.5L219.0 165.0L272.5 150.9L300.0 102.7L329.5 149.4L359.5 196.3L378.5 247.9L429.5 226.9L459.0 274.7L506.5 303.0L527.0 250.0L571.0 216.8\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"241.234\" r=\"6\" fill=\"#14213d\" /><circle cx=\"91.5\" cy=\"262.017\" r=\"6\" fill=\"#14213d\" /><circle cx=\"134\" cy=\"297.348\" r=\"6\" fill=\"#14213d\" /><circle cx=\"160\" cy=\"248.626\" r=\"6\" fill=\"#14213d\" /><circle cx=\"172.5\" cy=\"194.532\" r=\"6\" fill=\"#14213d\" /><circle cx=\"219\" cy=\"165.026\" r=\"6\" fill=\"#14213d\" /><circle cx=\"272.5\" cy=\"150.934\" r=\"6\" fill=\"#14213d\" /><circle cx=\"300\" cy=\"102.725\" r=\"6\" fill=\"#14213d\" /><circle cx=\"329.5\" cy=\"149.394\" r=\"6\" fill=\"#14213d\" /><circle cx=\"359.5\" cy=\"196.263\" r=\"6\" fill=\"#14213d\" /><circle cx=\"378.5\" cy=\"247.916\" r=\"6\" fill=\"#14213d\" /><circle cx=\"429.5\" cy=\"226.9\" r=\"6\" fill=\"#14213d\" /><circle cx=\"459\" cy=\"274.726\" r=\"6\" fill=\"#14213d\" /><circle cx=\"506.5\" cy=\"303.027\" r=\"6\" fill=\"#14213d\" /><circle cx=\"527\" cy=\"250.04\" r=\"6\" fill=\"#14213d\" /><circle cx=\"571\" cy=\"216.796\" r=\"6\" fill=\"#14213d\" /><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">Longueur : 825</text></svg>",
+    "texte": "Avec une règle plus petite, on en suit davantage."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 241.2L42 242.7L44 244.7L46 247.1L48 249.6L50 251.8L52 253.4L54 254.3L56 254.3L58 253.2L60 251.2L62 248.3L64 244.7L66 240.7L68 236.5L70 232.5L72 229.1L74 226.6L76 225.3L78 225.3L80 226.9L82 230.0L84 234.7L86 240.7L88 247.8L90 255.8L92 264.1L94 272.6L96 280.7L98 288.1L100 294.6L102 299.8L104 303.7L106 306.2L108 307.3L110 307.1L112 306.0L114 304.0L116 301.6L118 299.1L120 296.7L122 294.7L124 293.4L126 292.7L128 292.9L130 293.9L132 295.4L134 297.3L136 299.4L138 301.3L140 302.7L142 303.2L144 302.6L146 300.7L148 297.3L150 292.3L152 285.9L154 278.0L156 269.0L158 259.1L160 248.6L162 238.1L164 227.8L166 218.1L168 209.4L170 201.9L172 195.8L174 191.2L176 188.1L178 186.4L180 185.8L182 186.2L184 187.2L186 188.5L188 189.7L190 190.7L192 191.0L194 190.6L196 189.4L198 187.3L200 184.4L202 180.9L204 177.1L206 173.2L208 169.4L210 166.3L212 163.9L214 162.6L216 162.6L218 163.9L220 166.5L222 170.4L224 175.3L226 181.0L228 187.1L230 193.4L232 199.3L234 204.6L236 208.9L238 211.9L240 213.5L242 213.5L244 211.8L246 208.7L248 204.3L250 198.8L252 192.5L254 185.8L256 179.1L258 172.7L260 166.8L262 161.8L264 157.7L266 154.7L268 152.6L270 151.4L272 151.0L274 150.9L276 151.1L278 151.1L280 150.6L282 149.5L284 147.5L286 144.4L288 140.4L290 135.3L292 129.4L294 122.8L296 116.0L298 109.1L300 102.7L302 97.1L304 92.5L306 89.3L308 87.8L310 87.9L312 89.8L314 93.4L316 98.6L318 105.0L320 112.3L322 120.3L324 128.5L326 136.6L328 144.2L330 151.0L332 157.0L334 161.8L336 165.6L338 168.4L340 170.4L342 171.7L344 172.7L346 173.6L348 174.8L350 176.4L352 178.8L354 182.1L356 186.4L358 191.7L360 197.9L362 204.7L364 212.0L366 219.4L368 226.6L370 233.2L372 238.8L374 243.3L376 246.3L378 247.8L380 247.6L382 245.9L384 242.7L386 238.3L388 233.1L390 227.2L392 221.2L394 215.5L396 210.3L398 205.9L400 202.7L402 200.7L404 200.1L406 200.7L408 202.5L410 205.2L412 208.6L414 212.4L416 216.3L418 219.9L420 223.1L422 225.5L424 227.1L426 227.7L428 227.5L430 226.6L432 225.2L434 223.5L436 221.8L438 220.6L440 220.1L442 220.5L444 222.2L446 225.2L448 229.8L450 235.7L452 242.9L454 251.2L456 260.3L458 269.9L460 279.5L462 288.8L464 297.4L466 305.0L468 311.2L470 316.0L472 319.2L474 320.8L476 321.0L478 319.8L480 317.6L482 314.7L484 311.4L486 308.1L488 304.9L490 302.3L492 300.3L494 299.0L496 298.6L498 298.8L500 299.6L502 300.8L504 302.0L506 302.9L508 303.2L510 302.7L512 301.1L514 298.2L516 293.9L518 288.2L520 281.2L522 273.2L524 264.3L526 254.8L528 245.3L530 235.9L532 227.2L534 219.5L536 213.0L538 207.9L540 204.4L542 202.6L544 202.2L546 203.1L548 205.2L550 208.1L552 211.4L554 214.8L556 217.9L558 220.6L560 222.5L562 223.5L564 223.4L566 222.5L568 220.7L570 218.2L572 215.3L574 212.3L576 209.5L578 207.2L580 205.6L582 205.0L584 205.5L586 207.1L588 209.7L590 213.3L592 217.7L594 222.4L596 227.2L598 231.8L600 235.7V400H40z\" fill=\"#8fcf8f\" stroke=\"#5a9a5a\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40.0 241.2L48.5 250.2L60.5 250.6L66.5 239.6L72.5 228.4L83.5 233.4L87.5 246.0L90.5 257.8L93.5 270.5L96.5 282.6L100.0 294.6L105.5 305.7L117.0 300.3L126.5 292.7L136.5 299.9L148.5 296.2L152.5 284.0L155.5 271.3L158.0 259.1L160.5 246.0L163.0 232.9L165.5 220.4L168.5 207.4L172.0 195.8L179.0 186.0L190.5 190.8L200.5 183.6L206.5 172.2L214.0 162.6L222.5 171.5L227.0 184.0L231.0 196.4L235.5 208.0L247.5 205.5L251.5 194.1L255.0 182.5L259.0 169.7L264.0 157.7L274.0 150.9L285.0 146.1L290.5 133.9L294.5 121.1L298.0 109.1L302.0 97.1L310.0 87.9L316.0 98.6L319.5 110.4L322.5 122.3L325.5 134.6L329.0 147.7L333.0 159.5L339.5 170.0L350.0 176.4L356.5 187.7L360.5 199.5L364.0 212.0L367.5 224.8L371.5 237.5L378.0 247.8L386.0 238.3L390.5 225.7L394.5 214.1L400.0 202.7L411.5 207.7L417.5 219.1L426.0 227.7L436.5 221.5L447.0 227.3L451.0 239.2L454.0 251.2L457.0 265.1L459.5 277.1L462.5 291.0L465.5 303.2L469.5 314.9L481.5 315.5L488.0 304.9L498.5 299.0L510.0 302.7L516.5 292.6L520.5 279.3L523.5 266.5L526.5 252.4L529.0 240.5L532.0 227.2L535.5 214.5L541.0 203.3L551.5 210.5L558.5 221.1L570.5 217.5L577.5 207.7L589.0 211.4L594.0 222.4L599.0 233.8\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"241.234\" r=\"3\" fill=\"#14213d\" /><circle cx=\"48.5\" cy=\"250.157\" r=\"3\" fill=\"#14213d\" /><circle cx=\"60.5\" cy=\"250.575\" r=\"3\" fill=\"#14213d\" /><circle cx=\"66.5\" cy=\"239.614\" r=\"3\" fill=\"#14213d\" /><circle cx=\"72.5\" cy=\"228.387\" r=\"3\" fill=\"#14213d\" /><circle cx=\"83.5\" cy=\"233.399\" r=\"3\" fill=\"#14213d\" /><circle cx=\"87.5\" cy=\"245.961\" r=\"3\" fill=\"#14213d\" /><circle cx=\"90.5\" cy=\"257.825\" r=\"3\" fill=\"#14213d\" /><circle cx=\"93.5\" cy=\"270.472\" r=\"3\" fill=\"#14213d\" /><circle cx=\"96.5\" cy=\"282.612\" r=\"3\" fill=\"#14213d\" /><circle cx=\"100\" cy=\"294.568\" r=\"3\" fill=\"#14213d\" /><circle cx=\"105.5\" cy=\"305.682\" r=\"3\" fill=\"#14213d\" /><circle cx=\"117\" cy=\"300.349\" r=\"3\" fill=\"#14213d\" /><circle cx=\"126.5\" cy=\"292.718\" r=\"3\" fill=\"#14213d\" /><circle cx=\"136.5\" cy=\"299.919\" r=\"3\" fill=\"#14213d\" /><circle cx=\"148.5\" cy=\"296.218\" r=\"3\" fill=\"#14213d\" /><circle cx=\"152.5\" cy=\"284.02\" r=\"3\" fill=\"#14213d\" /><circle cx=\"155.5\" cy=\"271.311\" r=\"3\" fill=\"#14213d\" /><circle cx=\"158\" cy=\"259.051\" r=\"3\" fill=\"#14213d\" /><circle cx=\"160.5\" cy=\"245.984\" r=\"3\" fill=\"#14213d\" /><circle cx=\"163\" cy=\"232.862\" r=\"3\" fill=\"#14213d\" /><circle cx=\"165.5\" cy=\"220.44\" r=\"3\" fill=\"#14213d\" /><circle cx=\"168.5\" cy=\"207.397\" r=\"3\" fill=\"#14213d\" /><circle cx=\"172\" cy=\"195.822\" r=\"3\" fill=\"#14213d\" /><circle cx=\"179\" cy=\"185.955\" r=\"3\" fill=\"#14213d\" /><circle cx=\"190.5\" cy=\"190.802\" r=\"3\" fill=\"#14213d\" /><circle cx=\"200.5\" cy=\"183.591\" r=\"3\" fill=\"#14213d\" /><circle cx=\"206.5\" cy=\"172.198\" r=\"3\" fill=\"#14213d\" /><circle cx=\"214\" cy=\"162.631\" r=\"3\" fill=\"#14213d\" /><circle cx=\"222.5\" cy=\"171.5\" r=\"3\" fill=\"#14213d\" /><circle cx=\"227\" cy=\"184.019\" r=\"3\" fill=\"#14213d\" /><circle cx=\"231\" cy=\"196.423\" r=\"3\" fill=\"#14213d\" /><circle cx=\"235.5\" cy=\"207.967\" r=\"3\" fill=\"#14213d\" /><circle cx=\"247.5\" cy=\"205.496\" r=\"3\" fill=\"#14213d\" /><circle cx=\"251.5\" cy=\"194.128\" r=\"3\" fill=\"#14213d\" /><circle cx=\"255\" cy=\"182.475\" r=\"3\" fill=\"#14213d\" /><circle cx=\"259\" cy=\"169.684\" r=\"3\" fill=\"#14213d\" /><circle cx=\"264\" cy=\"157.719\" r=\"3\" fill=\"#14213d\" /><circle cx=\"274\" cy=\"150.948\" r=\"3\" fill=\"#14213d\" /><circle cx=\"285\" cy=\"146.084\" r=\"3\" fill=\"#14213d\" /><circle cx=\"290.5\" cy=\"133.866\" r=\"3\" fill=\"#14213d\" /><circle cx=\"294.5\" cy=\"121.126\" r=\"3\" fill=\"#14213d\" /><circle cx=\"298\" cy=\"109.15\" r=\"3\" fill=\"#14213d\" /><circle cx=\"302\" cy=\"97.0643\" r=\"3\" fill=\"#14213d\" /><circle cx=\"310\" cy=\"87.9264\" r=\"3\" fill=\"#14213d\" /><circle cx=\"316\" cy=\"98.567\" r=\"3\" fill=\"#14213d\" /><circle cx=\"319.5\" cy=\"110.412\" r=\"3\" fill=\"#14213d\" /><circle cx=\"322.5\" cy=\"122.33\" r=\"3\" fill=\"#14213d\" /><circle cx=\"325.5\" cy=\"134.569\" r=\"3\" fill=\"#14213d\" /><circle cx=\"329\" cy=\"147.702\" r=\"3\" fill=\"#14213d\" /><circle cx=\"333\" cy=\"159.535\" r=\"3\" fill=\"#14213d\" /><circle cx=\"339.5\" cy=\"169.98\" r=\"3\" fill=\"#14213d\" /><circle cx=\"350\" cy=\"176.416\" r=\"3\" fill=\"#14213d\" /><circle cx=\"356.5\" cy=\"187.674\" r=\"3\" fill=\"#14213d\" /><circle cx=\"360.5\" cy=\"199.53\" r=\"3\" fill=\"#14213d\" /><circle cx=\"364\" cy=\"211.995\" r=\"3\" fill=\"#14213d\" /><circle cx=\"367.5\" cy=\"224.81\" r=\"3\" fill=\"#14213d\" /><circle cx=\"371.5\" cy=\"237.513\" r=\"3\" fill=\"#14213d\" /><circle cx=\"378\" cy=\"247.804\" r=\"3\" fill=\"#14213d\" /><circle cx=\"386\" cy=\"238.342\" r=\"3\" fill=\"#14213d\" /><circle cx=\"390.5\" cy=\"225.737\" r=\"3\" fill=\"#14213d\" /><circle cx=\"394.5\" cy=\"214.093\" r=\"3\" fill=\"#14213d\" /><circle cx=\"400\" cy=\"202.684\" r=\"3\" fill=\"#14213d\" /><circle cx=\"411.5\" cy=\"207.736\" r=\"3\" fill=\"#14213d\" /><circle cx=\"417.5\" cy=\"219.073\" r=\"3\" fill=\"#14213d\" /><circle cx=\"426\" cy=\"227.719\" r=\"3\" fill=\"#14213d\" /><circle cx=\"436.5\" cy=\"221.486\" r=\"3\" fill=\"#14213d\" /><circle cx=\"447\" cy=\"227.316\" r=\"3\" fill=\"#14213d\" /><circle cx=\"451\" cy=\"239.151\" r=\"3\" fill=\"#14213d\" /><circle cx=\"454\" cy=\"251.235\" r=\"3\" fill=\"#14213d\" /><circle cx=\"457\" cy=\"265.09\" r=\"3\" fill=\"#14213d\" /><circle cx=\"459.5\" cy=\"277.13\" r=\"3\" fill=\"#14213d\" /><circle cx=\"462.5\" cy=\"291.037\" r=\"3\" fill=\"#14213d\" /><circle cx=\"465.5\" cy=\"303.179\" r=\"3\" fill=\"#14213d\" /><circle cx=\"469.5\" cy=\"314.936\" r=\"3\" fill=\"#14213d\" /><circle cx=\"481.5\" cy=\"315.522\" r=\"3\" fill=\"#14213d\" /><circle cx=\"488\" cy=\"304.925\" r=\"3\" fill=\"#14213d\" /><circle cx=\"498.5\" cy=\"298.997\" r=\"3\" fill=\"#14213d\" /><circle cx=\"510\" cy=\"302.697\" r=\"3\" fill=\"#14213d\" /><circle cx=\"516.5\" cy=\"292.578\" r=\"3\" fill=\"#14213d\" /><circle cx=\"520.5\" cy=\"279.313\" r=\"3\" fill=\"#14213d\" /><circle cx=\"523.5\" cy=\"266.546\" r=\"3\" fill=\"#14213d\" /><circle cx=\"526.5\" cy=\"252.438\" r=\"3\" fill=\"#14213d\" /><circle cx=\"529\" cy=\"240.542\" r=\"3\" fill=\"#14213d\" /><circle cx=\"532\" cy=\"227.221\" r=\"3\" fill=\"#14213d\" /><circle cx=\"535.5\" cy=\"214.465\" r=\"3\" fill=\"#14213d\" /><circle cx=\"541\" cy=\"203.304\" r=\"3\" fill=\"#14213d\" /><circle cx=\"551.5\" cy=\"210.522\" r=\"3\" fill=\"#14213d\" /><circle cx=\"558.5\" cy=\"221.146\" r=\"3\" fill=\"#14213d\" /><circle cx=\"570.5\" cy=\"217.508\" r=\"3\" fill=\"#14213d\" /><circle cx=\"577.5\" cy=\"207.727\" r=\"3\" fill=\"#14213d\" /><circle cx=\"589\" cy=\"211.421\" r=\"3\" fill=\"#14213d\" /><circle cx=\"594\" cy=\"222.402\" r=\"3\" fill=\"#14213d\" /><circle cx=\"599\" cy=\"233.842\" r=\"3\" fill=\"#14213d\" /><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">Longueur : 1116</text></svg>",
+    "texte": "Avec une toute petite règle, la même côte s’allonge encore."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Plus la règle est petite, plus la côte est longue.",
+  "texte": "Mesure la côte de la Grande-Bretagne avec une règle de 100 kilomètres : tu trouves environ 2 800 kilomètres. Avec une règle de 50 kilomètres, tu trouves 3 400. La côte n’a pas bougé.\n\nUne petite règle entre dans les baies que la grande saute. Avec une règle d’un mètre, il faudrait suivre chaque rocher. Avec une règle d’un millimètre, chaque caillou. La longueur grandit sans jamais se stabiliser. C’est vrai aussi pour la Bretagne, la nôtre.\n\n## La frontière qui changeait de taille\n\nLe scientifique Lewis Fry Richardson s’en est aperçu en comparant les chiffres officiels. Pour la même frontière commune, l’Espagne et le Portugal annonçaient deux longueurs différentes : 987 et 1 214 kilomètres.\n\nBenoît Mandelbrot en a fait un article célèbre en 1967, à l’origine des fractales.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#3f8fd0\"/><path d=\"M0 200V120L20 96L34 112L52 74L70 96L84 60L110 88L122 70L140 108L160 84L176 120L200 100L214 132L250 110V200z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(140 42) rotate(-8)\"><rect x=\"-80\" y=\"-13\" width=\"160\" height=\"26\" fill=\"#ffd166\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M-64-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-32-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-16-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M64-11v10\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Personne ne peut dire combien mesure la côte de la Grande-Bretagne",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "loup-chevre-chou",
   "aTrier": true,
   "cree": 1798214900000,
@@ -2400,6 +2644,44 @@
   "theme": "Espace",
   "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"48\" cy=\"150\" r=\"60\" fill=\"#49a6e0\" /><path d=\"M20 130c20-20 44-8 38 12s-20 16-24 30-20-6-14-42z\" fill=\"#5fb878\"/><circle cx=\"188\" cy=\"62\" r=\"27\" fill=\"#e8e3d3\" /><circle cx=\"180\" cy=\"54\" r=\"5\" fill=\"#c9c2ab\" /><circle cx=\"196\" cy=\"70\" r=\"4\" fill=\"#c9c2ab\" /><path d=\"M100 118l48-32\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"10 9\"/><path d=\"M218 40l16-12m-14 0h14v14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "titre": "La Lune s’éloigne de nous de 3,8 centimètres par an",
+  "visuels": [],
+  "wow": 9
+ },
+ {
+  "id": "machine-inutile",
+  "aTrier": true,
+  "cree": 1798238307000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(320 250) scale(1.3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"100\" fill=\"#a8741a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-96\" y=\"-34\" width=\"192\" height=\"18\" fill=\"#c98f35\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(400 206)\"><path d=\"M0 0l-14-34\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-14\" cy=\"-36\" r=\"10\" fill=\"#c4342d\" /></g></svg>",
+    "texte": "Une boîte et un interrupteur."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(320 250) scale(1.3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"100\" fill=\"#a8741a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-96\" y=\"-34\" width=\"192\" height=\"18\" fill=\"#c98f35\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(400 206)\"><path d=\"M0 0l14-34\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"14\" cy=\"-36\" r=\"10\" fill=\"#2f8a4e\" /></g><g transform=\"translate(480 120)\"><path d=\"M40-40L-46 40\" fill=\"none\" stroke=\"#e9b98c\" stroke-width=\"26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "texte": "On l’allume."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M230 224C230 60 350 60 392 160\" fill=\"none\" stroke=\"#e9b98c\" stroke-width=\"26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M230 224C230 120 236 110 246 100\" fill=\"none\" stroke=\"#2a4fc9\" stroke-width=\"30\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(320 250) scale(1.3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"100\" fill=\"#a8741a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-96\" y=\"-34\" width=\"192\" height=\"18\" fill=\"#c98f35\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(400 206)\"><path d=\"M0 0l-6-34\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-6\" cy=\"-36\" r=\"10\" fill=\"#c4342d\" /></g></svg>",
+    "texte": "Le couvercle se soulève, une main sort et éteint."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(320 250) scale(1.3)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"100\" fill=\"#a8741a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-96\" y=\"-34\" width=\"192\" height=\"18\" fill=\"#c98f35\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"5\"/></g><g transform=\"translate(400 206)\"><path d=\"M0 0l-14-34\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"-14\" cy=\"-36\" r=\"10\" fill=\"#c4342d\" /></g><text x=\"320\" y=\"90\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"60\">…</text></svg>",
+    "texte": "Elle rentre. Le travail est terminé."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Useless_machine"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "L’objet officiel de ce site, en quelque sorte.",
+  "texte": "C’est une boîte avec un interrupteur. On l’allume. Le couvercle s’ouvre, une main sort, éteint l’interrupteur et rentre dans la boîte. Fin.\n\nElle a été imaginée en 1952 par Marvin Minsky, alors étudiant aux laboratoires Bell, et futur pionnier de l’intelligence artificielle.\n\n## Un peu inquiétante quand même\n\nL’écrivain Arthur C. Clarke en a vu une et l’a trouvée sinistre : une machine qui ne fait rien, absolument rien, sauf s’éteindre toute seule.\n\nOn peut en acheter ou en fabriquer une. Elle amuse tout le monde pendant dix bonnes minutes, ce qui est beaucoup pour un objet qui refuse de travailler.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ff7657\"/><g transform=\"translate(125 116)\"><rect x=\"-90\" y=\"-20\" width=\"180\" height=\"100\" fill=\"#a8741a\" rx=\"6\" stroke=\"#14213d\" stroke-width=\"5\"/><rect x=\"-96\" y=\"-34\" width=\"192\" height=\"18\" fill=\"#c98f35\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"5\"/></g><path d=\"M165 82v-24\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"165\" cy=\"54\" r=\"9\" fill=\"#c4342d\" /><text x=\"98\" y=\"158\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"30\">OFF</text></svg>",
+  "titre": "La machine dont le seul but est de s’éteindre elle-même",
   "visuels": [],
   "wow": 9
  },
@@ -2957,6 +3239,40 @@
   "wow": 9
  },
  {
+  "id": "objet-qui-se-releve",
+  "aTrier": true,
+  "cree": 1798238303000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 320H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(320 247.174) rotate(115) scale(1.25)\"><path d=\"M-60 34C-74 0-40-46 0-52C40-46 74 0 60 34C40 58-40 58-60 34z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-52C-14-10-14 20 0 52M-62 20C-30 34 30 34 62 20\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "texte": "Posé de travers…"
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 320H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(320 230.187) rotate(55) scale(1.25)\"><path d=\"M-60 34C-74 0-40-46 0-52C40-46 74 0 60 34C40 58-40 58-60 34z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-52C-14-10-14 20 0 52M-62 20C-30 34 30 34 62 20\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M190 170q30-70 100-80\" fill=\"none\" stroke=\"#ff7657\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "… il roule tout seul…"
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M40 320H600\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(320 251) scale(1.25)\"><path d=\"M-60 34C-74 0-40-46 0-52C40-46 74 0 60 34C40 58-40 58-60 34z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-52C-14-10-14 20 0 52M-62 20C-30 34 30 34 62 20\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "texte": "… et revient toujours sur la même position."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/G%C3%B6mb%C3%B6c"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "On a mis onze ans à le trouver. Les tortues l’avaient déjà.",
+  "texte": "Un culbuto se relève parce qu’il a du plomb dans les fesses. Peut-on faire la même chose avec un objet plein, d’une seule matière, sans creux ni triche ?\n\nEn 1995, le mathématicien russe Vladimir Arnold pense que oui. En 2006, les Hongrois Gábor Domokos et Péter Várkonyi le démontrent et en construisent un. Ils l’appellent le Gömböc.\n\nIl n’a qu’une seule position stable et une seule position instable. Pose-le n’importe comment : il roule, hésite, et revient toujours au même endroit.\n\n## Les tortues étaient au courant\n\nCertaines tortues ont une carapace bombée qui s’en approche. Retournées sur le dos, elles basculent presque toutes seules pour se remettre sur leurs pattes.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><g transform=\"translate(125 104) scale(1.2)\"><path d=\"M-60 34C-74 0-40-46 0-52C40-46 74 0 60 34C40 58-40 58-60 34z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0-52C-14-10-14 20 0 52M-62 20C-30 34 30 34 62 20\" fill=\"none\" stroke=\"#c98f35\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M40 60q10-26 36-34M210 60q-10-26-36-34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 178H230\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "L’objet qui se remet toujours debout, sans aucun poids caché",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "olympus-mons",
   "aTrier": true,
   "cree": 1798068045000,
@@ -3155,6 +3471,26 @@
   "wow": 9
  },
  {
+  "id": "phineas-gage",
+  "aTrier": true,
+  "cree": 1798238317000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Phineas_Gage"
+   }
+  ],
+  "nul": 5,
+  "origine": "Vu sur un site",
+  "resume": "Le patient le plus célèbre de l’histoire du cerveau.",
+  "texte": "Le 13 septembre 1848, dans le Vermont, Phineas Gage tasse de la poudre dans un rocher avec une barre de fer. Une étincelle, et la barre part comme un obus. Elle mesure 1,10 mètre et pèse 6 kilos. Elle entre par sa joue gauche, ressort par le sommet du crâne et emporte une partie du cerveau.\n\nQuelques minutes plus tard, il parle. Il marche jusqu’à son logement. Il vivra encore onze ans et conduira des diligences au Chili.\n\n## « Il n’était plus Gage »\n\nSon médecin raconte qu’il avait changé de caractère. Ce cas a aidé à comprendre que le comportement dépend de zones précises du cerveau.\n\nMais beaucoup de récits en ont rajouté. Les historiens pensent aujourd’hui que ses troubles les plus graves ont en partie disparu avec le temps.\n\nSon crâne et la barre sont exposés à Harvard.",
+  "theme": "Sciences",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#0b8790\"/><g transform=\"translate(112 108) scale(0.95)\"><path d=\"M-50 60C-50 20-62 0-62-24C-62-76 62-86 66-24C67 0 76 14 84 26L66 32V56C40 64 36 60 32 90H-50z\" fill=\"#e9b98c\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"-6\" r=\"5\" fill=\"#14213d\" /></g><path d=\"M150 164L88 18\" fill=\"none\" stroke=\"#39415a\" stroke-width=\"11\" stroke-linecap=\"butt\" stroke-linejoin=\"round\"/><path d=\"M88 18l-5-12\" fill=\"none\" stroke=\"#39415a\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Une barre de fer lui a traversé le crâne, et il est rentré en marchant",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "pi-par-la-loi",
   "aTrier": true,
   "cree": 1798216116000,
@@ -3337,6 +3673,56 @@
   "wow": 10
  },
  {
+  "id": "plaque-qui-ne-tombe-pas",
+  "aTrier": true,
+  "cree": 1798238302000,
+  "enigme": "Une plaque d’égout carrée peut tomber dans son trou : il suffit de la tourner en diagonale. Une plaque ronde, jamais, car elle a la même largeur dans tous les sens. Existe-t-il une autre forme, qui n’est pas un rond, et qui a elle aussi la même largeur dans tous les sens ?",
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"140\" y=\"120\" width=\"200\" height=\"200\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"6\"/><g transform=\"translate(240 220) rotate(45)\"><rect x=\"-10\" y=\"-105\" width=\"20\" height=\"210\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\"/></g><text x=\"460\" y=\"170\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">côté : 100</text><text x=\"460\" y=\"215\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">diagonale : 141</text><path d=\"M448 278l24 24M472 278l-24 24\" fill=\"none\" stroke=\"#c4342d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Le carré tombe : sa diagonale est plus longue que son côté."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><circle cx=\"240\" cy=\"220\" r=\"104\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"6\"/><circle cx=\"240\" cy=\"220\" r=\"90\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"470\" y=\"220\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">100 partout</text><path d=\"M456 290l10 12 20-26\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Le rond ne tombe pas : même largeur partout."
+   }
+  ],
+  "etapesReponse": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M320.0 77.2A230 230 0 0 1 435.0 276.4A230 230 0 0 1 205.0 276.4A230 230 0 0 1 320.0 77.2z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\"/><path d=\"M320 77L435 276H205z\" fill=\"none\" stroke=\"#fffdfb\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"26\">le triangle de Reuleaux</text></svg>",
+    "texte": "On part d’un triangle et on trace trois arcs au compas."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"60\" y=\"126\" width=\"520\" height=\"14\" fill=\"#8a5a2b\" /><rect x=\"60\" y=\"300\" width=\"520\" height=\"14\" fill=\"#8a5a2b\" /><path d=\"M320.0 140.0A160 160 0 0 1 400.0 278.6A160 160 0 0 1 240.0 278.6A160 160 0 0 1 320.0 140.0z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Posé sur un côté</text><text x=\"320\" y=\"365\" text-anchor=\"middle\" font-size=\"26\">Toujours la même épaisseur</text></svg>",
+    "texte": "Entre deux planches, il touche toujours en haut et en bas."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"60\" y=\"126\" width=\"520\" height=\"14\" fill=\"#8a5a2b\" /><rect x=\"60\" y=\"300\" width=\"520\" height=\"14\" fill=\"#8a5a2b\" /><path d=\"M351.6 140.0A160 160 0 0 1 379.4 297.6A160 160 0 0 1 229.0 242.8A160 160 0 0 1 351.6 140.0z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"28\">Tourné</text><text x=\"320\" y=\"365\" text-anchor=\"middle\" font-size=\"26\">Toujours la même épaisseur</text></svg>",
+    "texte": "On le tourne : les planches ne bougent pas."
+   }
+  ],
+  "indices": [
+   "Pars d’un triangle.",
+   "Gonfle un peu ses côtés."
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Reuleaux_triangle"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "reponse": "Oui, le triangle de Reuleaux : un triangle aux côtés bombés.",
+  "resume": "Le rond marche. Mais est-il le seul ?",
+  "texte": "Prends un triangle aux trois côtés égaux. Pose un compas sur chaque pointe et trace l’arc qui passe par les deux autres. Tu obtiens un triangle bombé dont la largeur est la même dans toutes les directions.\n\nGlissé entre deux planches, il tourne sans jamais les écarter. On peut donc en faire des plaques d’égout, et même des pièces de monnaie : les Bermudes en ont frappé une.\n\n## Il perce des trous carrés\n\nOu presque. En tournant dans un carré, cette forme en balaie 98,8 % de la surface. Il existe de vraies mèches qui percent des trous carrés, aux coins à peine arrondis, grâce à une version modifiée.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#5a6580\"/><circle cx=\"125\" cy=\"100\" r=\"74\" fill=\"#8f9bb5\" stroke=\"#14213d\" stroke-width=\"6\"/><circle cx=\"125\" cy=\"100\" r=\"58\" fill=\"#7a86a0\" /><rect x=\"90\" y=\"66\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"90\" y=\"92\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"90\" y=\"118\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"114\" y=\"66\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"114\" y=\"92\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"114\" y=\"118\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"138\" y=\"66\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"138\" y=\"92\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/><rect x=\"138\" y=\"118\" width=\"14\" height=\"14\" fill=\"#8f9bb5\" rx=\"3\"/></svg>",
+  "titre": "La plaque d’égout qui ne peut pas tomber dans son trou",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "pliage-lune",
   "aTrier": true,
   "cree": 1798068000000,
@@ -3364,6 +3750,26 @@
    }
   ],
   "wow": 10
+ },
+ {
+  "id": "pluie-de-viande",
+  "aTrier": true,
+  "cree": 1798238313000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Kentucky_meat_shower"
+   }
+  ],
+  "nul": 10,
+  "origine": "Vu sur un site",
+  "resume": "Et deux hommes l’ont goûtée.",
+  "texte": "Le 3 mars 1876, vers midi, des morceaux de viande tombent du ciel près d’Olympia Springs, aux États-Unis. Le terrain couvert fait environ 90 mètres sur 45. Le ciel est dégagé.\n\nDeux hommes ont le réflexe que nous aurions tous : ils en mangent. Verdict : de l’agneau ou du chevreuil. Leur avis n’a pas fait avancer la science.\n\n## L’explication la plus sérieuse\n\nElle n’est pas plus appétissante. Des vautours auraient vomi en plein vol, ce qu’ils font parfois pour s’alléger ou quand ils ont peur. Ce n’est pas prouvé, mais personne n’a trouvé mieux.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#8fc7e8\"/><ellipse cx=\"70\" cy=\"40\" rx=\"44\" ry=\"20\" fill=\"#fffdfb\" /><ellipse cx=\"180\" cy=\"34\" rx=\"50\" ry=\"22\" fill=\"#fffdfb\" /><g transform=\"translate(50 86)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><g transform=\"translate(110 70) rotate(40)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><g transform=\"translate(170 92) rotate(-30)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><g transform=\"translate(80 140) rotate(20)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><g transform=\"translate(145 134) rotate(70)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><g transform=\"translate(206 146) rotate(-10)\"><path d=\"M-18-8C-8-22 20-16 20 0S-6 18-16 10S-24 0-18-8z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"4\" cy=\"-2\" r=\"5\" fill=\"#fffdfb\" /></g><rect x=\"0\" y=\"180\" width=\"250\" height=\"20\" fill=\"#5fb878\" /></svg>",
+  "titre": "Le jour où il a plu de la viande dans le Kentucky",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "point-nemo",
@@ -3456,6 +3862,26 @@
    }
   ],
   "wow": 8
+ },
+ {
+  "id": "pont-de-londres-arizona",
+  "aTrier": true,
+  "cree": 1798238320000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Il enjambe aujourd’hui un lac, au bord du désert.",
+  "texte": "En 1968, Londres a un problème : son vieux pont de 1831 ne supporte plus la circulation. Plutôt que de le démolir, la ville le met en vente.\n\nL’acheteur s’appelle Robert McCulloch. Il vient de fonder une ville dans le désert de l’Arizona, Lake Havasu City, et il lui manque une attraction. Il paie près de 2,5 millions de dollars.\n\nChaque pierre est numérotée, puis expédiée par bateau à travers le canal de Panama jusqu’en Californie, et enfin par la route. Le pont est inauguré en octobre 1971. À l’intérieur, il est maintenant en béton : les vieilles pierres servent d’habillage.\n\n## Une rumeur tenace\n\nOn raconte que l’acheteur croyait avoir acheté Tower Bridge, celui avec les deux tours. Lui et le vendeur l’ont toujours nié.",
+  "theme": "Autre",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#f0b36a\"/><circle cx=\"204\" cy=\"42\" r=\"22\" fill=\"#ffd166\" /><rect x=\"0\" y=\"150\" width=\"250\" height=\"50\" fill=\"#3f8fd0\" /><path d=\"M0 96H250V150H226C226 116 174 116 174 150H152C152 112 98 112 98 150H76C76 116 24 116 24 150H0z\" fill=\"#c9c3b5\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M64 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M220 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M246 98v16\" fill=\"none\" stroke=\"#8a8474\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 96V52M36 76h-13v-14M36 84h13v-20\" fill=\"none\" stroke=\"#2f8a4e\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "titre": "Le pont de Londres a déménagé en Arizona, pierre par pierre",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "pont-lampe",
@@ -3636,6 +4062,40 @@
   "wow": 9
  },
  {
+  "id": "quatre-couleurs",
+  "aTrier": true,
+  "cree": 1798238301000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M60 60H260V170L190 210L60 190z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 60H450L470 150L380 200L260 170z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M450 60H590V230L470 250L470 150z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 190L190 210L210 350H60z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 210L260 170L380 200L360 300L210 350z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M380 200L470 150V250L590 230V350H210L360 300z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Une carte sans couleurs."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M60 60H260V170L190 210L60 190z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 60H450L470 150L380 200L260 170z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M450 60H590V230L470 250L470 150z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 190L190 210L210 350H60z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 210L260 170L380 200L360 300L210 350z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M380 200L470 150V250L590 230V350H210L360 300z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Une première couleur, puis une autre pour chaque voisin."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><path d=\"M60 60H260V170L190 210L60 190z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 60H450L470 150L380 200L260 170z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M450 60H590V230L470 250L470 150z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 190L190 210L210 350H60z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 210L260 170L380 200L360 300L210 350z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M380 200L470 150V250L590 230V350H210L360 300z\" fill=\"#7fc3ff\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+    "texte": "Quatre couleurs, et aucun voisin identique."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Même la plus tordue, sans que deux voisins se confondent.",
+  "texte": "En 1852, Francis Guthrie colorie une carte des comtés d’Angleterre. Il remarque que quatre couleurs suffisent pour que deux comtés voisins ne soient jamais de la même couleur. Est-ce vrai pour toutes les cartes possibles ?\n\nIl faudra 124 ans pour le démontrer.\n\n## La machine s’en mêle\n\nEn 1976, Kenneth Appel et Wolfgang Haken ramènent le problème à 1 834 cas, et les font vérifier par ordinateur. Il faut plus de mille heures de calcul. C’est la première grande démonstration qu’aucun humain ne peut relire entièrement à la main, et beaucoup de mathématiciens ont été vexés.\n\n## À toi\n\nDessine la carte la plus compliquée possible, et essaie de la battre. Deux pays qui se touchent seulement par un coin ne comptent pas comme voisins.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#14213d\"/><g transform=\"translate(-8 16) scale(0.41)\"><path d=\"M60 60H260V170L190 210L60 190z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M260 60H450L470 150L380 200L260 170z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M450 60H590V230L470 250L470 150z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 190L190 210L210 350H60z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 210L260 170L380 200L360 300L210 350z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M380 200L470 150V250L590 230V350H210L360 300z\" fill=\"#7fc3ff\" stroke=\"#14213d\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "Quatre couleurs suffisent pour colorier n’importe quelle carte",
+  "visuels": [],
+  "wow": 9
+ },
+ {
   "id": "quatre-litres",
   "aTrier": true,
   "cree": 1798214907000,
@@ -3738,6 +4198,26 @@
    }
   ],
   "wow": 10
+ },
+ {
+  "id": "roi-de-verre",
+  "aTrier": true,
+  "cree": 1798238318000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Glass_delusion"
+   }
+  ],
+  "nul": 7,
+  "origine": "Vu sur un site",
+  "resume": "Ne le touchez pas, il pourrait se briser.",
+  "texte": "Charles VI est devenu roi enfant, en 1380. Aimé de son peuple, il a ensuite connu de graves crises de folie. Pendant certaines, il était persuadé que son corps était en verre. Il interdisait qu’on l’approche, et portait des vêtements renforcés de tiges de fer pour ne pas se casser.\n\n## Il n’était pas le seul\n\nEntre le 15e et le 17e siècle, d’autres Européens ont eu la même conviction. Le verre transparent était alors un objet précieux et presque magique. Cervantès en a fait le héros d’une nouvelle, un étudiant de verre.\n\nAu 19e siècle, la princesse Alexandra de Bavière croyait, elle, avoir avalé enfant un piano à queue en verre.\n\nCe délire a presque disparu. Nos peurs suivent les objets de notre époque.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><path d=\"M76 180C76 118 100 112 125 112S174 118 174 180z\" fill=\"#bfe3f5\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"82\" r=\"30\" fill=\"#dff2fb\" stroke=\"#ffffff\" stroke-width=\"4\"/><path d=\"M95 58l-4-34 18 16 16-22 16 22 18-16-4 34z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M125 116l-10 22 14 10-10 28M136 62l-8 14 12 8\" fill=\"none\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"115\" cy=\"82\" r=\"3\" fill=\"#14213d\" /><circle cx=\"135\" cy=\"82\" r=\"3\" fill=\"#14213d\" /></svg>",
+  "titre": "Le roi de France qui se croyait en verre",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "roman-sans-e",
@@ -3933,6 +4413,26 @@
   "titre": "L’énigme du ruban coupé en deux",
   "visuels": [],
   "wow": 9
+ },
+ {
+  "id": "rubik-vingt-coups",
+  "aTrier": true,
+  "cree": 1798238306000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Optimal_solutions_for_the_Rubik%27s_Cube"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "On appelle ce chiffre le nombre de Dieu.",
+  "texte": "Un Rubik’s Cube peut se mélanger de 43 milliards de milliards de façons. Pourtant, quelle que soit la pagaille, il existe toujours une solution en 20 mouvements ou moins.\n\nUne équipe l’a démontré en 2010, avec l’aide d’énormément d’ordinateurs. Certaines positions ont vraiment besoin des 20 mouvements, mais elles sont très rares : environ une sur 90 milliards.\n\n## Pourquoi « le nombre de Dieu » ?\n\nParce que c’est le nombre de coups que jouerait quelqu’un qui sait tout. Nous, les humains, utilisons des méthodes plus longues, mais que l’on peut retenir.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#4a2f9e\"/><g transform=\"translate(108 106) scale(0.95)\"><path d=\"M-60 -20h36v36h-36z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 -20l14-14v36l-14 14z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-60 -24l14-14h36l-14 14z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-60 20h36v36h-36z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 20l14-14v36l-14 14z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-44 -40l14-14h36l-14 14z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-60 60h36v36h-36z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M60 60l14-14v36l-14 14z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-28 -56l14-14h36l-14 14z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 -20h36v36h-36z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 -36l14-14v36l-14 14z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 -24l14-14h36l-14 14z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 20h36v36h-36z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 4l14-14v36l-14 14z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-4 -40l14-14h36l-14 14z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-20 60h36v36h-36z\" fill=\"#5fb878\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 44l14-14v36l-14 14z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M12 -56l14-14h36l-14 14z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 -20h36v36h-36z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 -52l14-14v36l-14 14z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 -24l14-14h36l-14 14z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 20h36v36h-36z\" fill=\"#fffdfb\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 -12l14-14v36l-14 14z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 -40l14-14h36l-14 14z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 60h36v36h-36z\" fill=\"#c4342d\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 28l14-14v36l-14 14z\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 -56l14-14h36l-14 14z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+  "titre": "N’importe quel Rubik’s Cube se résout en 20 mouvements au maximum",
+  "visuels": [],
+  "wow": 8
  },
  {
   "id": "saturne-flotte",
@@ -4141,6 +4641,36 @@
   "wow": 9
  },
  {
+  "id": "taxi-1729",
+  "aTrier": true,
+  "cree": 1798238305000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"143\" y=\"256\" width=\"34\" height=\"34\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M143.0 256l10.2 -8.5h34l-10.2 8.5zM177.0 256l10.2 -8.5v34l-10.2 8.5z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"282\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"26\">1</text><text x=\"250\" y=\"270\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"44\">+</text><rect x=\"305\" y=\"120\" width=\"170\" height=\"170\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M305.0 120l51.0 -42.5h170l-51.0 42.5zM475.0 120l51.0 -42.5v170l-51.0 42.5z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"390\" y=\"214\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"26\">12</text><text x=\"320\" y=\"365\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1 + 1 728 = 1 729</text></svg>",
+    "texte": "Première façon : un cube de côté 1 et un cube de côté 12."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><rect x=\"86\" y=\"162\" width=\"128\" height=\"128\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M86.0 162l38.4 -32.0h128l-38.4 32.0zM214.0 162l38.4 -32.0v128l-38.4 32.0z\" fill=\"#ff7657\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"235\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"26\">9</text><text x=\"282\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"44\">+</text><rect x=\"329\" y=\"148\" width=\"142\" height=\"142\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\"/><path d=\"M329.0 148l42.6 -35.5h142l-42.6 35.5zM471.0 148l42.6 -35.5v142l-42.6 35.5z\" fill=\"#2a4fc9\" stroke=\"#14213d\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"400\" y=\"228\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"26\">10</text><text x=\"320\" y=\"365\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">729 + 1 000 = 1 729</text></svg>",
+    "texte": "Deuxième façon : un cube de côté 9 et un cube de côté 10."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Interesting_number_paradox"
+   }
+  ],
+  "nul": 8,
+  "origine": "Vu sur un site",
+  "resume": "Il avait l’air ennuyeux. Il ne l’était pas du tout.",
+  "texte": "Le mathématicien Godfrey Hardy rend visite à son ami Srinivasa Ramanujan, malade. Pour faire la conversation, il dit que son taxi portait un numéro plutôt ennuyeux : 1729.\n\nRamanujan répond aussitôt que non, c’est un nombre très intéressant. C’est le plus petit qui soit la somme de deux cubes de deux façons différentes.\n\n- 1 × 1 × 1 + 12 × 12 × 12 = 1729\n- 9 × 9 × 9 + 10 × 10 × 10 = 1729\n\n## Aucun nombre n’est ennuyeux\n\nPetite démonstration pour rire. S’il existait des nombres ennuyeux, il y en aurait un plus petit que tous les autres. Être le plus petit nombre ennuyeux, c’est plutôt intéressant. Donc il ne l’est pas. Donc aucun ne l’est.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#ffd166\"/><path d=\"M40 140v-40l28-8 20-34h70l28 34 26 8v40z\" fill=\"#14213d\"/><path d=\"M96 66h26v26H80zM130 66h24l18 26h-42z\" fill=\"#bfe3f5\"/><circle cx=\"80\" cy=\"142\" r=\"18\" fill=\"#39415a\" stroke=\"#ffffff\" stroke-width=\"5\"/><circle cx=\"174\" cy=\"142\" r=\"18\" fill=\"#39415a\" stroke=\"#ffffff\" stroke-width=\"5\"/><rect x=\"98\" y=\"100\" width=\"60\" height=\"28\" fill=\"#fffdfb\" rx=\"4\"/><text x=\"128\" y=\"122\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"24\">1729</text><rect x=\"112\" y=\"38\" width=\"34\" height=\"18\" fill=\"#fffdfb\" rx=\"4\" stroke=\"#14213d\" stroke-width=\"3\"/></svg>",
+  "titre": "Le taxi le plus célèbre des mathématiques porte le numéro 1729",
+  "visuels": [],
+  "wow": 8
+ },
+ {
   "id": "tour-eiffel-vendue",
   "aTrier": true,
   "cree": 1798068024000,
@@ -4213,6 +4743,26 @@
   "titre": "La petite tour qui prendrait 585 milliards d’années",
   "visuels": [],
   "wow": 8
+ },
+ {
+  "id": "treve-de-noel",
+  "aTrier": true,
+  "cree": 1798238310000,
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+   }
+  ],
+  "nul": 3,
+  "origine": "Vu sur un site",
+  "resume": "Pas les généraux. Les soldats.",
+  "texte": "Décembre 1914, front de l’Ouest. Dans certaines tranchées, des Allemands posent des bougies et de petits sapins sur le parapet, et chantent. En face, les Britanniques répondent par leurs propres chants.\n\nPuis des hommes sortent, sans arme, et se retrouvent au milieu. Ils se serrent la main, enterrent leurs morts, échangent du tabac, de la nourriture, des boutons d’uniforme et des chapeaux. Environ 100 000 soldats participent à ces trêves improvisées. Par endroits, le calme dure jusqu’au Nouvel An.\n\n## Et le fameux match de football ?\n\nIl y a bien eu des parties, surtout entre soldats du même camp, parfois avec une boîte de conserve comme ballon. Des rencontres entre ennemis sont plausibles à quelques endroits, mais le grand match organisé est en partie une légende.",
+  "theme": "Histoire",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#24407a\"/><circle cx=\"28\" cy=\"30\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"72\" cy=\"58\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"222\" cy=\"28\" r=\"2.5\" fill=\"#ffffff\" /><circle cx=\"212\" cy=\"168\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"104\" cy=\"20\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"36\" cy=\"150\" r=\"2\" fill=\"#ffffff\" /><circle cx=\"170\" cy=\"40\" r=\"2\" fill=\"#ffffff\" /><path d=\"M125 40l-30 44h16l-24 34h76l-24-34h16z\" fill=\"#2f8a4e\" stroke=\"#14213d\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"118\" y=\"118\" width=\"14\" height=\"16\" fill=\"#8a5a2b\" /><circle cx=\"112\" cy=\"82\" r=\"4\" fill=\"#ffd166\" /><circle cx=\"138\" cy=\"82\" r=\"4\" fill=\"#ffd166\" /><circle cx=\"104\" cy=\"112\" r=\"4\" fill=\"#ffd166\" /><circle cx=\"146\" cy=\"112\" r=\"4\" fill=\"#ffd166\" /><circle cx=\"125\" cy=\"60\" r=\"4\" fill=\"#ffd166\" /><g transform=\"translate(52 150) scale(1.05)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#5a6b4a\"/><path d=\"M-18-42c0-22 36-22 36 0h5v4h-46v-4z\" fill=\"#5a6b4a\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(198 150) scale(1.05)\"><circle cx=\"0\" cy=\"-38\" r=\"15\" fill=\"#e9b98c\" /><path d=\"M-20 22c0-48 40-48 40 0z\" fill=\"#5a6580\"/><path d=\"M-18-42c0-22 36-22 36 0h5v4h-46v-4z\" fill=\"#39415a\" stroke=\"#14213d\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"174\" width=\"250\" height=\"30\" fill=\"#fffdfb\" /></svg>",
+  "titre": "À Noël 1914, des soldats ennemis ont arrêté la guerre pour chanter",
+  "visuels": [],
+  "wow": 9
  },
  {
   "id": "triangle-fantome",
@@ -4401,6 +4951,40 @@
   "titre": "Trois maisons, trois tuyaux, aucun croisement",
   "visuels": [],
   "wow": 8
+ },
+ {
+  "id": "une-boule-en-deux",
+  "aTrier": true,
+  "cree": 1798238300000,
+  "etapes": [
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><circle cx=\"320\" cy=\"200\" r=\"110\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"6\"/><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">1 boule</text></svg>",
+    "texte": "Une boule pleine."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><g transform=\"translate(320.135 95)\"><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-4.18867\" cy=\"3.83688\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"0.702902\" cy=\"-8.00245\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"5.98539\" cy=\"7.80866\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-11.1868\" cy=\"-1.98048\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"10.7184\" cy=\"-6.81539\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-3.6151\" cy=\"13.4362\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-6.92347\" cy=\"-13.3391\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"15.09\" cy=\"5.51588\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-15.754\" cy=\"6.49694\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"7.6195\" cy=\"-16.2668\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"5.63114\" cy=\"17.9784\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-17.0208\" cy=\"-9.87391\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"20.0053\" cy=\"-4.38808\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-12.2328\" cy=\"17.3808\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-2.8152\" cy=\"-21.8191\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"17.3654\" cy=\"14.653\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-23.4014\" cy=\"0.953068\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"17.0939\" cy=\"-16.9882\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-1.16099\" cy=\"24.7329\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-16.2619\" cy=\"-19.5163\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"25.7956\" cy=\"3.49104\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-21.8827\" cy=\"15.1992\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"6.00161\" cy=\"-26.5728\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"13.8143\" cy=\"24.1571\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-27.0503\" cy=\"-8.65719\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"26.3052\" cy=\"-12.1232\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-11.422\" cy=\"27.2165\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-10.144\" cy=\"-28.2943\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"27.0625\" cy=\"14.2602\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-30.0938\" cy=\"7.89713\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"17.1354\" cy=\"-26.5828\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"5.40531\" cy=\"31.6752\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-25.7748\" cy=\"-20.0115\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"33.0123\" cy=\"-2.69345\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-22.8526\" cy=\"24.6393\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"0.211378\" cy=\"-34.0816\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"23.1804\" cy=\"25.623\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-34.8622\" cy=\"-3.28016\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"28.2878\" cy=\"-21.4056\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-6.48212\" cy=\"35.3362\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-19.3256\" cy=\"-30.8132\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"35.4888\" cy=\"9.78496\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-33.1665\" cy=\"16.9543\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"13.1551\" cy=\"-35.3083\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"14.3088\" cy=\"35.3165\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-34.7865\" cy=\"-16.5581\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"37.2339\" cy=\"-11.4092\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-19.9586\" cy=\"33.9184\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-8.2782\" cy=\"-38.8914\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"32.7027\" cy=\"23.321\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-40.2639\" cy=\"4.94135\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"26.6098\" cy=\"-31.1414\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"1.42652\" cy=\"41.3291\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-29.2402\" cy=\"-29.7894\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"42.0674\" cy=\"2.23624\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-32.8251\" cy=\"27.0082\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"6.01499\" cy=\"-42.462\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"24.4579\" cy=\"35.6831\" r=\"3.5\" fill=\"#ff7657\" /><circle cx=\"-42.4994\" cy=\"-9.87613\" r=\"3.5\" fill=\"#ff7657\" /></g><g transform=\"translate(481.719 160.712)\"><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-4.18867\" cy=\"3.83688\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"0.702902\" cy=\"-8.00245\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"5.98539\" cy=\"7.80866\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-11.1868\" cy=\"-1.98048\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"10.7184\" cy=\"-6.81539\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-3.6151\" cy=\"13.4362\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-6.92347\" cy=\"-13.3391\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"15.09\" cy=\"5.51588\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-15.754\" cy=\"6.49694\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"7.6195\" cy=\"-16.2668\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"5.63114\" cy=\"17.9784\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-17.0208\" cy=\"-9.87391\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"20.0053\" cy=\"-4.38808\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-12.2328\" cy=\"17.3808\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-2.8152\" cy=\"-21.8191\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"17.3654\" cy=\"14.653\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-23.4014\" cy=\"0.953068\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"17.0939\" cy=\"-16.9882\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-1.16099\" cy=\"24.7329\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-16.2619\" cy=\"-19.5163\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"25.7956\" cy=\"3.49104\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-21.8827\" cy=\"15.1992\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"6.00161\" cy=\"-26.5728\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"13.8143\" cy=\"24.1571\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-27.0503\" cy=\"-8.65719\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"26.3052\" cy=\"-12.1232\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-11.422\" cy=\"27.2165\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-10.144\" cy=\"-28.2943\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"27.0625\" cy=\"14.2602\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-30.0938\" cy=\"7.89713\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"17.1354\" cy=\"-26.5828\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"5.40531\" cy=\"31.6752\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-25.7748\" cy=\"-20.0115\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"33.0123\" cy=\"-2.69345\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-22.8526\" cy=\"24.6393\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"0.211378\" cy=\"-34.0816\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"23.1804\" cy=\"25.623\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-34.8622\" cy=\"-3.28016\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"28.2878\" cy=\"-21.4056\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-6.48212\" cy=\"35.3362\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-19.3256\" cy=\"-30.8132\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"35.4888\" cy=\"9.78496\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-33.1665\" cy=\"16.9543\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"13.1551\" cy=\"-35.3083\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"14.3088\" cy=\"35.3165\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-34.7865\" cy=\"-16.5581\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"37.2339\" cy=\"-11.4092\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-19.9586\" cy=\"33.9184\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-8.2782\" cy=\"-38.8914\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"32.7027\" cy=\"23.321\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-40.2639\" cy=\"4.94135\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"26.6098\" cy=\"-31.1414\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"1.42652\" cy=\"41.3291\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-29.2402\" cy=\"-29.7894\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"42.0674\" cy=\"2.23624\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-32.8251\" cy=\"27.0082\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"6.01499\" cy=\"-42.462\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"24.4579\" cy=\"35.6831\" r=\"3.5\" fill=\"#2a4fc9\" /><circle cx=\"-42.4994\" cy=\"-9.87613\" r=\"3.5\" fill=\"#2a4fc9\" /></g><g transform=\"translate(419.824 266.897)\"><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-4.18867\" cy=\"3.83688\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"0.702902\" cy=\"-8.00245\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"5.98539\" cy=\"7.80866\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-11.1868\" cy=\"-1.98048\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"10.7184\" cy=\"-6.81539\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-3.6151\" cy=\"13.4362\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-6.92347\" cy=\"-13.3391\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"15.09\" cy=\"5.51588\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-15.754\" cy=\"6.49694\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"7.6195\" cy=\"-16.2668\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"5.63114\" cy=\"17.9784\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-17.0208\" cy=\"-9.87391\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"20.0053\" cy=\"-4.38808\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-12.2328\" cy=\"17.3808\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-2.8152\" cy=\"-21.8191\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"17.3654\" cy=\"14.653\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-23.4014\" cy=\"0.953068\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"17.0939\" cy=\"-16.9882\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-1.16099\" cy=\"24.7329\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-16.2619\" cy=\"-19.5163\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"25.7956\" cy=\"3.49104\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-21.8827\" cy=\"15.1992\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"6.00161\" cy=\"-26.5728\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"13.8143\" cy=\"24.1571\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-27.0503\" cy=\"-8.65719\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"26.3052\" cy=\"-12.1232\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-11.422\" cy=\"27.2165\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-10.144\" cy=\"-28.2943\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"27.0625\" cy=\"14.2602\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-30.0938\" cy=\"7.89713\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"17.1354\" cy=\"-26.5828\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"5.40531\" cy=\"31.6752\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-25.7748\" cy=\"-20.0115\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"33.0123\" cy=\"-2.69345\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-22.8526\" cy=\"24.6393\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"0.211378\" cy=\"-34.0816\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"23.1804\" cy=\"25.623\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-34.8622\" cy=\"-3.28016\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"28.2878\" cy=\"-21.4056\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-6.48212\" cy=\"35.3362\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-19.3256\" cy=\"-30.8132\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"35.4888\" cy=\"9.78496\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-33.1665\" cy=\"16.9543\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"13.1551\" cy=\"-35.3083\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"14.3088\" cy=\"35.3165\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-34.7865\" cy=\"-16.5581\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"37.2339\" cy=\"-11.4092\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-19.9586\" cy=\"33.9184\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-8.2782\" cy=\"-38.8914\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"32.7027\" cy=\"23.321\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-40.2639\" cy=\"4.94135\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"26.6098\" cy=\"-31.1414\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"1.42652\" cy=\"41.3291\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-29.2402\" cy=\"-29.7894\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"42.0674\" cy=\"2.23624\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-32.8251\" cy=\"27.0082\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"6.01499\" cy=\"-42.462\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"24.4579\" cy=\"35.6831\" r=\"3.5\" fill=\"#2f8a4e\" /><circle cx=\"-42.4994\" cy=\"-9.87613\" r=\"3.5\" fill=\"#2f8a4e\" /></g><g transform=\"translate(219.982 266.818)\"><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-4.18867\" cy=\"3.83688\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"0.702902\" cy=\"-8.00245\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"5.98539\" cy=\"7.80866\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-11.1868\" cy=\"-1.98048\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"10.7184\" cy=\"-6.81539\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-3.6151\" cy=\"13.4362\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-6.92347\" cy=\"-13.3391\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"15.09\" cy=\"5.51588\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-15.754\" cy=\"6.49694\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"7.6195\" cy=\"-16.2668\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"5.63114\" cy=\"17.9784\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-17.0208\" cy=\"-9.87391\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"20.0053\" cy=\"-4.38808\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-12.2328\" cy=\"17.3808\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-2.8152\" cy=\"-21.8191\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"17.3654\" cy=\"14.653\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-23.4014\" cy=\"0.953068\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"17.0939\" cy=\"-16.9882\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-1.16099\" cy=\"24.7329\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-16.2619\" cy=\"-19.5163\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"25.7956\" cy=\"3.49104\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-21.8827\" cy=\"15.1992\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"6.00161\" cy=\"-26.5728\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"13.8143\" cy=\"24.1571\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-27.0503\" cy=\"-8.65719\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"26.3052\" cy=\"-12.1232\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-11.422\" cy=\"27.2165\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-10.144\" cy=\"-28.2943\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"27.0625\" cy=\"14.2602\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-30.0938\" cy=\"7.89713\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"17.1354\" cy=\"-26.5828\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"5.40531\" cy=\"31.6752\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-25.7748\" cy=\"-20.0115\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"33.0123\" cy=\"-2.69345\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-22.8526\" cy=\"24.6393\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"0.211378\" cy=\"-34.0816\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"23.1804\" cy=\"25.623\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-34.8622\" cy=\"-3.28016\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"28.2878\" cy=\"-21.4056\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-6.48212\" cy=\"35.3362\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-19.3256\" cy=\"-30.8132\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"35.4888\" cy=\"9.78496\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-33.1665\" cy=\"16.9543\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"13.1551\" cy=\"-35.3083\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"14.3088\" cy=\"35.3165\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-34.7865\" cy=\"-16.5581\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"37.2339\" cy=\"-11.4092\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-19.9586\" cy=\"33.9184\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-8.2782\" cy=\"-38.8914\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"32.7027\" cy=\"23.321\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-40.2639\" cy=\"4.94135\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"26.6098\" cy=\"-31.1414\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"1.42652\" cy=\"41.3291\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-29.2402\" cy=\"-29.7894\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"42.0674\" cy=\"2.23624\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-32.8251\" cy=\"27.0082\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"6.01499\" cy=\"-42.462\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"24.4579\" cy=\"35.6831\" r=\"3.5\" fill=\"#4a2f9e\" /><circle cx=\"-42.4994\" cy=\"-9.87613\" r=\"3.5\" fill=\"#4a2f9e\" /></g><g transform=\"translate(158.354 160.585)\"><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-4.18867\" cy=\"3.83688\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"0.702902\" cy=\"-8.00245\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"5.98539\" cy=\"7.80866\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-11.1868\" cy=\"-1.98048\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"10.7184\" cy=\"-6.81539\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-3.6151\" cy=\"13.4362\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-6.92347\" cy=\"-13.3391\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"15.09\" cy=\"5.51588\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-15.754\" cy=\"6.49694\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"7.6195\" cy=\"-16.2668\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"5.63114\" cy=\"17.9784\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-17.0208\" cy=\"-9.87391\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"20.0053\" cy=\"-4.38808\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-12.2328\" cy=\"17.3808\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-2.8152\" cy=\"-21.8191\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"17.3654\" cy=\"14.653\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-23.4014\" cy=\"0.953068\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"17.0939\" cy=\"-16.9882\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-1.16099\" cy=\"24.7329\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-16.2619\" cy=\"-19.5163\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"25.7956\" cy=\"3.49104\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-21.8827\" cy=\"15.1992\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"6.00161\" cy=\"-26.5728\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"13.8143\" cy=\"24.1571\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-27.0503\" cy=\"-8.65719\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"26.3052\" cy=\"-12.1232\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-11.422\" cy=\"27.2165\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-10.144\" cy=\"-28.2943\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"27.0625\" cy=\"14.2602\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-30.0938\" cy=\"7.89713\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"17.1354\" cy=\"-26.5828\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"5.40531\" cy=\"31.6752\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-25.7748\" cy=\"-20.0115\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"33.0123\" cy=\"-2.69345\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-22.8526\" cy=\"24.6393\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"0.211378\" cy=\"-34.0816\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"23.1804\" cy=\"25.623\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-34.8622\" cy=\"-3.28016\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"28.2878\" cy=\"-21.4056\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-6.48212\" cy=\"35.3362\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-19.3256\" cy=\"-30.8132\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"35.4888\" cy=\"9.78496\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-33.1665\" cy=\"16.9543\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"13.1551\" cy=\"-35.3083\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"14.3088\" cy=\"35.3165\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-34.7865\" cy=\"-16.5581\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"37.2339\" cy=\"-11.4092\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-19.9586\" cy=\"33.9184\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-8.2782\" cy=\"-38.8914\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"32.7027\" cy=\"23.321\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-40.2639\" cy=\"4.94135\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"26.6098\" cy=\"-31.1414\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"1.42652\" cy=\"41.3291\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-29.2402\" cy=\"-29.7894\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"42.0674\" cy=\"2.23624\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-32.8251\" cy=\"27.0082\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"6.01499\" cy=\"-42.462\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"24.4579\" cy=\"35.6831\" r=\"3.5\" fill=\"#c02f83\" /><circle cx=\"-42.4994\" cy=\"-9.87613\" r=\"3.5\" fill=\"#c02f83\" /></g><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">5 nuages de points</text></svg>",
+    "texte": "On la découpe en cinq morceaux impossibles à dessiner vraiment."
+   },
+   {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" font-family=\"Helvetica,Arial,sans-serif\" font-size=\"26\" fill=\"#14213d\"><rect width=\"640\" height=\"400\" fill=\"#dfe9ff\"/><circle cx=\"180\" cy=\"200\" r=\"110\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"6\"/><circle cx=\"460\" cy=\"200\" r=\"110\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"6\"/><text x=\"320\" y=\"370\" text-anchor=\"middle\" font-weight=\"700\" font-size=\"30\">2 boules</text></svg>",
+    "texte": "On les tourne et on les rassemble : deux boules, de la même taille."
+   }
+  ],
+  "liens": [
+   {
+    "titre": "Wikipédia (en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox"
+   }
+  ],
+  "nul": 9,
+  "origine": "Vu sur un site",
+  "resume": "Cinq morceaux suffisent. Ne pas essayer avec une orange.",
+  "texte": "En 1924, Stefan Banach et Alfred Tarski démontrent une chose folle. On peut découper une boule pleine en quelques morceaux, les tourner, les déplacer, sans rien étirer ni ajouter, et reconstruire deux boules pleines, chacune de la même taille que la première.\n\nCinq morceaux suffisent, et on ne peut pas faire moins.\n\n## Où est l’arnaque ?\n\nIl n’y en a pas, mais les morceaux ne ressemblent à rien. Ce sont des nuages infinis de points, si éparpillés que la notion de volume n’a plus de sens pour eux. Une vraie orange est faite d’atomes, en nombre limité, donc on ne peut pas la découper ainsi.\n\nDommage pour les lingots d’or.",
+  "theme": "Mathématiques",
+  "timbre": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 200\"><rect width=\"250\" height=\"200\" fill=\"#2a4fc9\"/><circle cx=\"58\" cy=\"100\" r=\"40\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><text x=\"120\" y=\"112\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#ffffff\" font-size=\"40\">=</text><circle cx=\"168\" cy=\"72\" r=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/><circle cx=\"206\" cy=\"132\" r=\"34\" fill=\"#ffd166\" stroke=\"#14213d\" stroke-width=\"4\"/></svg>",
+  "titre": "Avec les maths, on peut découper une boule et en refaire deux identiques",
+  "visuels": [],
+  "wow": 10
  },
  {
   "id": "vol-53-secondes",
